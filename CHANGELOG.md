@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-16 – Neues ParkPrime-Motiv
+
+### Geändert
+
+`assets/projekte/parkprime.webp` zeigt jetzt das Modell eines mehrstöckigen Parkhauses mit Wendelrampe, Einfahrt mit Schranke und warm beleuchteten Ebenen statt des Stadtdioramas. Es folgt der Bildsprache der übrigen Motive: ein einzelnes fotorealistisches Objekt, dunkler Studiohintergrund, warmes Licht, Reflex auf dunklem Boden, keine Schrift ausser dem P-Symbol. Das Original (1536 × 1024 px, 3:2) hatte oben nur rund 4 % Rand. Es wurde auf 88 % verkleinert, auf einer `#100e0c`-Fläche platziert, am Rand weich ausgeblendet und im Hintergrund auf `#100e0c` angehoben (Ränder danach 16/14/12). Ergebnis 870 × 580 px (3:2), 30 KB. Der Alternativtext beschreibt das Parkhausmodell.
+
+### Warum
+
+Das Stadtdiorama wirkte flach und hell und wich von den übrigen Motiven ab (Rückmeldung des Projektinhabers).
+
+### Getestet
+
+Chromium (Playwright 1.63.0, headless): Wiederholung der Prüfungen aus Ü15 (223) und der Gesamtprüfung (77) mit dem neuen Bild, siehe unten. Miniatur bei 250 px angesehen.
+
 ## 2026-12-16 – Skills: Python und SQL
 
 ### Geändert
