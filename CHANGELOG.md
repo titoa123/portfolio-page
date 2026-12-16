@@ -1,5 +1,23 @@
 # Changelog
 
+## Überarbeitung Ü27 – Projekttexte überarbeitet
+
+### Geändert
+
+Die Texte aller sieben Projekte auf `projekte.html` sind überarbeitet: Jeder Einstiegstext sagt zuerst, worum es geht (z. B. «Portal Islands ist eine Minecraft-Mod …», «Escape the Tide ist ein Taktikrätsel …»), Gruppenergebnisse sind als «Ergebnis im Team» gekennzeichnet, Zuschreibungen wie «Das Tablet illustriert …» und die Du-Ansprache bei Escape the Tide sind entfallen. ParkPrime nennt jetzt den Leitgedanken «Praktisch parkieren», das Ergebnis (Prototyp und Produktbericht mit technischem Konzept) und dass «Navigation starten» im Prototyp ein Platzhalter ist. Homelab nennt Proxmox bereits im Einstieg, Dashboard ist klar als Konzept mit Beispieldaten beschrieben.
+
+### Warum
+
+Die Texte waren zu allgemein. Ergänzt wurden nur Angaben, die der Projektinhaber geliefert hat oder die schon auf der Seite standen. Rollen, Jahre, Teamgrössen, Ergebnisse und Stände ohne Beleg wurden nicht ergänzt.
+
+### Getestet
+
+Chromium (Playwright, lokaler HTTP-Server), 320, 768, 1024 und 1440 px: kein horizontaler Überlauf, ein `h1`, sieben Projekte, keine Konsolenfehler.
+
+### Offen
+
+Persönliche Beiträge, Jahre, Teamgrössen, Stand von SkillSwap, Portal Islands, Dashboard und Escape the Tide sowie Technologien von PlantBuddy, Dashboard und Escape the Tide fehlen und sind beim Projektinhaber angefragt.
+
 ## Überarbeitung Ü26 – Sprungzeile auf der Projektseite entfernt
 
 ### Entfernt
