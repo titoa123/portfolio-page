@@ -1,5 +1,19 @@
 # Changelog
 
+## Überarbeitung Ü26 – Projektübersicht statt Sprungzeile
+
+### Geändert
+
+Die lose Zeile mit sieben Textlinks oben auf `projekte.html` ist durch eine nummerierte Übersicht ersetzt: Nummer, Projektname und Untertitel, zweispaltig ab 48rem, mobil einspaltig, mit feinen Trennlinien. Die goldenen Nummern entsprechen denen der Projekte darunter. Die Links führen weiter auf die bestehenden Anker (`#plantbuddy` usw.), es bleibt eine normale Liste ohne JavaScript.
+
+### Warum
+
+Rückmeldung des Projektinhabers: Die Auswahlzeile wirkte zufällig. Weglassen wäre bei rund 4000 px Seitenlänge ein Verlust an Orientierung, darum wird sie zu einem klaren Inhaltsverzeichnis.
+
+### Getestet
+
+Chromium, 320 bis 1440 px: dieselben 440 Prüfungen (14 Ankersprünge pro Breite per Direktaufruf und Klick in der Übersicht, Überschrift unter der Kopfzeile), 0 Fehler. Screenshots bei 390 und 1440 px angesehen. Die Seite «Über mich» behält ihre Sprungzeile.
+
 ## Überarbeitung Ü25 – Projektseite wärmer gestaltet, Technologien ergänzt
 
 ### Neu
