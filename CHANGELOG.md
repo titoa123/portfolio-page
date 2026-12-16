@@ -1,5 +1,23 @@
 # Changelog
 
+## Überarbeitung Ü13 – Projektinhalte vorbereiten
+
+### Geändert
+
+Der PlantBuddy-Text nennt zusätzlich Pflegeaufgaben und Erinnerungen und stellt klar, dass es keine umgesetzte App gibt. Beides stand bereits in den bestätigten Projektangaben. Die übrigen vier Texte (Homelab, Portal Islands, Dashboard, Escape the Tide) bleiben unverändert, weil weitere Angaben noch nicht bestätigt sind.
+
+### Warum
+
+Für sieben Projekte liegt eine Inhaltsvorlage ausserhalb des Repositorys vor, in der jede Angabe als bestätigt, Hinweis oder fehlend gekennzeichnet ist. Auf die Seite kommt nur Bestätigtes. SkillSwap und ParkPrime werden erst mit ihren Grafiken in Ü15 integriert, damit kein Artikel ohne Bild entsteht.
+
+### Getestet
+
+Lokaler Chromium-Test über HTTP bei 320, 768, 1024 und 1440 px: keine Konsolenfehler, kein horizontaler Überlauf, die Bildoberkante blieb bei allen fünf Projekten pro Breite gleich. Firefox, WebKit, Screenreader und Touch-Hardware nicht geprüft.
+
+### Offen
+
+Persönliche Beiträge, Jahre, Teamgrössen, Funktionsumfang und Entwicklungsstand der Projekte sowie Links.
+
 ## 2026-11-28 – Projektrundgang und Fortschritt in der README
 
 ### Korrigiert
