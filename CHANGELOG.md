@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-12-16 – Grafiken SkillSwap und ParkPrime
+
+### Neu
+
+`assets/projekte/skillswap.webp` ersetzt den Platzhalter: zwei goldene Profilkarten mit Symbolen für verschiedene Fähigkeiten (Schraubenschlüssel, Pinsel, Code, Plektrum), verbunden durch einen leuchtenden Bogen, auf dunklem Boden mit Reflexen. 870 × 580 px (3:2), 22 KB. Das Original (1536 × 1024 px, 3:2) hatte rundum ca. 11 % Rand, die Reflexion reichte aber bis an die untere Bildkante. Die untere Bildhälfte wurde deshalb weich auf den Hintergrund ausgeblendet und der Hintergrund auf exakt `#100e0c` angehoben (Eckwerte danach 16/14/12). Der Alternativtext beschreibt Karten, Symbole und Bogen.
+
+### Geändert
+
+In den Projektdetails von ParkPrime steht der Link auf die Figma-Datei des Prototyps (`target="_blank"`, `rel="noopener noreferrer"`, Linktext nennt den neuen Tab). Der Projektinhaber hat bestätigt, dass die Datei öffentlich ist. Die Adresse wurde aus der Datei-ID abgeleitet. Ob sie ohne Anmeldung erreichbar ist, konnte die Prüfumgebung nicht testen (Zugriff auf figma.com gesperrt).
+
+Die ParkPrime-Grafik bleibt die Fassung «Studio dunkel». Die zusätzlich gelieferte Fassung «Produktfoto» hat stärkere Schärfentiefe und Vignette, das Motiv füllt aber nur etwa die halbe Bildhöhe und die rechte Seite ist unscharf. In der Miniatur bei 300 px Breite sind Parkhaus, Route und Parkfeld in «Studio dunkel» deutlich besser lesbar.
+
+### Getestet
+
+Chromium (Playwright 1.63.0, headless): erneut die Prüfungen aus Ü15 (223) und Ü20 (77) mit den neuen Bildern, alle bestanden, keine Konsolenfehler, keine Fehlerantworten, kein Layoutversatz bei verzögertem Bildladen. Miniaturen aller sieben Motive bei 250 bis 300 px angesehen.
+
+### Offen
+
+Link zum ParkPrime-Beitrag im Showroom: Der Projektinhaber liefert die URL später. Bis dahin steht auf der Seite weder ein Platzhalter noch ein toter Link. Firefox, WebKit, Screenreader und Touch-Hardware wie bisher. Die übrigen offenen Fakten stehen in den Einträgen Ü13 bis Ü20.
+
 ## Überarbeitung Ü20 – Gesamtprüfung und Dokumentation
 
 ### Neu
@@ -28,7 +48,7 @@ Während der Pakete aufgefallen und behoben: Umbruch der Rundgangsteuerung bei 3
 ### Offen
 
 - SkillSwap-Grafik ersetzen (Platzhalter).
-- Bestätigungen: Jahre, Abschlüsse und Studienbezeichnung, persönliche Beiträge und Rollen je Projekt, Teamgrössen, Projektstände, Skills-Werkzeuge, Links (Figma, Berichte), LinkedIn.
+- Bestätigungen: Jahre, Abschlüsse und Studienbezeichnung, persönliche Beiträge und Rollen je Projekt, Teamgrössen, Projektstände, Skills-Werkzeuge, Links (Figma, Berichte). Ein LinkedIn-Profil gibt es laut Projektinhaber nicht, daher keine Verlinkung und kein Kontaktabschnitt.
 - Prüfung in Firefox und WebKit, Schritt 4.2 und Touch-Hardware.
 - Optional: `og:image` und Tests im Repository.
 
@@ -41,7 +61,7 @@ Während der Pakete aufgefallen und behoben: Umbruch der Rundgangsteuerung bei 3
 
 ### Warum
 
-Der Rücksprung zielt bewusst auf `#` und nicht auf `#start`. Bei 320 px bleibt der Startabschnitt unter der zweizeiligen, mitscrollenden Kopfzeile stehen, `#start` endete dort bei 115 px Scrollposition. `#` scrollt ganz nach oben. Die Sätze zu Wandern und Reisen sind bewusst neutral gehalten. Es werden keine Erlebnisse oder Angaben erfunden. LinkedIn ist nicht eingebaut, weil keine Freigabe und keine bestätigte Adresse vorliegt. Es gibt weder einen Kontaktabschnitt noch GitHub-Verlinkungen.
+Der Rücksprung zielt bewusst auf `#` und nicht auf `#start`. Bei 320 px bleibt der Startabschnitt unter der zweizeiligen, mitscrollenden Kopfzeile stehen, `#start` endete dort bei 115 px Scrollposition. `#` scrollt ganz nach oben. Die Sätze zu Wandern und Reisen sind bewusst neutral gehalten. Es werden keine Erlebnisse oder Angaben erfunden. LinkedIn ist nicht eingebaut, weil es laut Projektinhaber kein Profil gibt. Es gibt weder einen Kontaktabschnitt noch GitHub-Verlinkungen.
 
 ### Getestet
 
@@ -49,7 +69,7 @@ Chromium (Playwright 1.63.0, headless) bei 320, 768, 1024 und 1440 px, 16 Prüfu
 
 ### Offen
 
-Persönliche Sätze zu Wandern, Reisen und Leichtathletik, sobald sie vorliegen. LinkedIn und weitere Kontaktwege nach ausdrücklicher Freigabe.
+Persönliche Sätze zu Wandern, Reisen und Leichtathletik, sobald sie vorliegen.
 
 ## Überarbeitung Ü18 – Startseite und Navigation
 
