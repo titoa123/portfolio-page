@@ -311,55 +311,6 @@ figcaption small { display: block; font: .9rem/1.5 var(--font-body); }
 }
 
 
-.catalog, .project-list, .project-details { min-width: 0; }
-.project-list { display: flex; flex-wrap: wrap; gap: .4rem; align-content: start; }
-.project-list a { display: flex; align-items: center; gap: .65rem; padding: .5rem; color: var(--color-text); text-decoration: none; border: 1px solid var(--color-border); }
-.project-list a[aria-current] { border-color: var(--color-accent); color: var(--color-accent); text-decoration: underline; }
-.project-list img, .project-list small { display: none; }
-.project-details article { padding-block: 1rem; }
-.project-details h3 { font: 500 clamp(2rem, 5vw, 4rem)/1.1 Georgia, serif; }
-.project-details img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
-@media (min-width: 48rem) {
-  .catalog { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 2fr); gap: 2rem; }
-  .project-list { display: grid; }
-  .project-list img { display: block; width: 24%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
-  .project-list small { display: block; margin-top: .15rem; color: var(--color-muted); }
-  .project-details article { padding-top: 0; }
-}
-
-/* Alle Texte bestimmen gemeinsam die Höhe der ersten Zeile. Die dritte Zeile nimmt die Projektdetails auf,
-   darunter wächst nur der Inhalt, das Bild bleibt an seiner Position. */
-.project-details.is-interactive {
-  display: grid;
-  grid-template-rows: auto auto auto;
-  align-content: start;
-}
-.project-details.is-interactive article {
-  grid-area: 1 / 1 / span 3;
-  display: grid;
-  grid-template-rows: subgrid;
-  min-width: 0;
-}
-.project-details article[inert] { visibility: hidden; }
-
-.tour-controls { display: flex; align-items: center; gap: .75rem; margin-block: .75rem; }
-.tour-track { flex: 1; height: .2rem; background: var(--color-border); }
-.tour-track span { display: block; height: 100%; background: var(--color-accent); transform-origin: left; }
-.tour-control {
-  width: 8ch;
-  padding: .35em .5em;
-  border: 0;
-  border-radius: var(--radius);
-  background: var(--color-accent);
-  color: #21160b;
-  font: inherit;
-  cursor: pointer;
-}
-.project-jump { font-size: .9em; }
-@media (min-width: 48rem) {
-  .project-jump { display: none; }
-}
-
 /* Projektdetails (Ü15): natives details-Element, ohne JavaScript bedienbar */
 .project-more { margin-top: var(--space-m); border-top: 1px solid var(--color-border); }
 .project-more summary { padding-block: .6rem; color: var(--color-accent); cursor: pointer; }
@@ -370,10 +321,6 @@ figcaption small { display: block; font: .9rem/1.5 var(--font-body); }
   .project-more dl { display: block; columns: 2; column-gap: 2rem; }
   .project-more dl div { break-inside: avoid; margin-bottom: .75rem; }
 }
-
-/* Rundgangsteuerung: bei schmaler Breite oder grosser Schrift umbrechen statt überlaufen */
-.tour-controls { flex-wrap: wrap; }
-.tour-track { flex: 1 1 4rem; }
 
 /* Mein Weg (Ü16): einspaltiger Zeitstrahl mit dezenter goldener Linie */
 .way { display: grid; gap: 2rem; }
@@ -430,22 +377,23 @@ figcaption small { display: block; font: .9rem/1.5 var(--font-body); }
 /* Footer (Ü19): Name und Jahr links, Rücksprung rechts */
 .site-footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; }
 
-/* Korrektur Projektansicht: ab 64rem stehen Text und Bild nebeneinander, die Projektdetails darunter in zwei Spalten.
-   Das Bild sitzt in Zeile 1 oben rechts und verschiebt sich beim Öffnen der Details nicht. */
-@media (min-width: 64rem) {
-  .project-details.is-interactive { grid-template-rows: auto auto; }
-  .project-details.is-interactive article {
-    grid-area: 1 / 1 / span 2;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-    column-gap: 1.5rem;
-  }
-  .project-details article > div:first-child { grid-column: 1; grid-row: 1; }
-  .project-details article > img { grid-column: 2; grid-row: 1; align-self: start; }
-  .project-details article > details { grid-column: 1 / -1; grid-row: 2; }
-  .project-details h3 { font-size: clamp(2rem, 3vw, 2.75rem); }
-}
+/* Mehrseitige Struktur (Ü21 bis Ü24) */
+.page-intro { padding-bottom: 0; }
+.project-jump ul { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0; padding: 0; list-style: none; }
+.project-jump a { display: inline-block; padding-block: .25rem; }
+.page-intro + .section { padding-top: var(--space-l); }
 
-/* Die Projektliste bleibt beim Lesen der Details sichtbar, sofern das Fenster hoch genug ist. */
-@media (min-width: 48rem) and (min-height: 46rem) {
-  .catalog-sidebar { position: sticky; top: calc(var(--header-height) + 1rem); align-self: start; }
+/* Projektseite: alle Projekte gross untereinander, Text links, Bild rechts, Details darunter */
+.project-details { min-width: 0; margin-top: var(--space-l); }
+.project-details article { display: grid; gap: 1rem 1.5rem; min-width: 0; padding-block: var(--space-l); border-top: 1px solid var(--color-border); }
+.project-details article:first-child { border-top: 0; padding-top: 0; }
+.project-details h2 { margin-bottom: var(--space-s); font-size: clamp(2rem, 5vw, 2.75rem); }
+.project-details article > div { min-width: 0; }
+.project-details article > img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
+.project-details article > details { margin-top: 0; }
+@media (min-width: 64rem) {
+  .project-details article { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .project-details article > img { grid-column: 2; grid-row: 1; }
+  .project-details article > div { grid-column: 1; grid-row: 1; }
+  .project-details article > details { grid-column: 1 / -1; grid-row: 2; }
 }
