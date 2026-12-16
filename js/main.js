@@ -15,7 +15,7 @@ const control = controls.querySelector('button');
 const bar = controls.querySelector('.tour-track span');
 const jump = catalog.querySelector('.project-jump');
 const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-const interval = 10000;
+const interval = 8000;
 let current = 0;
 
 function projectIndex(hash) {

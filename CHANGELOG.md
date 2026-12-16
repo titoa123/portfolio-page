@@ -1,5 +1,57 @@
 # Changelog
 
+## 2026-12-16 – Neues ParkPrime-Motiv
+
+### Geändert
+
+`assets/projekte/parkprime.webp` zeigt jetzt das Modell eines mehrstöckigen Parkhauses mit Wendelrampe, Einfahrt mit Schranke und warm beleuchteten Ebenen statt des Stadtdioramas. Es folgt der Bildsprache der übrigen Motive: ein einzelnes fotorealistisches Objekt, dunkler Studiohintergrund, warmes Licht, Reflex auf dunklem Boden, keine Schrift ausser dem P-Symbol. Das Original (1536 × 1024 px, 3:2) hatte oben nur rund 4 % Rand. Es wurde auf 88 % verkleinert, auf einer `#100e0c`-Fläche platziert, am Rand weich ausgeblendet und im Hintergrund auf `#100e0c` angehoben (Ränder danach 16/14/12). Ergebnis 870 × 580 px (3:2), 30 KB. Der Alternativtext beschreibt das Parkhausmodell.
+
+### Warum
+
+Das Stadtdiorama wirkte flach und hell und wich von den übrigen Motiven ab (Rückmeldung des Projektinhabers).
+
+### Getestet
+
+Chromium (Playwright 1.63.0, headless): Wiederholung der Prüfungen aus Ü15 (223) und der Gesamtprüfung (77) mit dem neuen Bild, siehe unten. Miniatur bei 250 px angesehen.
+
+## 2026-12-16 – Skills: Python und SQL
+
+### Geändert
+
+Im Bereich «Softwareentwicklung und Design» stehen zusätzlich Python und SQL in der Werkzeugliste, auf Wunsch des Projektinhabers.
+
+### Getestet
+
+Chromium: Die Werkzeugliste bricht bei 320 px sauber um, kein horizontaler Überlauf (Ü17-Prüfung wiederholt, bestanden).
+
+## 2026-12-16 – Rundgang: acht Sekunden, ohne sichtbare Beschriftung
+
+### Geändert
+
+Auf Wunsch des Projektinhabers (ersetzt die frühere Vorgabe von zehn Sekunden):
+
+- Der Rundgang zeigt jedes Projekt **acht** statt zehn Sekunden lang (`interval = 8000` in `js/main.js`). Alle übrigen Regeln bleiben: Hover und blosser Fokus pausieren nicht, eine Auswahl oder das Öffnen der Projektdetails pausiert dauerhaft, «Start» beginnt ein volles Intervall, Ruhen bei verborgenem Tab und ausserhalb des Sichtfelds, pausierter Start bei reduzierter Bewegung und Direktlink.
+- Die sichtbare Beschriftung «Projektrundgang» entfällt. Für Screenreader trägt die Steuerung weiterhin `role="group"` mit `aria-label="Projektrundgang"`.
+- README angepasst («acht Sekunden»). Frühere Changelog-Einträge nennen weiter zehn Sekunden, weil sie den damaligen Stand beschreiben.
+
+### Getestet
+
+Chromium (Playwright 1.63.0, headless) in Echtzeit mit angepassten Zeiten: PlantBuddy wechselt nach acht Sekunden zu SkillSwap, Hover und Fokus pausieren nicht, Auswahl pausiert dauerhaft, nach «Start» ist nach 7,5 Sekunden noch dasselbe Projekt und nach 8,5 Sekunden das nächste sichtbar, verborgener Tab ruht (simuliert), reduzierte Bewegung und Direktlink starten pausiert. Wiederholung der Ü15-Prüfungen (223) und der Gesamtprüfung (77), alle bestanden, keine Konsolenfehler. Firefox, WebKit, Screenreader und Touch-Hardware nicht geprüft.
+
+## 2026-12-16 – Korrektur der Projektansicht
+
+### Korrigiert
+
+Auf der Live-Seite wirkte die Ansicht nach dem Anklicken eines Projekts auseinandergezogen: Text, Grossbild (rund 470 px hoch bei 1440 px) und aufgeklappte Projektdetails standen untereinander, die Details lagen unter dem sichtbaren Bereich, und links neben ihnen blieb unter der Projektliste eine grosse leere Fläche. Ursache war der einspaltige Aufbau der Detailspalte (Text, Bild, Details), den Ü15 aus der Ü12-Struktur übernommen hat.
+
+Ab 64rem stehen jetzt Text und Bild nebeneinander (Spalten 5 : 6, das Bild bleibt oben rechts in der gemeinsamen ersten Zeile), die Projektdetails darunter in zwei Spalten. Die Titelgrösse ist etwas kleiner (bis 2,75rem). Die Projektliste bleibt ab 48rem bei Fensterhöhen ab 46rem beim Scrollen sichtbar (`position: sticky`). Unter 64rem bleibt die bisherige Reihenfolge Text, Bild, Details, die Details ebenfalls zweispaltig ab 48rem. Der Linktext zum Figma-Prototyp heisst «Figma-Prototyp öffnen (neuer Tab)».
+
+Geprüfte Alternativen: (A) nur Details kompakter, Bild gross darüber: Details bleiben unter dem sichtbaren Bereich; (B) Details als Zweispalter unter dem grossen Bild: gleiche Schwäche; (C) Text und Bild nebeneinander mit Details darunter: gewählt, die gesamte Ansicht passt bei 1440 × 900 px in ein Fenster (Detailbereich 672 statt 1058 px hoch).
+
+### Getestet
+
+Chromium (Playwright 1.63.0, headless): erneut alle 223 Prüfungen aus Ü15 bei 320, 768, 1024 und 1440 px bestanden (Auswahl, Hash, Fokus, 3:2, Bildoberkante und Archivüberschrift stabil, Öffnen der Details verschiebt das Bild nicht und pausiert den Rundgang, 200 % Schrift, kein Überlauf). Sichtprüfung bei 1440 und 1100 px. Firefox, WebKit, Screenreader und Touch-Hardware nicht geprüft.
+
 ## 2026-12-16 – Grafiken SkillSwap und ParkPrime
 
 ### Neu
