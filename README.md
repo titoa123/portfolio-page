@@ -21,7 +21,7 @@ Der Rundgang («Projektrundgang» unter der Liste) zeigt jedes Projekt zehn Seku
 index.html         Startseite mit allen Abschnitten und Projektartikeln
 css/styles.css     Layout, Typografie, Fokus und Bilddarstellung
 js/main.js         Projektauswahl, Rundgang, Navigation und Jahresanzeige
-assets/projekte/   Sieben WebP-Motive für Miniaturen und Grossansichten
+assets/projekte/   Sieben WebP-Motive für Miniaturen und Grossansichten (SkillSwap: Platzhalter)
 assets/seiten/     Bilder für Start, Profil und Hobbys
 CHANGELOG.md       Änderungen und Prüfergebnisse pro Arbeitspaket
 README.md          Projektübersicht
@@ -41,4 +41,4 @@ Danach <http://localhost:8080/> im Browser öffnen.
 
 ## Fortschritt
 
-Das Projektarchiv aus Ü12 und die anschliessenden Korrekturen sind integriert. Projektauswahl und Dokumentbreite wurden in Chromium, Firefox und WebKit bei 320, 768, 1024 und 1440 px geprüft. Offen sind die manuelle Screenreader-Prüfung in Schritt 4.2 und der Test auf echter Touch-Hardware. Einzelheiten stehen im [Changelog](CHANGELOG.md).
+Das Projektarchiv zeigt sieben Projekte, dazu kommen der Zeitstrahl «Mein Weg», fünf Kompetenzbereiche, überarbeiteter Einstieg und Footer (Überarbeitungen Ü13 bis Ü20 auf dem Branch `portfolio-expansion`). Das Motiv für SkillSwap ist ein Platzhalter und muss noch durch die endgültige Illustration ersetzt werden. Die Gesamtprüfung der Erweiterung lief in Chromium. Firefox und WebKit sind für die Erweiterung noch nicht geprüft. Offen sind ausserdem die manuelle Screenreader-Prüfung in Schritt 4.2 und der Test auf echter Touch-Hardware. Einzelheiten stehen im [Changelog](CHANGELOG.md).

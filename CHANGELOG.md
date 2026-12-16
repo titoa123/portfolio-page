@@ -1,5 +1,37 @@
 # Changelog
 
+## Überarbeitung Ü20 – Gesamtprüfung und Dokumentation
+
+### Neu
+
+`assets/seiten/favicon.svg` (goldenes «A» auf dem Seitenhintergrund) verhindert fehlende Favicon-Anfragen. Im Kopfbereich ergänzt: `theme-color`, `canonical` und die Open-Graph-Angaben `og:type`, `og:locale`, `og:title`, `og:description` und `og:url`. Ein `og:image` fehlt bewusst, weil kein geeignetes Vorschaubild (z. B. 1200 × 630 px) vorliegt.
+
+### Geändert
+
+README: sieben Projekte, Projektdetails, «Projektrundgang», Navigation «Mein Weg», Favicon, Fortschritt und Prüfstand. Dieser Changelog enthält Ü13 bis Ü19 vollständig.
+
+### Getestet
+
+Gesamtprüfung in drei Durchgängen. Lokal mit Chromium (Playwright 1.63.0, headless) und gesteuerten Eingaben, 77 Prüfungen, alle bestanden:
+
+- **Inhalt und Benutzerführung:** Alle sieben Projekte, Zeitstrahl, Skills mit zehn Projektlinks und Navigation durchgesehen. Alle Sprungziele existieren. Rechtschreibung nach Schweizer Regeln (kein ß) gelesen, nicht durch ein Werkzeug geprüft.
+- **Gestaltung und Bedienung:** Alle sieben Projektauswahlen bei 320, 768, 1024 und 1440 px (je 28 Auswahlen, jeweils nach frischem Laden, also mit Erstklick): richtiges Projekt, Hash, Fokus auf dem Listenlink, kein horizontaler Überlauf, 3:2-Bildfläche, stabile Scrollposition und Archivüberschrift. Verlauf zurück und vorwärts. Verzögertes Laden der Projektbilder ohne Layoutverschiebung. Frühere Prüfungen zu Details, 200 % Schrift und Projektlinks stehen in Ü15 bis Ü19.
+- **Rundgang in Echtzeit:** Hover und blosser Fokus pausieren nicht, eine Auswahl pausiert dauerhaft, «Start» beginnt ein volles Intervall (nach 9,5 s noch gleich, nach 10,5 s Wechsel). Bei verborgenem Tab (simuliert über `document.hidden`) ruht der Timer. Bei reduzierter Bewegung startet der Rundgang pausiert. Direktlink startet pausiert.
+- **Technik:** Keine doppelten IDs, ein `h1`, keine Sprünge in der Überschriftenebene, Bilder mit Breite und Höhe, Alt-Texte der Grossbilder, `lang="de-CH"`, keine Fehlerantworten und keine Konsolenfehler. Gesamtgrösse der geladenen Ressourcen rund 724 KB. Funktion ohne JavaScript für alle sieben Projekte.
+
+Nicht geprüft: Firefox und WebKit (in der Prüfumgebung nur Chromium vorhanden, also 56 der 84 Kombinationen aus Projektauswahl, Browser und Breite noch nicht), echtes Safari, Screenreader (Schritt 4.2) und Touch-Hardware. Die Abnahmeläufe wurden nicht ins Repository aufgenommen.
+
+### Korrigiert
+
+Während der Pakete aufgefallen und behoben: Umbruch der Rundgangsteuerung bei 320 px mit 200 % Schrift (Ü15) und der Rücksprung im Footer bei 320 px (Ü19).
+
+### Offen
+
+- SkillSwap-Grafik ersetzen (Platzhalter).
+- Bestätigungen: Jahre, Abschlüsse und Studienbezeichnung, persönliche Beiträge und Rollen je Projekt, Teamgrössen, Projektstände, Skills-Werkzeuge, Links (Figma, Berichte), LinkedIn.
+- Prüfung in Firefox und WebKit, Schritt 4.2 und Touch-Hardware.
+- Optional: `og:image` und Tests im Repository.
+
 ## Überarbeitung Ü19 – Hobbys und Footer
 
 ### Geändert
