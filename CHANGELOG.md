@@ -1,5 +1,57 @@
 # Changelog
 
+## Überarbeitung Ü24 – Gesamtprüfung und Dokumentation des Umbaus
+
+### Geändert
+
+`README.md` beschreibt jetzt drei Seiten, die neue Dateistruktur und die Umleitung alter Adressen. Der Abschnitt zum Rundgang ist entfernt.
+
+### Getestet
+
+Chromium (Playwright 1.63.0, headless, lokaler HTTP-Server), Breiten 320, 768, 1024 und 1440 px: 440 Prüfungen, 0 Fehler, keine Konsolenfehler und keine Fehlerantworten. Geprüft wurden pro Seite und Breite: kein horizontaler Überlauf, genau ein `h1`, genau ein `aria-current="page"`, textgleicher Header und Footer auf allen drei Seiten, alle internen Links samt Fragmenten, 7 Projekte × Direktaufruf und Klick in der Sprungzeile (Überschrift landet unter der Kopfzeile), Projektdetails öffnen ohne Versatz des Bildes, alle Projektbilder im Verhältnis 3:2, sieben Umleitungen alter Fragment-Adressen. Screenshots bei 390 und 1440 px angesehen.
+
+### Offen
+
+Firefox, WebKit und echtes Safari, Screenreader (Schritt 4.2) und echte Touch-Hardware sind nicht geprüft. Die Prüfskripte liegen nicht im Repository.
+
+## Überarbeitung Ü23 – Startseite für ein Foto vorbereitet
+
+### Geändert
+
+Die Startseite ist eine eigene, schlanke Seite. Die zwei Einstiege führen zu «Projekte» und «Über mich». Das Foto des Projektinhabers ersetzt das Hero-Bild, sobald es geliefert ist. Bis dahin bleibt die bisherige Grafik `assets/seiten/start.webp` stehen, es gibt kein Platzhalterbild.
+
+### Offen
+
+Foto (Hochformat, mindestens 1200 × 1500 px) und die Frage, ob die bisherige Grafik danach auf «Über mich» verwendet wird oder entfällt.
+
+## Überarbeitung Ü22 – Projektseite mit allen Projekten
+
+### Neu
+
+`projekte.html` zeigt alle sieben Projekte gross untereinander: Text links, Bild rechts (3:2), darunter «Projektdetails» in zwei Spalten, mobil untereinander. Eine Sprungzeile mit sieben Textlinks steht oben (ohne JavaScript). Das erste Bild lädt sofort, die übrigen lazy.
+
+### Entfernt
+
+Projektauswahl mit Miniaturen, Rundgang mit Fortschrittsbalken und Start/Pause, Verlaufseingriffe, «Zum ausgewählten Projekt», Subgrid- und `inert`-Logik sowie die Scroll-Markierung der Navigation. Rund 120 Zeilen JavaScript und etwa 90 Zeilen CSS entfallen.
+
+### Warum
+
+Auf Wunsch des Projektinhabers sollen Projekte ohne Anklicken direkt gross sichtbar sein. Details bleiben per Klick erreichbar.
+
+## Überarbeitung Ü21 – Seitenstruktur und Navigation
+
+### Neu
+
+Drei Seiten: `index.html` (Start), `projekte.html` und `ueber-mich.html` (Mein Weg, Skills, Hobbys mit Sprungzeile). Navigation «Start / Projekte / Über mich» mit `aria-current="page"`, identischer Header und Footer in jeder Seite, pro Seite eigener Titel, eigene Beschreibung, eigene kanonische Adresse und ein `h1`. Skills und Zeitstrahl verlinken auf `projekte.html#…`.
+
+### Geändert
+
+`js/main.js` enthält nur noch die Jahresanzeige und die Umleitung alter Adressen (`index.html#plantbuddy`, `#projekte`, `#skills`, `#mein-weg`, `#ueber-mich`, `#hobbys`) auf die neue Seite mit gleichem Fragment. Ohne JavaScript ist diese Umleitung nicht möglich.
+
+### Warum
+
+Auftrag des Projektinhabers (Variante A, dritte Seite «Über mich»). Ersetzt den bisherigen Entscheid «Onepager» und die Rundgangs-Anforderungen der Projektanweisungen.
+
 ## 2026-12-16 – Neues ParkPrime-Motiv
 
 ### Geändert
