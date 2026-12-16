@@ -1,5 +1,23 @@
 # Changelog
 
+## Überarbeitung Ü14 – Projektgrafik ParkPrime
+
+### Neu
+
+`assets/projekte/parkprime.webp`: Kartendiorama mit Parkhaus, P+R-Feld, Tramhaltestelle und goldener Route, 870 × 580 px (3:2), 21 KB. Das Motiv zeigt ein Konzept und keine laufende Anwendung. Es enthält keine Schrift ausser dem P-Symbol am Parkhaus.
+
+### Warum
+
+Die Analyse der fünf bestehenden Motive ergab: ein Objekt mittig und vollständig, dunkler Studiohintergrund `#100e0c`, warmes Seitenlicht, goldene Akzente, Bodenreflex, 3:2. Der freigegebene Entwurf erfüllt das. Das Original (2700 × 1800 px, 3:2, Rand ca. 10 bis 15 %) wurde auf 870 × 580 px verkleinert. Der Hintergrund wurde auf exakt `#100e0c` angehoben, damit zwischen Bild und Seite keine Kante entsteht.
+
+### Getestet
+
+Miniatur bei 250 px Breite angesehen: Parkhaus, Route, Parkfeld und Gleis bleiben erkennbar. Die Datei ist noch nicht in die Seite eingebunden (Ü15).
+
+### Offen
+
+Die Grafik für SkillSwap liegt nicht vor. Die Prompts für die externe Erstellung und die Analyse stehen ausserhalb des Repositorys. Bis zur Lieferung bleibt SkillSwap ohne endgültiges Motiv.
+
 ## Überarbeitung Ü13 – Projektinhalte vorbereiten
 
 ### Geändert
