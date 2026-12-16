@@ -1,5 +1,27 @@
 # Changelog
 
+## Überarbeitung Ü16 – Mein Weg
+
+### Neu
+
+Der Abschnitt «Über mich» ist ein Zeitstrahl «Mein Weg» (`#mein-weg`) mit sechs Stationen: Wirtschaftsmittelschule Thun inklusive Berufsmaturität, Berufseinstieg in die Kundenbetreuung für Business Software, Rekrutenschule, Studium Digital Business & AI an der BFH, Heute (Beruf und Studium parallel, als aktuelle Station mit `aria-current="step"` hervorgehoben) und Privat (technische Interessen mit Links auf Homelab, Portal Islands und Escape the Tide). Das bestehende Profilbild steht rechts und bleibt beim Scrollen am Zeitstrahl haften. Mobil läuft der Zeitstrahl einspaltig unter dem Titel. Die goldene Linie ist dünn und verläuft nach unten in eine schwächere Deckkraft.
+
+### Geändert
+
+Navigation: «Über mich» heisst «Mein Weg». Der alte Sprungziel-Name `#ueber-mich` bleibt als leerer Anker am Abschnittsanfang erhalten und führt ohne JavaScript an dieselbe Stelle.
+
+### Warum
+
+Stationen 4 und 5 hängen zeitlich zusammen. Deshalb steht «Beruf und Studium parallel» als aktuelle Station und nicht als zusätzlicher Schritt. Es gibt keine künstlichen Stationen. Der Zeitstrahl ist eine geordnete Liste (`ol`), Linie und Marker sind reines CSS. Die Station «Heute» wird nicht animiert. Scroll-Animationen entfallen, weil sie optional waren und zusätzliche Bewegung vermieden wird. Die Überschrift der Station nennt statt der Jahreszahl die Art der Station (Ausbildung, Berufseinstieg, Militär, Studium, Heute, Privat).
+
+### Getestet
+
+Chromium (Playwright 1.63.0, headless) bei 320, 768, 1024 und 1440 px, 24 Prüfungen, alle bestanden: Direktlink `#mein-weg` und alter Link `#ueber-mich` landen am Titel, die Navigation markiert «Mein Weg», kein horizontaler Überlauf, die Projektlinks im Zeitstrahl wählen das Projekt und haben eine Trefferfläche von mehr als 10 px Höhe, keine Konsolenfehler. Sichtprüfung bei 320 und 1440 px. Firefox, WebKit, Screenreader und Touch-Hardware nicht geprüft.
+
+### Offen
+
+Jahreszahlen, Abschlüsse, genaue Studienbezeichnung und Stationen müssen bestätigt werden. Die Texte nennen deshalb keine Jahre und formulieren neutral («besuchte», «stieg ein»). Die Layoutvarianten (wechselseitiger Zeitstrahl, kompakte Liste) wurden nicht umgesetzt, gewählt ist der einseitige Zeitstrahl.
+
 ## Überarbeitung Ü15 – Projektarchiv mit sieben Projekten
 
 ### Neu

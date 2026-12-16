@@ -10,7 +10,7 @@ Der Rundgang («Projektrundgang» unter der Liste) zeigt jedes Projekt zehn Seku
 
 ## Technologien
 
-- **HTML** gliedert die Seite in Start, Projekte, Skills, Über mich und Hobbys. Ein Sprunglink führt direkt zum Hauptinhalt.
+- **HTML** gliedert die Seite in Start, Projekte, Skills, Mein Weg und Hobbys. Ein Sprunglink führt direkt zum Hauptinhalt.
 - **CSS** ordnet die Projektauswahl auf schmalen Bildschirmen über der Detailansicht an. Ab 48rem stehen Auswahl und Detail nebeneinander, und die Auswahlliste zeigt Miniaturen. Sichtbare Fokusrahmen unterstützen die Tastaturbedienung.
 - **JavaScript** steuert als ES-Modul die Projektauswahl und den Rundgang, markiert den aktiven Navigationsabschnitt und aktualisiert die Jahreszahl im Footer.
 - **GitHub Pages** veröffentlicht die statischen Dateien aus dem Stammverzeichnis von `main`.
