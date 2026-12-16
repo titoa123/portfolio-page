@@ -4,7 +4,7 @@
 
 ### Geändert
 
-Die lose Zeile mit sieben Textlinks oben auf `projekte.html` ist durch eine nummerierte Übersicht ersetzt: Nummer, Projektname und Untertitel, zweispaltig ab 48rem, mobil einspaltig, mit feinen Trennlinien. Die goldenen Nummern entsprechen denen der Projekte darunter. Übersicht und Projektliste sind klar getrennt: grösserer Abstand, Abschlusslinie unter der Übersicht und eine goldene Linie über dem ersten Projekt (Rückmeldung nach der ersten Fassung, in der beide ineinander übergingen). Die Links führen weiter auf die bestehenden Anker (`#plantbuddy` usw.), es bleibt eine normale Liste ohne JavaScript.
+Die lose Zeile mit sieben Textlinks oben auf `projekte.html` ist durch eine nummerierte Übersicht ersetzt: Nummer, Projektname und Untertitel, zweispaltig ab 48rem, mobil einspaltig, mit feinen Trennlinien. Übersicht und Projektliste sind klar getrennt: Die Übersicht steht als ruhige Fläche mit Rahmen, Beschriftung «Übersicht» und Namen in der Fliessschrift ohne Nummern, die Projekte darunter behalten Serifentitel und goldene Nummern, dazu kommen grösserer Abstand und eine goldene Linie über dem ersten Projekt (Rückmeldung nach der ersten und zweiten Fassung, in denen beide zu ähnlich wirkten). Die Links führen weiter auf die bestehenden Anker (`#plantbuddy` usw.), es bleibt eine normale Liste ohne JavaScript.
 
 ### Warum
 
