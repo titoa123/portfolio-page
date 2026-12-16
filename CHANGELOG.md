@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-16 – Rundgang: acht Sekunden, ohne sichtbare Beschriftung
+
+### Geändert
+
+Auf Wunsch des Projektinhabers (ersetzt die frühere Vorgabe von zehn Sekunden):
+
+- Der Rundgang zeigt jedes Projekt **acht** statt zehn Sekunden lang (`interval = 8000` in `js/main.js`). Alle übrigen Regeln bleiben: Hover und blosser Fokus pausieren nicht, eine Auswahl oder das Öffnen der Projektdetails pausiert dauerhaft, «Start» beginnt ein volles Intervall, Ruhen bei verborgenem Tab und ausserhalb des Sichtfelds, pausierter Start bei reduzierter Bewegung und Direktlink.
+- Die sichtbare Beschriftung «Projektrundgang» entfällt. Für Screenreader trägt die Steuerung weiterhin `role="group"` mit `aria-label="Projektrundgang"`.
+- README angepasst («acht Sekunden»). Frühere Changelog-Einträge nennen weiter zehn Sekunden, weil sie den damaligen Stand beschreiben.
+
+### Getestet
+
+Chromium (Playwright 1.63.0, headless) in Echtzeit mit angepassten Zeiten: PlantBuddy wechselt nach acht Sekunden zu SkillSwap, Hover und Fokus pausieren nicht, Auswahl pausiert dauerhaft, nach «Start» ist nach 7,5 Sekunden noch dasselbe Projekt und nach 8,5 Sekunden das nächste sichtbar, verborgener Tab ruht (simuliert), reduzierte Bewegung und Direktlink starten pausiert. Wiederholung der Ü15-Prüfungen (223) und der Gesamtprüfung (77), alle bestanden, keine Konsolenfehler. Firefox, WebKit, Screenreader und Touch-Hardware nicht geprüft.
+
 ## 2026-12-16 – Korrektur der Projektansicht
 
 ### Korrigiert
