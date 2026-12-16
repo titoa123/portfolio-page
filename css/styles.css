@@ -416,3 +416,10 @@ figcaption small { display: block; font: .9rem/1.5 var(--font-body); }
 /* Erstes Projekt folgt direkt auf die Einleitung, mit Abstand und goldener Linie */
 .project-details { margin-top: var(--space-l); }
 .project-details article:first-child { border-top: 1px solid rgb(255 196 104 / .35); padding-top: var(--space-l); }
+
+/* Abwechselnde Anordnung ab 64rem: Bild bei geraden Projekten links. Die Reihenfolge im HTML bleibt unverändert. */
+@media (min-width: 64rem) {
+  .project-details article:nth-child(even) { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+  .project-details article:nth-child(even) > img { grid-column: 1; }
+  .project-details article:nth-child(even) > div { grid-column: 2; }
+}

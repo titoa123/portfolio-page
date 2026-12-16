@@ -6,6 +6,10 @@
 
 Die Zeile mit Sprunglinks oben auf `projekte.html` entfällt. Zwei Gestaltungsversuche (nummerierte Liste, abgesetzte Fläche) wirkten wie eine Wiederholung der Projekte darunter. Die Seite beginnt jetzt mit Titel, Einleitung und dem ersten Projekt, getrennt durch Abstand und eine goldene Linie.
 
+### Geändert
+
+Ab 64rem wechselt die Bildseite von Projekt zu Projekt (Projekt 1 Bild rechts, Projekt 2 links usw.), damit die lange Liste Rhythmus bekommt. Nur die Darstellung wechselt, die Reihenfolge im HTML (Text, dann Bild) bleibt für Screenreader und ohne JavaScript gleich. Mobil und im Tablet bleibt die Anordnung einspaltig.
+
 ### Warum
 
 Rückmeldung des Projektinhabers: Die Übersicht wirkte zufällig und zu ähnlich wie die Projekte. Die Navigation im Kopf führt zur Seite, die Projekte folgen direkt. Die Anker (`projekte.html#plantbuddy` usw.) bleiben für Direktlinks, Skills und Zeitstrahl erhalten.
