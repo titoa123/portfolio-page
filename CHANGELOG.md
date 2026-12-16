@@ -1,5 +1,19 @@
 # Changelog
 
+## Überarbeitung Ü18 – Startseite und Navigation
+
+### Geändert
+
+Die Startseite zeigt den Text aus dem Entwurf: Untertitel «Digital Business & AI an der Berner Fachhochschule» und zwei Sätze zu kaufmännischer Praxiserfahrung, Interesse an Technologie und der Tätigkeit bei der Informaticon AG. Zwei Einstiege: «Projekte entdecken» (gefüllt) und «Mein Weg» (Umriss). Startbild und Fensterhöhe des Heros bleiben. Die Meta-Beschreibung lautet jetzt «Portfolio von Alessandro: Projekte, Skills und persönlicher Werdegang.» Die Navigation (Start, Projekte, Skills, Mein Weg, Hobbys) wurde bereits in Ü16 umbenannt.
+
+### Warum
+
+Der Einstieg soll informativer sein, ohne die Inhalte des Zeitstrahls zu wiederholen. Der Starttext nennt Ausbildung und Stationen nicht, das übernimmt «Mein Weg».
+
+### Getestet
+
+Chromium (Playwright 1.63.0, headless), Viewports 320 × 568, 320 × 900, 360 × 640, 768 × 900, 1024 × 700, 1440 × 900 und 1440 × 600, 63 Prüfungen, alle bestanden: kein horizontaler Überlauf, beide Buttons vollständig sichtbar und mindestens 30 px hoch, Hero höher als das Fenster bei 568 px Höhe, ohne Abschneiden (Seite scrollt). Alle fünf Navigationsziele per Klick: aktive Markierung stimmt, auch beim letzten Abschnitt am Seitenende. Hero-Button «Mein Weg» führt zum Zeitstrahl. Keine Konsolenfehler. Die Navigation bricht bei 320 px in zwei Zeilen um (Kopfzeile 131 px) und scrollt mobil mit. Firefox, WebKit, Screenreader und Touch-Hardware nicht geprüft.
+
 ## Überarbeitung Ü17 – Skills erweitern
 
 ### Neu
