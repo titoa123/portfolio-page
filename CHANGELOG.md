@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-16 – Skills: Python und SQL
+
+### Geändert
+
+Im Bereich «Softwareentwicklung und Design» stehen zusätzlich Python und SQL in der Werkzeugliste, auf Wunsch des Projektinhabers.
+
+### Getestet
+
+Chromium: Die Werkzeugliste bricht bei 320 px sauber um, kein horizontaler Überlauf (Ü17-Prüfung wiederholt, bestanden).
+
 ## 2026-12-16 – Rundgang: acht Sekunden, ohne sichtbare Beschriftung
 
 ### Geändert
