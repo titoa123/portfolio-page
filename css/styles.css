@@ -368,7 +368,8 @@ figcaption small { display: block; font: .9rem/1.5 var(--font-body); }
 .project-more dt { font-size: .85rem; color: var(--color-muted); }
 .project-more dd { margin: 0; }
 @media (min-width: 48rem) {
-  .project-more div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1rem; }
+  .project-more dl { display: block; columns: 2; column-gap: 2rem; }
+  .project-more dl div { break-inside: avoid; margin-bottom: .75rem; }
 }
 
 /* Rundgangsteuerung: bei schmaler Breite oder grosser Schrift umbrechen statt überlaufen */
@@ -429,3 +430,23 @@ figcaption small { display: block; font: .9rem/1.5 var(--font-body); }
 
 /* Footer (Ü19): Name und Jahr links, Rücksprung rechts */
 .site-footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; }
+
+/* Korrektur Projektansicht: ab 64rem stehen Text und Bild nebeneinander, die Projektdetails darunter in zwei Spalten.
+   Das Bild sitzt in Zeile 1 oben rechts und verschiebt sich beim Öffnen der Details nicht. */
+@media (min-width: 64rem) {
+  .project-details.is-interactive { grid-template-rows: auto auto; }
+  .project-details.is-interactive article {
+    grid-area: 1 / 1 / span 2;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    column-gap: 1.5rem;
+  }
+  .project-details article > div:first-child { grid-column: 1; grid-row: 1; }
+  .project-details article > img { grid-column: 2; grid-row: 1; align-self: start; }
+  .project-details article > details { grid-column: 1 / -1; grid-row: 2; }
+  .project-details h3 { font-size: clamp(2rem, 3vw, 2.75rem); }
+}
+
+/* Die Projektliste bleibt beim Lesen der Details sichtbar, sofern das Fenster hoch genug ist. */
+@media (min-width: 48rem) and (min-height: 46rem) {
+  .catalog-sidebar { position: sticky; top: calc(var(--header-height) + 1rem); align-self: start; }
+}
