@@ -411,3 +411,13 @@ figcaption small { display: block; font: .9rem/1.5 var(--font-body); }
   .way { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 3rem; align-items: start; }
   .way > img { position: sticky; top: calc(var(--header-height) + 1rem); max-width: none; }
 }
+
+/* Skills (Ü17): fünf Kompetenzbereiche, ab 48rem zweispaltig */
+.skill-icon { display: block; width: 1.75rem; height: 1.75rem; margin-bottom: .5rem; fill: none; stroke: var(--color-accent); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.tools { display: flex; flex-wrap: wrap; margin: .75rem 0; padding: 0; list-style: none; color: var(--color-muted); font-size: .95rem; }
+.tools li:not(:last-child)::after { content: "·"; margin-inline: .5rem; color: var(--color-accent); }
+.skill-links { font-size: .95rem; }
+@media (min-width: 48rem) {
+  .skill-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
+  .skill:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}

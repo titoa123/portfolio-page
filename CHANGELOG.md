@@ -1,5 +1,23 @@
 # Changelog
 
+## Überarbeitung Ü17 – Skills erweitern
+
+### Neu
+
+Fünf Kompetenzbereiche statt vier Einträgen: Business und Kundenbetreuung, Projektmanagement und Zusammenarbeit, Requirements Engineering, Softwareentwicklung und Design, IT-Infrastruktur. Jeder Bereich hat ein einheitliches Inline-SVG-Symbol (`aria-hidden`), einen kurzen Satz in Ich-Form, eine kompakte Werkzeugliste und, wo passend, Links auf die Projekte (zehn Links). Ab 48rem steht das Raster zweispaltig, mobil einspaltig. Es gibt keine Prozentwerte oder Bewertungen.
+
+### Warum
+
+Aufgenommen sind nur Angaben, die durch bestätigte Projekt- und Berufsangaben gedeckt sind. Nicht aufgenommen sind der Bereich «Data und Artificial Intelligence» sowie BPMN, UML, Scrum, Sprintplanung, Docker, Linux, Monitoring, n8n und Java. Sie stehen im Auftrag als Prüfgrundlage, sind aber noch nicht bestätigt. Die Verknüpfungen zu Projekten zeigen nur, wo ein Bereich im Portfolio vorkommt, und sagen nichts über den persönlichen Beitrag aus. Der letzte Bereich füllt bei ungerader Anzahl die ganze Zeile.
+
+### Getestet
+
+Chromium (Playwright 1.63.0, headless) bei 320, 768, 1024 und 1440 px: Für alle zehn Links wurde die Linkmitte per `elementFromPoint` getroffen und per Mausklick ausgelöst. Jeder Klick wählte das richtige Projekt. Jeder Link hat eine Trefferfläche über 10 px Höhe, `.skill a { display: inline-block; }` bleibt erhalten. Kein horizontaler Überlauf, auch bei 200 % Schrift. Keine Konsolenfehler. Sichtprüfung bei 1440 px. WebKit, Firefox, Screenreader und Touch-Hardware nicht geprüft. Die frühere WebKit-Fehlstelle (Link in Absatz im Rasterelement) kann deshalb nur in Chromium nachgestellt werden.
+
+### Offen
+
+Bestätigung der Werkzeuge je Bereich, des Bereichs «Data und Artificial Intelligence» und der Projektverknüpfungen. Persönliche Beschreibungstexte können ergänzt werden, sobald konkrete Angaben vorliegen.
+
 ## Überarbeitung Ü16 – Mein Weg
 
 ### Neu
