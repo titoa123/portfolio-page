@@ -1,5 +1,27 @@
 # Changelog
 
+## Überarbeitung Ü25 – Projektseite wärmer gestaltet, Technologien ergänzt
+
+### Neu
+
+Kurze Einleitung in Ich-Form unter dem Titel. Pro Projekt eine goldene Nummer und die Art («Studium, im Team» oder «Eigenes Projekt») über dem Titel. Unter dem Text steht eine dezente Werkzeugzeile im Stil der Skills, wo die Technologien bekannt sind: SkillSwap (Vue 3, TypeScript, Node.js, Strapi, SQLite, REST-API), ParkPrime (Figma), Homelab (Proxmox, Virtualisierung, Netzwerksegmentierung, Datensicherung) und Portal Islands (Java, Fabric). Bei PlantBuddy, Dashboard und Escape the Tide fehlen belegte Angaben, dort steht keine Zeile.
+
+### Geändert
+
+Trennlinien zwischen den Projekten in gedämpftem Gold, «Projektdetails» als warme Fläche mit Rahmen und ruhigem Hover, Bilder mit abgerundeten Ecken. Die Zeilen «Technologien» (SkillSwap) und «Werkzeug» (ParkPrime) aus den Details sind in die Werkzeugzeile gewandert. Keine neuen Farben, Schatten oder Verläufe.
+
+### Warum
+
+Rückmeldung des Projektinhabers: Projektseite wirkte karg und kalt, Technologien sollen wo möglich sichtbar sein.
+
+### Getestet
+
+Chromium, 320 bis 1440 px: dieselben 440 Prüfungen wie bei Ü24, 0 Fehler. Screenshots bei 390 und 1440 px angesehen.
+
+### Offen
+
+Java und Fabric (Portal Islands) stammen aus dem Gesamtauftrag und sind vom Projektinhaber noch zu bestätigen. Für PlantBuddy, Dashboard und Escape the Tide fehlen Technologieangaben.
+
 ## Überarbeitung Ü24 – Gesamtprüfung und Dokumentation des Umbaus
 
 ### Geändert

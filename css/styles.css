@@ -397,3 +397,18 @@ figcaption small { display: block; font: .9rem/1.5 var(--font-body); }
   .project-details article > div { grid-column: 1; grid-row: 1; }
   .project-details article > details { grid-column: 1 / -1; grid-row: 2; }
 }
+
+/* Projektseite wärmer gestalten (Ü25): Einleitung, goldene Nummern, Werkzeugzeile, warme Detailfläche */
+.section .container > .lead { margin-bottom: var(--space-m); }
+.project-kind { display: block; margin-bottom: .35rem; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; color: var(--color-muted); }
+.project-number { margin-right: .5rem; font: 500 1.25rem/1 Georgia, "Times New Roman", serif; letter-spacing: 0; color: var(--color-accent); }
+.project-details article { border-top-color: rgb(255 196 104 / .35); }
+.project-details .tools { margin: .25rem 0 0; }
+.project-details article > details { background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: var(--radius); padding-inline: var(--space-m); }
+.project-details .project-more { border-top: 1px solid var(--color-border); margin-top: 0; }
+.project-more summary { transition: color .2s; }
+.project-more summary:hover { color: var(--color-accent-dark); }
+.project-more[open] summary { border-bottom: 1px solid var(--color-border); margin-bottom: var(--space-m); }
+.project-jump a { text-decoration-thickness: 1px; text-underline-offset: .25em; }
+.project-details article > img { border-radius: var(--radius); }
+@media (prefers-reduced-motion: reduce) { .project-more summary { transition: none; } }
