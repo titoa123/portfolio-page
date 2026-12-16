@@ -1,18 +1,18 @@
 # Changelog
 
-## Überarbeitung Ü26 – Projektübersicht statt Sprungzeile
+## Überarbeitung Ü26 – Sprungzeile auf der Projektseite entfernt
 
-### Geändert
+### Entfernt
 
-Die lose Zeile mit sieben Textlinks oben auf `projekte.html` ist durch eine nummerierte Übersicht ersetzt: Nummer, Projektname und Untertitel, zweispaltig ab 48rem, mobil einspaltig, mit feinen Trennlinien. Übersicht und Projektliste sind klar getrennt: Die Übersicht steht als ruhige Fläche mit Rahmen, Beschriftung «Übersicht» und Namen in der Fliessschrift ohne Nummern, die Projekte darunter behalten Serifentitel und goldene Nummern, dazu kommen grösserer Abstand und eine goldene Linie über dem ersten Projekt (Rückmeldung nach der ersten und zweiten Fassung, in denen beide zu ähnlich wirkten). Die Links führen weiter auf die bestehenden Anker (`#plantbuddy` usw.), es bleibt eine normale Liste ohne JavaScript.
+Die Zeile mit Sprunglinks oben auf `projekte.html` entfällt. Zwei Gestaltungsversuche (nummerierte Liste, abgesetzte Fläche) wirkten wie eine Wiederholung der Projekte darunter. Die Seite beginnt jetzt mit Titel, Einleitung und dem ersten Projekt, getrennt durch Abstand und eine goldene Linie.
 
 ### Warum
 
-Rückmeldung des Projektinhabers: Die Auswahlzeile wirkte zufällig. Weglassen wäre bei rund 4000 px Seitenlänge ein Verlust an Orientierung, darum wird sie zu einem klaren Inhaltsverzeichnis.
+Rückmeldung des Projektinhabers: Die Übersicht wirkte zufällig und zu ähnlich wie die Projekte. Die Navigation im Kopf führt zur Seite, die Projekte folgen direkt. Die Anker (`projekte.html#plantbuddy` usw.) bleiben für Direktlinks, Skills und Zeitstrahl erhalten.
 
 ### Getestet
 
-Chromium, 320 bis 1440 px: dieselben 440 Prüfungen (14 Ankersprünge pro Breite per Direktaufruf und Klick in der Übersicht, Überschrift unter der Kopfzeile), 0 Fehler. Screenshots bei 390 und 1440 px angesehen. Die Seite «Über mich» behält ihre Sprungzeile.
+Chromium, 320 bis 1440 px: Prüfungen angepasst (Direktaufruf der sieben Anker, Überschrift unter der Kopfzeile, Details, 3:2, Links, Umleitungen), 0 Fehler. Die Seite «Über mich» behält ihre Sprungzeile.
 
 ## Überarbeitung Ü25 – Projektseite wärmer gestaltet, Technologien ergänzt
 
