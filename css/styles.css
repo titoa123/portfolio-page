@@ -312,8 +312,8 @@ figcaption small { display: block; font: .9rem/1.5 var(--font-body); }
 
 
 .catalog, .project-list, .project-details { min-width: 0; }
-.project-list { display: flex; flex-wrap: wrap; gap: .5rem; align-content: start; }
-.project-list a { display: flex; align-items: center; gap: .75rem; padding: .65rem; color: var(--color-text); text-decoration: none; border: 1px solid var(--color-border); }
+.project-list { display: flex; flex-wrap: wrap; gap: .4rem; align-content: start; }
+.project-list a { display: flex; align-items: center; gap: .65rem; padding: .5rem; color: var(--color-text); text-decoration: none; border: 1px solid var(--color-border); }
 .project-list a[aria-current] { border-color: var(--color-accent); color: var(--color-accent); text-decoration: underline; }
 .project-list img, .project-list small { display: none; }
 .project-details article { padding-block: 1rem; }
@@ -322,25 +322,27 @@ figcaption small { display: block; font: .9rem/1.5 var(--font-body); }
 @media (min-width: 48rem) {
   .catalog { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 2fr); gap: 2rem; }
   .project-list { display: grid; }
-  .project-list img { display: block; width: 28%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
-  .project-list small { display: block; margin-top: .3rem; color: var(--color-muted); }
+  .project-list img { display: block; width: 24%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
+  .project-list small { display: block; margin-top: .15rem; color: var(--color-muted); }
   .project-details article { padding-top: 0; }
 }
 
-/* Alle fünf Texte bestimmen gemeinsam die Höhe der ersten Zeile. */
+/* Alle Texte bestimmen gemeinsam die Höhe der ersten Zeile. Die dritte Zeile nimmt die Projektdetails auf,
+   darunter wächst nur der Inhalt, das Bild bleibt an seiner Position. */
 .project-details.is-interactive {
   display: grid;
-  grid-template-rows: auto auto;
+  grid-template-rows: auto auto auto;
   align-content: start;
 }
 .project-details.is-interactive article {
-  grid-area: 1 / 1 / span 2;
+  grid-area: 1 / 1 / span 3;
   display: grid;
   grid-template-rows: subgrid;
   min-width: 0;
 }
 .project-details article[inert] { visibility: hidden; }
 
+.tour-label { font-size: .85rem; color: var(--color-muted); white-space: nowrap; }
 .tour-controls { display: flex; align-items: center; gap: .75rem; margin-block: .75rem; }
 .tour-track { flex: 1; height: .2rem; background: var(--color-border); }
 .tour-track span { display: block; height: 100%; background: var(--color-accent); transform-origin: left; }
@@ -358,3 +360,17 @@ figcaption small { display: block; font: .9rem/1.5 var(--font-body); }
 @media (min-width: 48rem) {
   .project-jump { display: none; }
 }
+
+/* Projektdetails (Ü15): natives details-Element, ohne JavaScript bedienbar */
+.project-more { margin-top: var(--space-m); border-top: 1px solid var(--color-border); }
+.project-more summary { padding-block: .6rem; color: var(--color-accent); cursor: pointer; }
+.project-more dl { margin: 0 0 var(--space-m); display: grid; gap: .75rem; }
+.project-more dt { font-size: .85rem; color: var(--color-muted); }
+.project-more dd { margin: 0; }
+@media (min-width: 48rem) {
+  .project-more div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1rem; }
+}
+
+/* Rundgangsteuerung: bei schmaler Breite oder grosser Schrift umbrechen statt überlaufen */
+.tour-controls { flex-wrap: wrap; }
+.tour-track { flex: 1 1 4rem; }

@@ -1,5 +1,39 @@
 # Changelog
 
+## Überarbeitung Ü15 – Projektarchiv mit sieben Projekten
+
+### Neu
+
+- SkillSwap und ParkPrime als Listeneintrag und Artikel, in der Reihenfolge PlantBuddy, SkillSwap, ParkPrime, Homelab, Portal Islands, Dashboard, Escape the Tide. Der Rundgang läuft automatisch über alle sieben Einträge, das Intervall bleibt zehn Sekunden.
+- Pro Projekt ein aufklappbarer Bereich «Projektdetails» (natives `details`-Element, ohne JavaScript bedienbar) mit Angaben, die bestätigt sind. Er liegt unterhalb des Grossbildes in einer eigenen Grid-Zeile, deshalb bleibt die Bildoberkante beim Öffnen an ihrer Position.
+- Beschriftung «Projektrundgang» an der Rundgangsteuerung (`role="group"`). Bei schmaler Breite oder grosser Schrift bricht die Steuerung um.
+- Alternativtexte für die sieben Grossbilder. Die Miniaturen bleiben `alt=""`, weil der Projektname daneben steht.
+- `assets/projekte/skillswap.webp`: **Platzhalter**, kein endgültiges Motiv. Es ist eine schlichte Grafik aus zwei Profilkarten und goldener Verbindung und muss durch die Illustration aus Ü14 ersetzt werden.
+
+### Geändert
+
+- Variante A der Liste: etwas kleinere Abstände und Miniaturen (24 statt 28 % Breite). Gemessen bei 1024 und 1440 px: Variante A 595 und 556 px, Variante B (bisherige Grössen) 666 und 684 px Listenhöhe, bei Detailhöhen von 695 und 752 px. Beide passen, A lässt mehr Reserve.
+- Öffnen der Projektdetails pausiert den Rundgang bis zum bewussten Start (`toggle`-Ereignis in der Capture-Phase). Beim Projektwechsel schliessen sich die Details. Direktlinks öffnen sie nicht.
+
+### Warum
+
+Sieben Einträge dürfen die Detailspalte nicht überragen. Details unterhalb des Bildes statt zwischen Text und Bild verhindern Bildsprünge. Texte enthalten nur bestätigte Angaben. Für SkillSwap stammen Technologien und Umfang aus der Gruppenbeschreibung im Auftrag und sind noch zu bestätigen. Persönliche Beiträge stehen nirgends.
+
+### Getestet
+
+Lokal mit Chromium (Playwright 1.63.0, headless) bei 320, 768, 1024 und 1440 px, 223 Einzelprüfungen, alle bestanden:
+
+- Alle sieben Auswahlen: genau das richtige Projekt sichtbar, Hash, Fokus auf dem Listenlink, kein horizontaler Überlauf, 3:2-Bildfläche, Bildoberkante und Archivüberschrift in allen Projekten gleich.
+- Öffnen der Projektdetails: Rundgang pausiert, Bildoberkante unverändert. Wechsel schliesst die Details.
+- Bei 200 % Schrift: Bildoberkante in allen sieben Projekten gleich, kein Überlauf (nach Korrektur des Umbruchs der Rundgangsteuerung, die bei 320 px 26 px überlief).
+- Echtzeit-Rundgang: PlantBuddy wechselt nach zehn Sekunden zu SkillSwap. Direktlink startet pausiert. Ohne JavaScript sind alle sieben Artikel erreichbar. Keine Konsolenfehler.
+- Sichtprüfung bei 320 und 1440 px als Screenshot.
+- Firefox, WebKit, Tastatur-Durchlauf mit allen Engines, Screenreader und Touch-Hardware nicht geprüft.
+
+### Offen
+
+Endgültige SkillSwap-Grafik. Persönliche Beiträge, Jahre, Teamgrössen und Entwicklungsstände für die Projektdetails.
+
 ## Überarbeitung Ü14 – Projektgrafik ParkPrime
 
 ### Neu

@@ -7,6 +7,7 @@ if (yearElement) {
 
 const projectLinks = [...document.querySelectorAll('.project-list a')];
 const projectArticles = projectLinks.map(link => document.getElementById(link.hash.slice(1)));
+const projectDetails = projectArticles.map(article => article.querySelector('details'));
 
 const catalog = document.querySelector('#projekte');
 const controls = catalog.querySelector('.tour-controls');
@@ -26,6 +27,8 @@ function selectProject(index) {
   current = index;
   projectArticles.forEach((article, i) => {
     article.inert = i !== index;
+    // Beim Projektwechsel klappen die Details der anderen Projekte zu.
+    if (i !== index && projectDetails[i]) projectDetails[i].open = false;
     if (i === index) projectLinks[i].setAttribute('aria-current', 'true');
     else projectLinks[i].removeAttribute('aria-current');
   });
@@ -89,6 +92,12 @@ if ('IntersectionObserver' in window) {
   });
   scheduleTour();
 }
+
+// Wer Projektdetails öffnet, liest in Ruhe: Der Rundgang pausiert bis zum bewussten Neustart.
+// Das toggle-Ereignis bubbelt nicht, darum wird es in der Capture-Phase abgefangen.
+catalog.addEventListener('toggle', event => {
+  if (event.target.open) pauseTour();
+}, true);
 
 document.addEventListener('click', event => {
   const link = event.target.closest('a[href^="#"]');

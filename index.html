@@ -46,12 +46,15 @@
           <div class="catalog-sidebar">
             <nav class="project-list" aria-label="Projektauswahl">
               <a href="#plantbuddy"><img src="assets/projekte/plantbuddy.webp" width="860" height="560" alt="" loading="lazy"><span><strong>PlantBuddy</strong><small>App-Konzept im Team</small></span></a>
+              <a href="#skillswap"><img src="assets/projekte/skillswap.webp" width="870" height="580" alt="" loading="lazy"><span><strong>SkillSwap</strong><small>Plattform zum Tausch von Fähigkeiten</small></span></a>
+              <a href="#parkprime"><img src="assets/projekte/parkprime.webp" width="870" height="580" alt="" loading="lazy"><span><strong>ParkPrime</strong><small>Konzept für Parkhäuser und P+R in Bern</small></span></a>
               <a href="#homelab"><img src="assets/projekte/homelab.webp" width="865" height="595" alt="" loading="lazy"><span><strong>Homelab</strong><small>Eigene Dienste mit Proxmox</small></span></a>
               <a href="#portal-islands"><img src="assets/projekte/portal-islands.webp" width="860" height="598" alt="" loading="lazy"><span><strong>Portal Islands</strong><small>Minecraft-Mod für Inselexpeditionen</small></span></a>
               <a href="#dashboard"><img src="assets/projekte/dashboard.webp" width="870" height="575" alt="" loading="lazy"><span><strong>Dashboard</strong><small>Konzept für eine private Webübersicht</small></span></a>
               <a href="#escape-the-tide"><img src="assets/projekte/escape-the-tide.webp" width="870" height="582" alt="" loading="lazy"><span><strong>Escape the Tide</strong><small>Taktikrätsel mit steigender Flut</small></span></a>
             </nav>
-            <div class="tour-controls" hidden>
+            <div class="tour-controls" role="group" aria-labelledby="tour-label" hidden>
+              <span class="tour-label" id="tour-label">Projektrundgang</span>
               <span class="tour-track" aria-hidden="true"><span></span></span>
               <button type="button" class="tour-control" aria-label="Rundgang starten">Start</button>
             </div>
@@ -63,35 +66,105 @@
                 <h3 id="plantbuddy-title" tabindex="-1">PlantBuddy</h3>
                 <p>Für WGs und Büros haben wir im Modul WPR1 ein Konzept für die gemeinsame Pflanzenpflege erarbeitet. Im Team entstanden der Projektauftrag, die Systemziele und die Grobanforderungen, unter anderem für Pflegeaufgaben und Erinnerungen. Eine umgesetzte App gibt es nicht.</p>
               </div>
-              <img src="assets/projekte/plantbuddy.webp" width="860" height="560" loading="lazy" alt="">
+              <img src="assets/projekte/plantbuddy.webp" width="860" height="560" loading="lazy" alt="Zimmerpflanze mit runden Blättern in einem beigen Topf">
+              <details class="project-more">
+                <summary>Projektdetails</summary>
+                <dl>
+                  <div><dt>Kontext</dt><dd>Teamarbeit im Studium, Modul WPR1</dd></div>
+                  <div><dt>Ausgangslage</dt><dd>Mehrere Personen teilen sich die Pflege der Pflanzen. PlantBuddy soll die Zuständigkeiten dafür organisieren.</dd></div>
+                  <div><dt>Ergebnis</dt><dd>Projektauftrag, Systemziele und Grobanforderungen, unter anderem für Pflegeaufgaben und Erinnerungen</dd></div>
+                  <div><dt>Stand</dt><dd>Konzept, keine umgesetzte App</dd></div>
+                </dl>
+              </details>
+            </article>
+            <article id="skillswap" aria-labelledby="skillswap-title">
+              <div>
+                <h3 id="skillswap-title" tabindex="-1">SkillSwap</h3>
+                <p>Im Studium haben wir im Team eine Plattform entwickelt, auf der Personen ihre Fähigkeiten und Dienstleistungen gegenseitig tauschen können.</p>
+              </div>
+              <img src="assets/projekte/skillswap.webp" width="870" height="580" loading="lazy" alt="Zwei Profilkarten, verbunden durch eine goldene Linie">
+              <details class="project-more">
+                <summary>Projektdetails</summary>
+                <dl>
+                  <div><dt>Kontext</dt><dd>Gruppenarbeit im Studium</dd></div>
+                  <div><dt>Ziel</dt><dd>Personen bieten Fähigkeiten und Dienstleistungen an und tauschen sie gegenseitig.</dd></div>
+                  <div><dt>Umfang im Team</dt><dd>Registrierung und Login, Verwaltung von Fähigkeiten, Tauschanfragen, API-Tests und Abschlusspräsentation</dd></div>
+                  <div><dt>Technologien</dt><dd>Vue 3, TypeScript, Node.js, Strapi, SQLite, REST-API</dd></div>
+                </dl>
+              </details>
+            </article>
+            <article id="parkprime" aria-labelledby="parkprime-title">
+              <div>
+                <h3 id="parkprime-title" tabindex="-1">ParkPrime</h3>
+                <p>Im Modul WPR2 haben wir im Team ein Konzept erarbeitet, das Parkhäuser und Park-and-Ride-Anlagen in Bern in den Mittelpunkt stellt. Die Berechnung beginnt an einem frei wählbaren Startpunkt und schliesst die Autofahrt zum Parkplatz ein.</p>
+              </div>
+              <img src="assets/projekte/parkprime.webp" width="870" height="580" loading="lazy" alt="Kartendiorama mit Parkhaus, P+R-Anlage und goldener Route">
+              <details class="project-more">
+                <summary>Projektdetails</summary>
+                <dl>
+                  <div><dt>Kontext</dt><dd>Teamarbeit im Studium, Modul WPR2</dd></div>
+                  <div><dt>Ausgangslage</dt><dd>Die Stadt Bern will den Individualverkehr aus der Innenstadt und den Quartieren fernhalten. Der Fokus liegt deshalb auf Parkhäusern und Park-and-Ride, nicht auf Strassenparkplätzen.</dd></div>
+                  <div><dt>Ergebnis</dt><dd>User Stories, MVP-Scope, Figma-Prototyp (MVP) und Produktbericht</dd></div>
+                  <div><dt>Stand</dt><dd>Konzept mit Prototyp, keine lauffähige Anwendung. Der Prototyp deckt nur den MVP ab.</dd></div>
+                  <div><dt>Werkzeug</dt><dd>Figma</dd></div>
+                </dl>
+              </details>
             </article>
             <article id="homelab" aria-labelledby="homelab-title">
               <div>
                 <h3 id="homelab-title" tabindex="-1">Homelab</h3>
                 <p>In meinem Homelab betreibe ich eigene Dienste und beschäftige mich mit Virtualisierung, Netzwerken und Datensicherung. Interne Anwendungen und öffentlich erreichbare Gameserver laufen in getrennten Netzbereichen.</p>
               </div>
-              <img src="assets/projekte/homelab.webp" width="865" height="595" loading="lazy" alt="">
+              <img src="assets/projekte/homelab.webp" width="865" height="595" loading="lazy" alt="Offenes Computergehäuse mit Lüfter und Kühlkörper">
+              <details class="project-more">
+                <summary>Projektdetails</summary>
+                <dl>
+                  <div><dt>Art</dt><dd>Eigenes Projekt</dd></div>
+                  <div><dt>Schwerpunkte</dt><dd>Virtualisierung mit Proxmox, Netzwerke, Datensicherung, getrennte Netzbereiche und Gameserver</dd></div>
+                </dl>
+              </details>
             </article>
             <article id="portal-islands" aria-labelledby="portal-islands-title">
               <div>
                 <h3 id="portal-islands-title" tabindex="-1">Portal Islands</h3>
                 <p>Die Mod führt Spieler gemeinsam auf Expeditionen. Eine Herausforderung ist die Rückkehr: Jede Person soll nach der gemeinsamen Reise ihren eigenen Ausgangspunkt wieder erreichen.</p>
               </div>
-              <img src="assets/projekte/portal-islands.webp" width="860" height="598" loading="lazy" alt="">
+              <img src="assets/projekte/portal-islands.webp" width="860" height="598" loading="lazy" alt="Schwebende Felseninsel mit Bäumen und Steinbogen auf einem runden Sockel, von einem goldenen Blitz durchzogen">
+              <details class="project-more">
+                <summary>Projektdetails</summary>
+                <dl>
+                  <div><dt>Art</dt><dd>Eigenes Projekt, Minecraft-Mod</dd></div>
+                  <div><dt>Schwerpunkt</dt><dd>Gemeinsame Expeditionen und die Rückkehr jeder Person zu ihrem eigenen Ausgangspunkt</dd></div>
+                </dl>
+              </details>
             </article>
             <article id="dashboard" aria-labelledby="dashboard-title">
               <div>
                 <h3 id="dashboard-title" tabindex="-1">Dashboard</h3>
                 <p>Kalender, Aufgaben, Wetter und ÖV sollen auf einen Blick zeigen, was für den Tag ansteht. Das Tablet illustriert das Konzept mit Beispieldaten.</p>
               </div>
-              <img src="assets/projekte/dashboard.webp" width="870" height="575" loading="lazy" alt="">
+              <img src="assets/projekte/dashboard.webp" width="870" height="575" loading="lazy" alt="Tablet mit Kacheln für Kalender, Wetter, öffentlichen Verkehr und Aufgaben">
+              <details class="project-more">
+                <summary>Projektdetails</summary>
+                <dl>
+                  <div><dt>Art</dt><dd>Eigenes Projekt, Konzept mit Beispieldaten</dd></div>
+                  <div><dt>Bereiche</dt><dd>Kalender, Aufgaben, Wetter und öffentlicher Verkehr</dd></div>
+                </dl>
+              </details>
             </article>
             <article id="escape-the-tide" aria-labelledby="escape-the-tide-title">
               <div>
                 <h3 id="escape-the-tide-title" tabindex="-1">Escape the Tide</h3>
                 <p>Mit jedem gültigen Schritt breitet sich das Wasser aus. Vor dem ersten Zug kannst du eine Barriere setzen. Sie schützt deinen Weg und kann dir zugleich den Ausgang versperren.</p>
               </div>
-              <img src="assets/projekte/escape-the-tide.webp" width="870" height="582" loading="lazy" alt="">
+              <img src="assets/projekte/escape-the-tide.webp" width="870" height="582" loading="lazy" alt="Spielfeld aus Steinblöcken mit Wasser, einer Holzbarriere und einer Zielflagge">
+              <details class="project-more">
+                <summary>Projektdetails</summary>
+                <dl>
+                  <div><dt>Art</dt><dd>Eigenes Spielprojekt, Taktikrätsel</dd></div>
+                  <div><dt>Spielprinzip</dt><dd>Das Wasser breitet sich mit jedem gültigen Zug aus. Vor dem ersten Zug lässt sich eine Barriere setzen.</dd></div>
+                </dl>
+              </details>
             </article>
           </div>
         </div>

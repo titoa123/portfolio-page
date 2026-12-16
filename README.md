@@ -2,9 +2,9 @@
 
 Persönliches Portfolio für das Modul Web Engineering an der BFH, umgesetzt mit HTML, CSS und JavaScript ohne Framework und ohne Build-Schritt.
 
-Im Projektarchiv lassen sich PlantBuddy, Homelab, Portal Islands, Dashboard und Escape the Tide direkt auswählen und über eigene Sprungziele verlinken. Ohne JavaScript sind alle fünf Projektartikel untereinander lesbar.
+Im Projektarchiv lassen sich PlantBuddy, SkillSwap, ParkPrime, Homelab, Portal Islands, Dashboard und Escape the Tide direkt auswählen und über eigene Sprungziele verlinken. Jedes Projekt hat einen aufklappbaren Bereich «Projektdetails». Ohne JavaScript sind alle sieben Projektartikel untereinander lesbar.
 
-Der Rundgang zeigt jedes Projekt zehn Sekunden lang. Hover und blosser Tastaturfokus lassen ihn weiterlaufen. Wer einen Projektlink anklickt oder mit Enter aktiviert, wählt das Projekt aus und pausiert den Rundgang dauerhaft. Auch «Pause» hält ihn an. Erst «Start» beginnt ein volles neues Intervall. Ausserhalb des Sichtfelds oder bei verborgenem Tab ruht der Timer. Bei einem Projekt-Direktlink oder reduzierter Bewegung startet der Rundgang pausiert.
+Der Rundgang («Projektrundgang» unter der Liste) zeigt jedes Projekt zehn Sekunden lang. Hover und blosser Tastaturfokus lassen ihn weiterlaufen. Wer einen Projektlink anklickt oder mit Enter aktiviert, wählt das Projekt aus und pausiert den Rundgang dauerhaft. Auch «Pause» hält ihn an, und das Öffnen von «Projektdetails» pausiert ihn dauerhaft. Beim Wechsel des Projekts schliessen sich die Details. Erst «Start» beginnt ein volles neues Intervall. Ausserhalb des Sichtfelds oder bei verborgenem Tab ruht der Timer. Bei einem Projekt-Direktlink oder reduzierter Bewegung startet der Rundgang pausiert.
 
 [Live-Seite auf GitHub Pages](https://titoa123.github.io/portfolio-page/)
 
@@ -21,7 +21,7 @@ Der Rundgang zeigt jedes Projekt zehn Sekunden lang. Hover und blosser Tastaturf
 index.html         Startseite mit allen Abschnitten und Projektartikeln
 css/styles.css     Layout, Typografie, Fokus und Bilddarstellung
 js/main.js         Projektauswahl, Rundgang, Navigation und Jahresanzeige
-assets/projekte/   Fünf WebP-Motive für Miniaturen und Grossansichten
+assets/projekte/   Sieben WebP-Motive für Miniaturen und Grossansichten
 assets/seiten/     Bilder für Start, Profil und Hobbys
 CHANGELOG.md       Änderungen und Prüfergebnisse pro Arbeitspaket
 README.md          Projektübersicht
