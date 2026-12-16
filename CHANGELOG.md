@@ -1,5 +1,24 @@
 # Changelog
 
+## Überarbeitung Ü19 – Hobbys und Footer
+
+### Geändert
+
+- Hobbys: Zu Wandern, Reisen und Leichtathletik steht je ein kurzer Satz in der Bildunterschrift. Die Beschriftung «Sprint» heisst «Leichtathletik» und nennt den Sprint, das Nachwuchsengagement bei der LV Thun stand bereits vorher dort. Die Fotogalerie und die Platzreservierung über die intrinsischen WebP-Masse bleiben unverändert.
+- Footer: Name, Jahr (weiterhin per JavaScript aktualisiert) und «Zurück zum Seitenanfang» (`href="#"`, funktioniert ohne JavaScript).
+
+### Warum
+
+Der Rücksprung zielt bewusst auf `#` und nicht auf `#start`. Bei 320 px bleibt der Startabschnitt unter der zweizeiligen, mitscrollenden Kopfzeile stehen, `#start` endete dort bei 115 px Scrollposition. `#` scrollt ganz nach oben. Die Sätze zu Wandern und Reisen sind bewusst neutral gehalten. Es werden keine Erlebnisse oder Angaben erfunden. LinkedIn ist nicht eingebaut, weil keine Freigabe und keine bestätigte Adresse vorliegt. Es gibt weder einen Kontaktabschnitt noch GitHub-Verlinkungen.
+
+### Getestet
+
+Chromium (Playwright 1.63.0, headless) bei 320, 768, 1024 und 1440 px, 16 Prüfungen, alle bestanden: Bei zurückgehaltenen Hobbybildern und anschliessender Freigabe verschoben sich Beschriftungen und Footer um 0 px. Kein horizontaler Überlauf, auch bei 200 % Schrift. Rücksprung landet bei Scrollposition 0 und die Navigation markiert «Start». Keine Konsolenfehler. Sichtprüfung bei 1440 px. Firefox, WebKit, Screenreader und Touch-Hardware nicht geprüft.
+
+### Offen
+
+Persönliche Sätze zu Wandern, Reisen und Leichtathletik, sobald sie vorliegen. LinkedIn und weitere Kontaktwege nach ausdrücklicher Freigabe.
+
 ## Überarbeitung Ü18 – Startseite und Navigation
 
 ### Geändert
