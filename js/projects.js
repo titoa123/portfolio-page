@@ -2,8 +2,10 @@
 // und in der Auswahl der Startseite dargestellt. Das HTML enthält denselben Inhalt als Rückfall,
 // damit die Seiten ohne JavaScript (oder wenn die Datei nicht lädt) lesbar bleiben.
 import { el } from './dom.js';
+import { rootPath, t } from './i18n.js';
 
-const dataUrl = new URL('../data/projects.json', import.meta.url);
+// Je Sprache eine eigene Datei: projects.json (Deutsch) und projects.en.json (Englisch).
+const dataUrl = new URL('../data/' + t.dataFile, import.meta.url);
 let projectsPromise;
 
 // Die Datei wird pro Seitenaufruf nur einmal geladen und von mehreren Modulen genutzt.
@@ -19,7 +21,8 @@ export function loadProjectData() {
 }
 
 function renderImage({ src, width, height, alt, lazy }) {
-  return el('img', { src, width, height, loading: lazy ? 'lazy' : null, alt });
+  // Bildpfade in den Daten gelten ab dem Hauptordner, englische Seiten liegen in en/.
+  return el('img', { src: rootPath + src, width, height, loading: lazy ? 'lazy' : null, alt });
 }
 
 function renderPrototype({ embed, title, caption, linkText, linkHref }) {
@@ -49,7 +52,7 @@ function renderArticle(project) {
     el('p', {}, project.text));
 
   if (project.tools) {
-    intro.append(el('ul', { class: 'tools', 'aria-label': 'Technologien' },
+    intro.append(el('ul', { class: 'tools', 'aria-label': t.technologies },
       ...project.tools.map((tool) => el('li', {}, tool))));
   }
 
@@ -58,7 +61,7 @@ function renderArticle(project) {
     renderImage(project.bild),
     project.prototyp ? renderPrototype(project.prototyp) : '',
     el('details', { class: 'project-more' },
-      el('summary', {}, 'Projektdetails'),
+      el('summary', {}, t.projectDetails),
       el('dl', {}, ...project.details.map(renderDetail))));
 }
 
@@ -84,7 +87,7 @@ function renderStartPicks(container, projects) {
 
   container.replaceChildren(...picks.map((project) =>
     el('li', {},
-      el('a', { href: 'projekte.html#' + project.id },
+      el('a', { href: t.projectsPage + '#' + project.id },
         renderImage({ ...project.bild, lazy: true }),
         el('span', { class: 'pick-name' }, project.name),
         el('span', { class: 'pick-kind' }, project.startseite.label)))));
