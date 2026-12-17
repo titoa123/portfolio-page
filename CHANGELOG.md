@@ -1,5 +1,44 @@
 # Changelog
 
+## 2026-12-17 – Startseite: Links zu den Seiten und Kontakt
+
+### Neu
+- Startseite: Abschnitt «Mehr über mich» mit Links zu Mein Weg, Projekte und Hobbys, jeweils mit einem Satz, der nur Belegtes nennt.
+- Startseite: Abschnitt «Schreib mir» mit E-Mail-Link (`mailto:`) und sichtbarer Adresse. Die Adresse hat der Projektinhaber für die Veröffentlichung angegeben. Kein LinkedIn-Link, weil es kein Profil gibt.
+- Skills: Bemerkung «Werkzeuge und Themen aus Beruf, Studium und eigenen Projekten.» neben der Überschrift.
+
+### Getestet
+Chromium, 320, 390 und 1440 px: kein horizontaler Überlauf auf Start und Mein Weg, ein `h1`, Sichtprüfung der Startseite bei 1440 px. Der `mailto:`-Link wurde nicht in einem Mailprogramm geöffnet.
+
+## 2026-12-17 – Skill-Tags: Diagramme, Methoden, Werkzeuge
+
+### Geändert
+Nach Angabe des Projektinhabers ergänzt: «UML-Diagramme» (Oberbegriff statt einzelner Diagrammarten) bei Requirements Engineering, «Agile Methoden (Scrum, Kanban)» und «Miro» bei Projektmanagement und Zusammenarbeit. Jira nutzt er nicht und steht nicht dort.
+
+## 2026-12-17 – Skill-Tags erweitert
+
+### Geändert
+Die Tags bei den Skills sind ergänzt. Requirements Engineering: Projektauftrag, Systemziele, MVP-Scope und UML (UML nach Angabe des Projektinhabers). Projektmanagement und Zusammenarbeit: Business Model, Pitching, Abschlusspräsentation. Softwareentwicklung und Design: TypeScript, Vue 3, Vite, Node.js, Strapi, REST-API, SQLite, PostgreSQL, Jupyter Notebook, Java, Fabric, C#, GitHub Actions. IT-Infrastruktur: LXC-Container, Docker Compose, Home Assistant. Alle Tags ausser UML stehen schon bei den Projekten auf `projekte.html` und sind dort belegt.
+
+### Offen
+Weitere Werkzeuge und Methoden, die der Projektinhaber genutzt hat (z. B. weitere Diagrammarten), sind noch zu nennen.
+
+## 2026-12-17 – Zeitstrahl-Linie am Seitenanfang, ParkPrime-Beitrag
+
+### Korrigiert
+Beim Öffnen von «Mein Weg» war die goldene Linie schon fast bis zum vierten Punkt gefüllt, während die Punkte noch grau waren. Ursache: Die Füllkante stand fest bei 55 % der Fensterhöhe, auf grossen Fenstern lag deshalb ein Grossteil des Zeitstrahls schon «dahinter». Jetzt ist ganz oben nur der erste Punkt erreicht und die Linie noch leer. Mit dem Scrollen wandert die Füllkante bis auf etwa die Mitte des Fensters. Geprüft mit Skript bei 1440×900, 1920×1080, 390×844 und 1024×600: oben nur Schritt 1 erreicht, am Ende alles gefüllt.
+
+### Geändert
+ParkPrime, Mein Beitrag: «Der gesamte technische Teil einschliesslich des Python-Notebooks, in alleiniger Verantwortung».
+
+## 2026-12-17 – Projektdetails vereinheitlicht
+
+### Geändert
+Die Projektdetails sind nach den neuen Angaben geprüft. Die drei Studienprojekte folgen jetzt derselben Reihenfolge (Kontext, Ausgangslage, Ergebnis im Team, Mein Beitrag, Stand). Bei SkillSwap heisst «Umfang im Team» jetzt «Ergebnis im Team», steht vor «Mein Beitrag», und ein Stand («Umgesetzte Plattform.») ist ergänzt. Bei Portal Islands heisst «Umsetzung» jetzt «Umfang», wie bei Escape the Tide. Alle übrigen Angaben blieben nach der Prüfung unverändert, weil sie zu den Angaben des Projektinhabers passen.
+
+### Getestet
+Chromium, Sichtprüfung der Projektdetails, kein horizontaler Überlauf.
+
 ## 2026-12-17 – Projekttexte geprüft und überarbeitet
 
 ### Geändert
