@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-17 – Hobby Technik mit Bild, Hobby-Teaser persönlicher
+
+### Neu
+Das Kapitel «Technik» auf `hobbys.html` hat ein Bild (`assets/seiten/technik.webp`, 900×669 px, WebP, ca. 52 KB, Rand im Ton des Seitenhintergrunds). Es ist das vom Projektinhaber gelieferte Motiv, aus dem PNG in WebP umgewandelt.
+
+### Geändert
+Der Hobby-Teaser auf der Startseite zählt nicht mehr alle Hobbys auf, sondern lautet: «In meiner Freizeit bin ich gern unterwegs und beschäftige mich privat mit Technik.» Belegt sind Wandern und Reisen («unterwegs») und der private Technikbereich auf der Hobbyseite. Die Leichtathletik ist dort als früher beschrieben und bleibt deshalb ungenannt.
+
+### Getestet
+Chromium (Playwright, lokaler Server): index.html und hobbys.html bei 320, 768, 1024 und 1440 px, mit und ohne JavaScript: kein horizontaler Überlauf, alle Bilder geladen, keine Konsolenfehler, Sichtprüfung des Kapitels Technik bei 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
+
 ## 2026-12-17 – Startseite: Projekte und Teaser (Konzept C3)
 
 ### Neu
