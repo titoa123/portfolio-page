@@ -1,5 +1,22 @@
 # Changelog
 
+## Überarbeitung Ü30 – Projektdaten aus JSON-Datei
+
+### Neu
+Die sieben Projekte stehen in `data/projects.json` (Nummer, Art, Name, Text, Technologien, Bild mit Massen und Alternativtext, Prototyp, Projektdetails, Auswahl für die Startseite). Das Modul `js/projects.js` lädt die Datei und baut daraus die Projektliste auf `projekte.html` und die drei Projektbilder in der Auswahl auf `index.html`. Ein kleiner Helfer (`js/dom.js`) erzeugt die Elemente, Texte werden dabei immer als Text eingefügt.
+
+### Geändert
+Das HTML enthält denselben Inhalt weiterhin statisch. Es dient als Rückfall: Ohne JavaScript oder wenn die Datei nicht lädt, bleiben die Seiten vollständig lesbar. Beim Austausch bleiben bereits aufgeklappte Projektdetails offen.
+
+### Warum
+Die Projektdaten haben so eine zentrale Quelle, die auch für weitere Funktionen (Skills-Übersicht) genutzt wird. Eine Lösung ohne Doppelung würde einen Build-Schritt brauchen, der für dieses Projekt ausgeschlossen ist. Deshalb gilt: Wer ein Projekt ändert, passt `data/projects.json` und das statische HTML an. Dass beide denselben Stand haben, wurde im Test geprüft.
+
+### Getestet
+Chromium (Playwright, lokaler Server): Das aus der JSON-Datei gebaute DOM von `projekte.html` und der Startseiten-Auswahl ist mit dem statischen HTML identisch (Elemente, Attribute und Texte verglichen). Datei nicht erreichbar (404 simuliert): alle sieben Projekte bleiben stehen. Ohne JavaScript unverändert. Direktlinks `projekte.html#skillswap` springen zum Projekt. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
+
+### Offen
+Die Pflege an zwei Stellen (JSON und HTML), siehe «Warum».
+
 ## Überarbeitung Ü29 – JavaScript in Module aufgeteilt
 
 ### Geändert

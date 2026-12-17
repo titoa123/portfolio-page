@@ -1,0 +1,337 @@
+{
+  "projekte": [
+    {
+      "id": "plantbuddy",
+      "nr": "01",
+      "art": "Studium, im Team",
+      "name": "PlantBuddy",
+      "text": "In WGs und Büros kümmern sich oft mehrere Personen um dieselben Pflanzen. Dafür haben wir im Modul WPR1 ein App-Konzept erarbeitet. Im Team entstanden der Projektauftrag, die Systemziele und die Grobanforderungen, unter anderem für Pflegeaufgaben und Erinnerungen. Mein Beitrag lag im Requirements Engineering, im Business Model und im Pitching.",
+      "bild": {
+        "src": "assets/projekte/plantbuddy.webp",
+        "width": 860,
+        "height": 560,
+        "alt": "Zimmerpflanze mit runden Blättern in einem beigen Topf",
+        "lazy": false
+      },
+      "details": [
+        {
+          "label": "Kontext",
+          "value": "Teamarbeit im Studium, Modul WPR1, 3. Semester, Team mit fünf Personen"
+        },
+        {
+          "label": "Ausgangslage",
+          "value": "Mehrere Personen teilen sich die Pflege der Pflanzen. PlantBuddy soll klären, wer wofür zuständig ist."
+        },
+        {
+          "label": "Ergebnis im Team",
+          "value": "Projektauftrag, Systemziele und Grobanforderungen, unter anderem für Pflegeaufgaben und Erinnerungen"
+        },
+        {
+          "label": "Mein Beitrag",
+          "value": "Requirements Engineering, Business Model und Pitching"
+        },
+        {
+          "label": "Stand",
+          "value": "Konzept, nicht umgesetzt."
+        }
+      ],
+      "skills": [
+        "Projektauftrag",
+        "Systemziele",
+        "Grobanforderungen",
+        "Business Model",
+        "Pitching",
+        "Teamarbeit"
+      ]
+    },
+    {
+      "id": "skillswap",
+      "nr": "02",
+      "art": "Studium, im Team",
+      "name": "SkillSwap",
+      "text": "SkillSwap ist eine Plattform, auf der Personen ihre Fähigkeiten und Dienstleistungen gegenseitig anbieten und tauschen. Wir haben sie im Studium im Team umgesetzt. Ich war für Frontend und Backend zuständig.",
+      "tools": [
+        "Vue 3",
+        "TypeScript",
+        "Node.js",
+        "Strapi",
+        "SQLite",
+        "REST-API"
+      ],
+      "bild": {
+        "src": "assets/projekte/skillswap.webp",
+        "width": 870,
+        "height": 580,
+        "alt": "Zwei goldene Profilkarten mit Symbolen für verschiedene Fähigkeiten, verbunden durch einen leuchtenden Bogen",
+        "lazy": true
+      },
+      "details": [
+        {
+          "label": "Kontext",
+          "value": "Teamarbeit im Studium, Modul WSEG, 4. Semester, Team mit fünf Personen"
+        },
+        {
+          "label": "Ergebnis im Team",
+          "value": "Registrierung und Login, Verwaltung von Fähigkeiten, Tauschanfragen, API-Tests und Abschlusspräsentation"
+        },
+        {
+          "label": "Mein Beitrag",
+          "value": "Frontend und Backend"
+        },
+        {
+          "label": "Stand",
+          "value": "Umgesetzte Plattform."
+        }
+      ],
+      "skills": [
+        "Teamarbeit"
+      ]
+    },
+    {
+      "id": "parkprime",
+      "nr": "03",
+      "art": "Studium, im Team",
+      "name": "ParkPrime",
+      "text": "«Praktisch parkieren»: Im Modul WPR2 haben wir im Team ein Konzept für Parkhäuser und Park-and-Ride-Anlagen in Bern erarbeitet. Der Prototyp vergleicht Parkmöglichkeiten am Ziel nach Zeit und Kosten. Entstanden sind ein klickbarer Figma-Prototyp, ein Produktbericht mit technischem Konzept und ein Python-Notebook als Proof of Concept. Den gesamten technischen Teil habe ich allein verantwortet.",
+      "tools": [
+        "Figma",
+        "Python",
+        "Jupyter Notebook"
+      ],
+      "bild": {
+        "src": "assets/projekte/parkprime.webp",
+        "width": 870,
+        "height": 580,
+        "alt": "Modell eines mehrstöckigen Parkhauses mit Wendelrampe und Einfahrt mit Schranke, warm beleuchtet",
+        "lazy": true
+      },
+      "prototyp": {
+        "embed": "https://embed.figma.com/proto/uaQTeNmRjH52J5WrLJ1Tjk?embed-host=share&scaling=contain&hide-ui=1&bg-color=100e0c",
+        "title": "Klickbarer Figma-Prototyp von ParkPrime (MVP)",
+        "caption": "Den Prototyp kann man hier direkt durchklicken oder {link}.",
+        "linkText": "in Figma öffnen",
+        "linkHref": "https://www.figma.com/design/uaQTeNmRjH52J5WrLJ1Tjk"
+      },
+      "details": [
+        {
+          "label": "Kontext",
+          "value": "Teamarbeit im Studium, Modul WPR2, 5. Semester, Team mit sechs Personen"
+        },
+        {
+          "label": "Ausgangslage",
+          "value": "Die Stadt Bern will den Individualverkehr aus der Innenstadt und den Quartieren fernhalten. Der Fokus liegt deshalb auf Parkhäusern und Park-and-Ride, nicht auf Strassenparkplätzen."
+        },
+        {
+          "label": "Ergebnis im Team",
+          "value": "User Stories, MVP-Scope, Figma-Prototyp (MVP), Produktbericht mit technischem Konzept und ein Python-Notebook (Jupyter) als Proof of Concept"
+        },
+        {
+          "label": "Mein Beitrag",
+          "value": "Der gesamte technische Teil einschliesslich des Python-Notebooks, in alleiniger Verantwortung"
+        },
+        {
+          "label": "Stand",
+          "value": "Konzept mit Prototyp und Proof of Concept, keine lauffähige Anwendung. Der Prototyp deckt nur den MVP ab, «Navigation starten» führt zu Google Maps."
+        },
+        {
+          "label": "Showroom",
+          "value": {
+            "text": "ParkPrime im Showroom ansehen",
+            "href": "https://showroom-bcs.digisus-lab.ch/parkprime-clever-parkieren-entspannt-ankommen/"
+          }
+        }
+      ],
+      "skills": [
+        "Teamarbeit",
+        "User Stories",
+        "MVP-Scope",
+        "Prototyping"
+      ]
+    },
+    {
+      "id": "homelab",
+      "nr": "04",
+      "art": "Eigenes Projekt",
+      "name": "Homelab",
+      "text": "Das Homelab ist meine Lern- und Betriebsumgebung für selbst gehostete Anwendungen, Heimautomatisierung und Gameserver. Es läuft auf Proxmox mit virtuellen Maschinen und Containern.",
+      "tools": [
+        "Proxmox",
+        "Docker Compose",
+        "Home Assistant",
+        "Netzwerksegmentierung",
+        "Datensicherung"
+      ],
+      "bild": {
+        "src": "assets/projekte/homelab.webp",
+        "width": 865,
+        "height": 595,
+        "alt": "Offenes Computergehäuse mit Lüfter und Kühlkörper",
+        "lazy": true
+      },
+      "details": [
+        {
+          "label": "Art",
+          "value": "Eigenes Projekt, laufend in Betrieb und im Ausbau"
+        },
+        {
+          "label": "Technik",
+          "value": "Proxmox mit virtuellen Maschinen und LXC-Containern, Anwendungen mit Docker Compose, Home Assistant in einer eigenen VM"
+        },
+        {
+          "label": "Aufbau",
+          "value": "Öffentlich erreichbare Gameserver laufen in einem eigenen Netzbereich, getrennt von der internen Verwaltung. Gesichert werden die Container, die Sicherungen kopiere ich zusätzlich extern."
+        },
+        {
+          "label": "Mein Beitrag",
+          "value": "Seit 2025 plane und dokumentiere ich den Aufbau. Dienste, Zugriffe und Sicherungen richte ich selbst ein und teste sie."
+        },
+        {
+          "label": "Geplant",
+          "value": "Geplant ist, die Sicherungen und das Monitoring weiter auszubauen."
+        }
+      ],
+      "startseite": {
+        "reihenfolge": 3,
+        "label": "Privat"
+      },
+      "skills": [
+        "Virtualisierung",
+        "LXC-Container",
+        "Gameserver"
+      ]
+    },
+    {
+      "id": "portal-islands",
+      "nr": "05",
+      "art": "Eigenes Projekt",
+      "name": "Portal Islands",
+      "text": "Portal Islands ist eine Minecraft-Mod mit Expeditionen auf zehn eigens gestalteten Inseln, vom Leuchtturm über die Mine bis zum Dschungeltempel. Spieler reisen über Portale hin und kehren über ein Rückkehrportal zu ihrem Ausgangspunkt zurück. Die Mod ist noch in Entwicklung.",
+      "tools": [
+        "Java",
+        "Fabric",
+        "GitHub Actions"
+      ],
+      "bild": {
+        "src": "assets/projekte/portal-islands.webp",
+        "width": 860,
+        "height": 598,
+        "alt": "Schwebende Felseninsel mit Bäumen und Steinbogen auf einem runden Sockel, von einem goldenen Blitz durchzogen",
+        "lazy": true
+      },
+      "details": [
+        {
+          "label": "Art",
+          "value": "Eigenes Projekt, Minecraft-Mod, in Entwicklung und noch nicht veröffentlicht"
+        },
+        {
+          "label": "Spielablauf",
+          "value": "Expeditionen auf zehn Inseln, Rückkehr über ein Rückkehrportal, eine ausbaubare eigene Insel mit Zentrallager, ein Wellenmodus («Last Stand»), Händler und ein Fortschritt mit neuer, stärkerer Ausrüstung. Der Mehrspielerbetrieb ist vorgesehen."
+        },
+        {
+          "label": "Umfang",
+          "value": "Spielmechaniken und Spielzustände wie Speicherung und Rückkehr, Oberflächen für Zentrallager und Menüs, Inselgeneratoren, Texte auf Deutsch und Englisch sowie automatisierte Tests"
+        },
+        {
+          "label": "Mein Beitrag",
+          "value": "Ich habe die Spielmechaniken und den Funktionsumfang definiert und die KI-gestützte Umsetzung gesteuert."
+        }
+      ],
+      "startseite": {
+        "reihenfolge": 1,
+        "label": "Privat"
+      }
+    },
+    {
+      "id": "dashboard",
+      "nr": "06",
+      "art": "Eigenes Projekt",
+      "name": "Dashboard",
+      "text": "Das Dashboard ist meine private Web-Startseite für den Alltag. Es zeigt Termine, Aufgaben, Wetter und ÖV-Verbindungen auf einen Blick und bietet eigene Bereiche für Links und den Lernfortschritt. Es läuft und ich nutze es im privaten Netzwerk.",
+      "tools": [
+        "Vue 3",
+        "Vite",
+        "TypeScript",
+        "Strapi 5",
+        "PostgreSQL"
+      ],
+      "bild": {
+        "src": "assets/projekte/dashboard.webp",
+        "width": 870,
+        "height": 575,
+        "alt": "Tablet mit Kacheln für Kalender, Wetter, öffentlichen Verkehr und Aufgaben",
+        "lazy": true
+      },
+      "details": [
+        {
+          "label": "Art",
+          "value": "Eigenes Projekt, lauffähig und im privaten Netzwerk in Nutzung"
+        },
+        {
+          "label": "Funktionen",
+          "value": "Kalenderübersicht für drei Tage, Aufgaben nach Fälligkeit, Wetter mit Stundenverlauf, ÖV-Verbindungen mit Verspätungsangaben, Sammlung von Apps und Links, Lernübersicht mit Notizen, Hell-Dunkel-Modus und Installation als Progressive Web App"
+        },
+        {
+          "label": "Datenquellen",
+          "value": "Kalender aus Google Kalender, Wetter von Open-Meteo, ÖV-Daten von transport.opendata.ch"
+        },
+        {
+          "label": "Mein Beitrag",
+          "value": "Ich habe die Funktionen definiert und die KI-gestützte Umsetzung gesteuert."
+        },
+        {
+          "label": "Geplant",
+          "value": "Geplant sind weitere Bereiche, etwa Kennzahlen zum Homelab."
+        }
+      ],
+      "startseite": {
+        "reihenfolge": 2,
+        "label": "Privat"
+      },
+      "skills": [
+        "Strapi"
+      ]
+    },
+    {
+      "id": "escape-the-tide",
+      "nr": "07",
+      "art": "Eigenes Projekt",
+      "name": "Escape the Tide",
+      "text": "Escape the Tide ist ein rundenbasiertes Taktikrätsel: Die Spielfigur muss den Leuchtturm erreichen, bevor die Flut sie einholt. Mit jedem gültigen Zug breitet sich das Wasser aus. Vor dem ersten Zug setzt man eine Barriere, die Wasser und Figur gleichermassen blockiert. Es gibt eine spielbare Entwicklungsversion im Browser.",
+      "tools": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "C#"
+      ],
+      "bild": {
+        "src": "assets/projekte/escape-the-tide.webp",
+        "width": 870,
+        "height": 582,
+        "alt": "Spielfeld aus Steinblöcken mit Wasser, einer Holzbarriere und einer Zielflagge",
+        "lazy": true
+      },
+      "details": [
+        {
+          "label": "Art",
+          "value": "Eigenes Spielprojekt, Taktikrätsel, spielbare Entwicklungsversion im Browser"
+        },
+        {
+          "label": "Spielprinzip",
+          "value": "Das Wasser breitet sich mit jedem gültigen Zug auf angrenzende Felder aus, eine Vorschau zeigt die nächsten überfluteten Felder. Die Barriere vor dem ersten Zug schützt den Weg, kann aber auch den Ausgang versperren."
+        },
+        {
+          "label": "Umfang",
+          "value": "50 Level in zehn Kapiteln. Steuerung mit Pfeiltasten oder WASD, auf dem Touchscreen mit Steuerkreuz oder direktem Antippen. Der Fortschritt wird lokal gespeichert, nach dem ersten Laden ist das Spiel auch offline spielbar."
+        },
+        {
+          "label": "Technik",
+          "value": "Die Spiellogik ist in C# geschrieben und wird für den Browser nach JavaScript übersetzt. Die Karten liegen als JSON-Daten vor, die hinterlegten Lösungswege aller Level sind automatisiert geprüft."
+        },
+        {
+          "label": "Mein Beitrag",
+          "value": "Ich habe die Spielregeln und den Funktionsumfang definiert und die KI-gestützte Umsetzung gesteuert, unter anderem bei der Erweiterung auf 50 Level, die Touch-Steuerung und die Bedienung der Barriere."
+        }
+      ]
+    }
+  ]
+}
