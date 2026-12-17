@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-17 – Projektdetails vereinheitlicht
+
+### Geändert
+Die Projektdetails sind nach den neuen Angaben geprüft. Die drei Studienprojekte folgen jetzt derselben Reihenfolge (Kontext, Ausgangslage, Ergebnis im Team, Mein Beitrag, Stand). Bei SkillSwap heisst «Umfang im Team» jetzt «Ergebnis im Team», steht vor «Mein Beitrag», und ein Stand («Umgesetzte Plattform.») ist ergänzt. Bei Portal Islands heisst «Umsetzung» jetzt «Umfang», wie bei Escape the Tide. Alle übrigen Angaben blieben nach der Prüfung unverändert, weil sie zu den Angaben des Projektinhabers passen.
+
+### Getestet
+Chromium, Sichtprüfung der Projektdetails, kein horizontaler Überlauf.
+
 ## 2026-12-17 – Projekttexte geprüft und überarbeitet
 
 ### Geändert
