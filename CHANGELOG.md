@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-17 – Projekttexte geprüft und überarbeitet
+
+### Geändert
+- PlantBuddy: Der doppelte Hinweis «nicht umgesetzt» steht nur noch im Stand («Konzept, nicht umgesetzt.»).
+- SkillSwap: Modul WSEG ergänzt, «Gruppenarbeit» heisst «Teamarbeit», die Zeile «Ziel» entfällt, weil sie den Einstiegstext wiederholte.
+- ParkPrime: Der Prototyp vergleicht Parkmöglichkeiten am Ziel nach Zeit und Kosten (statt der unklaren «Berechnung ab frei wählbarem Startpunkt»). Das Python-Notebook (Jupyter) als Proof of Concept ist ergänzt, auch als Technologie und im Ergebnis. «Navigation starten» führt laut Stand zu Google Maps.
+- Homelab: Die Trennung der Gameserver steht nur noch im Aufbau.
+- Portal Islands: «Aufstieg zu Netherite-Ausrüstung» heisst «Fortschritt mit neuer, stärkerer Ausrüstung» (der Begriff war ohne Minecraft-Kenntnis unverständlich und nicht belegt).
+- Dashboard: Der Satz «Die Bilddarstellung zeigt Beispieldaten» entfällt. Er stammte aus der Zeit, als das Dashboard noch als Konzept galt.
+- Escape the Tide: «übersetzt» statt «übertragen», Beitrag leicht geglättet.
+
+### Getestet
+Chromium, Sichtprüfung der Projektseite, kein horizontaler Überlauf. Die Texte stammen aus den Angaben des Projektinhabers vom 17.12.2026.
+
 ## 2026-12-17 – Korrekturen Mein Weg, Hobbys und Projekte
 
 ### Korrigiert
