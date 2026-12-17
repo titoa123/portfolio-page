@@ -13,6 +13,7 @@ Persönliches Portfolio für das Modul Web Engineering an der BFH, umgesetzt mit
 | Projekte | `projekte.html` | PlantBuddy, SkillSwap, ParkPrime, Homelab, Portal Islands, Dashboard und Escape the Tide gross untereinander, jeweils mit aufklappbaren «Projektdetails», dazu der Abschnitt «Quellcode auf GitHub» |
 | Hobbys | `hobbys.html` | Ein Kapitel pro Hobby (vier Hobbys) |
 | (Weiterleitung) | `ueber-mich.html` | Leitet auf `mein-weg.html` um |
+| (Fehlerseite) | `404.html` | Wird von GitHub Pages bei unbekannten Adressen angezeigt, mit Button zur Startseite |
 
 Alle Seiten funktionieren ohne JavaScript.
 
@@ -49,6 +50,7 @@ projekte.html      Alle sieben Projekte und GitHub-Abschnitt
 mein-weg.html      Zeitstrahl, Was ich daraus mache, Skills, Skills-Übersicht
 hobbys.html        Hobbys als Kapitel
 ueber-mich.html    Nur noch Weiterleitung auf mein-weg.html
+404.html            Fehlerseite für unbekannte Adressen (absolute Pfade)
 css/styles.css     Layout, Typografie, Fokus und Bilddarstellung
 js/                ES-Module (main.js, footer.js, redirect.js, timeline.js,
                    projects.js, skill-matrix.js, github.js, dom.js)
@@ -59,7 +61,7 @@ CHANGELOG.md       Änderungen und Prüfergebnisse pro Arbeitspaket
 README.md          Projektübersicht
 ```
 
-Die Ressourcenpfade sind relativ, damit die Seite auch unter dem GitHub-Pages-Pfad `/portfolio-page/` lädt.
+Die Ressourcenpfade sind relativ, damit die Seite auch unter dem GitHub-Pages-Pfad `/portfolio-page/` lädt. Ausnahme ist `404.html` mit absoluten Pfaden, weil sie unter beliebigen Adressen ausgeliefert wird.
 
 ## Lokal starten
 

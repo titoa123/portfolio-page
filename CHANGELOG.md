@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-17 – Eigene 404-Seite](#2026-12-17--eigene-404-seite)
 - [2026-12-17 – Prüfung in Firefox und WebKit](#2026-12-17--prüfung-in-firefox-und-webkit)
 - [2026-12-17 – ParkPrime-Prototyp: Startbildschirm festgelegt](#2026-12-17--parkprime-prototyp-startbildschirm-festgelegt)
 - [Überarbeitung Ü33 – Gesamtprüfung](#überarbeitung-ü33--gesamtprüfung)
@@ -80,6 +81,17 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-17 – Eigene 404-Seite
+
+### Neu
+`404.html` im Stammverzeichnis: Bei einer Adresse, die es unter `/portfolio-page/` nicht gibt, zeigt GitHub Pages diese Seite statt der grauen Standardseite. Sie hat dieselbe Kopfzeile, Fusszeile und Gestaltung wie die übrigen Seiten, den Titel «Seite nicht gefunden», einen kurzen Satz und den Button «Zur Startseite». Sie ist für Suchmaschinen ausgeblendet (`noindex`).
+
+### Warum
+Besuchende mit einem veralteten oder falsch getippten Link kommen so mit einem Klick zurück. Die Seite wird unter beliebigen Adressen ausgeliefert, deshalb verwendet sie absolute Pfade (`/portfolio-page/...`) für Stil, Skript, Bilder und Links. Das ist die einzige Stelle mit absoluten Pfaden.
+
+### Getestet
+Chromium (Playwright, lokaler Server unter dem Pfad `/portfolio-page/`): Seite bei 390 und 1440 px, kein horizontaler Überlauf, Stil, Navigation und Button funktionieren. HTML mit dem Nu Html Checker ohne Meldungen. Nach dem Veröffentlichen mit einer absichtlich falschen Adresse zu prüfen.
 
 ## 2026-12-17 – Prüfung in Firefox und WebKit
 
