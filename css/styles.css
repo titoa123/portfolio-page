@@ -457,10 +457,12 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 
 /* ParkPrime: eingebetteter Figma-Prototyp im Handy-Rahmen, feste Proportionen gegen Layoutverschiebung */
 .project-details .prototype { grid-column: 1 / -1; margin: 0; display: grid; justify-items: center; gap: var(--space-s); min-width: 0; }
-/* Der Prototyp hat Handy-Proportionen (9:19). Figma lässt rundherum Rand, darum wird die Einbettung
-   leicht vergrössert (--prototype-zoom) und vom Rahmen beschnitten, damit der Prototyp den Rahmen fast füllt. */
-.prototype-frame { --prototype-zoom: 1.28; width: min(100%, 18rem); aspect-ratio: 9 / 19; overflow: hidden; background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius); }
-.prototype-frame iframe { display: block; width: 100%; height: 100%; border: 0; background: var(--color-bg); transform: scale(var(--prototype-zoom)); }
+/* Der Prototyp hat Handy-Proportionen (9:19). Rahmen wie eine schmale Handy-Blende.
+   Figma lässt um den Prototyp Rand. Die Einbettung ist darum grösser als der sichtbare Ausschnitt
+   (--prototype-zoom, echte Grösse statt Skalierung, damit sie scharf bleibt) und wird beschnitten. */
+.prototype-frame { width: min(100%, 18rem); aspect-ratio: 9 / 19; padding: .4rem; background: #000; border: 1px solid var(--color-border); border-radius: 2.25rem; }
+.prototype-screen { --prototype-zoom: 1.28; position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 1.85rem; background: var(--color-bg); }
+.prototype-screen iframe { position: absolute; top: 50%; left: 50%; display: block; width: calc(var(--prototype-zoom) * 100%); height: calc(var(--prototype-zoom) * 100%); border: 0; transform: translate(-50%, -50%); }
 .prototype figcaption { max-width: 36rem; font: .95rem/1.5 var(--font-body); color: var(--color-muted); text-align: center; text-wrap: balance; }
 @media (min-width: 64rem) {
   .project-details .prototype { grid-row: 2; }
