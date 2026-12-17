@@ -34,16 +34,22 @@ if (timeline) {
   const steps = [...timeline.children];
   let framePending = false;
 
+  // Punktmitte liegt .85rem unter dem Oberrand eines Schritts
+  const dotOffset = () => parseFloat(getComputedStyle(document.documentElement).fontSize) * 0.85;
+
   const updateProgress = () => {
     framePending = false;
-    const box = timeline.getBoundingClientRect();
     // Die Füllung reicht bis auf etwa die Mitte des sichtbaren Bereichs.
     const fillEdge = window.innerHeight * 0.55;
-    const progress = Math.min(1, Math.max(0, (fillEdge - box.top) / box.height));
+    const offset = dotOffset();
 
-    timeline.style.setProperty('--progress', progress.toFixed(3));
     steps.forEach((step) => {
-      step.classList.toggle('is-reached', step.getBoundingClientRect().top <= fillEdge);
+      const box = step.getBoundingClientRect();
+      const dotY = box.top + offset;
+      const fill = Math.min(1, Math.max(0, (fillEdge - dotY) / box.height));
+
+      step.style.setProperty('--fill', fill.toFixed(3));
+      step.classList.toggle('is-reached', dotY <= fillEdge);
     });
   };
 
@@ -57,8 +63,10 @@ if (timeline) {
   const applyMotionPreference = () => {
     if (reducedMotion.matches) {
       timeline.classList.remove('is-scroll-driven');
-      timeline.style.removeProperty('--progress');
-      steps.forEach((step) => step.classList.remove('is-reached'));
+      steps.forEach((step) => {
+        step.style.removeProperty('--fill');
+        step.classList.remove('is-reached');
+      });
       window.removeEventListener('scroll', requestUpdate);
       window.removeEventListener('resize', requestUpdate);
     } else {

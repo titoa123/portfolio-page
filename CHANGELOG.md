@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-17 – Korrekturen Mein Weg, Hobbys und Projekte
+
+### Korrigiert
+- Zeitstrahl: Die goldene Linie beginnt jetzt genau am ersten Punkt und endet am letzten. Vorher lief eine durchgehende Linie mit festem Abstand oben und unten, die Füllung begann deshalb zwischen den Punkten. Jetzt zeichnet jeder Schritt das Linienstück bis zum nächsten Punkt (`--fill` je Schritt statt einer Variable für die ganze Liste).
+- Hobbys: Die Nummern ab 02 brachen um und wirkten uneinheitlich, weil die Serifenschrift Mediävalziffern verwendet. Nummern stehen jetzt in der Fliesstextschrift mit gleich breiten Ziffern, ohne Umbruch. Dasselbe gilt für die Nummern im Zeitstrahl.
+- ParkPrime: Der Prototyp wird mit `scaling=contain` eingebettet und der Rahmen um den Prototyp ist auf einen schlichten Rand im Seitenton reduziert (Seitenverhältnis 5:7). Die Bildunterschrift ist kürzer und gleichmässig umgebrochen.
+
+### Geändert
+- Rekrutenschule heisst «Rekrutenschule als Truppenbuchhalter». «Organisation von Softwarepräsentationen» heisst überall «Organisation von Events» (Zeitstrahl, Skill-Text, Tag).
+- Showroom-Link ohne Zusatz «(neuer Tab)», der Link öffnet weiterhin in einem neuen Tab.
+- Bei Homelab und Dashboard heisst das Feld «Weiterentwicklung» jetzt «Geplant», die Sätze beginnen mit «Geplant ist» beziehungsweise «Geplant sind».
+
+### Getestet
+Chromium, 390 und 1440 px: kein horizontaler Überlauf, Sichtprüfung der Linie, der Hobbys und der Projektseite. Der Figma-Prototyp lässt sich in der Prüfumgebung nicht laden (Hosts gesperrt), Rahmen und Skalierung sind deshalb im echten Browser zu kontrollieren.
+
 ## Überarbeitung Ü28 – Mein Weg und Hobbys als eigene Seiten
 
 ### Neu
