@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-17 – Skills: Bemerkung als Unterüberschrift
+
+### Geändert
+Die Bemerkung «Werkzeuge und Themen aus Beruf, Studium und eigenen Projekten.» steht als kleine Unterüberschrift direkt unter «Skills» (statt in der rechten Spalte). Sichtprüfung bei 1440 und 390 px nach Entwurf des Projektinhabers.
+
+## 2026-12-17 – ParkPrime-Prototyp scharf, Rahmen als Handy-Blende
+
+### Korrigiert
+Der Prototyp war unscharf, weil die Einbettung per CSS-`transform: scale` vergrössert wurde (Pixelbild wird hochskaliert). Jetzt ist der `iframe` echt um den Faktor `--prototype-zoom` (1.28) grösser und wird zentriert vom Rahmen beschnitten, Figma rendert ihn in der grösseren Fläche scharf. Der Rahmen ist eine schmale schwarze Handy-Blende (0.4 rem, stark gerundet) direkt um den Bildschirm.
+
+### Offen
+Wegen gesperrter Figma-Hosts in der Prüfumgebung nur die Geometrie geprüft (Rahmen 288×608 px bei 1440 px, kein Überlauf bei 320 px). Schärfe und Randabstand im echten Browser kontrollieren, der Zoom lässt sich an einer Stelle ändern.
+
 ## 2026-12-17 – Kontakt in der Fusszeile, Kontakttext
 
 ### Neu
