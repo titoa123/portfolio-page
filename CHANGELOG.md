@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-17 – PlantBuddy-Technologien, Angaben bestätigt
+
+### Neu
+PlantBuddy zeigt die Technologien «UML-Diagramme» und «Figma» (Angabe des Projektinhabers), in `projekte.html` und in `data/projects.json`. In der Skills-Übersicht erscheint Figma damit auch bei PlantBuddy.
+
+### Bestätigt
+Der Projektinhaber hat bestätigt: Java und Fabric bei Portal Islands stimmen, bei Dashboard und Escape the Tide fehlen keine Technologien, die Studienbezeichnung «Digital Business & AI» ist richtig, der Zeitstrahl bleibt ohne Jahrangaben. Damit sind die entsprechenden «Offen»-Hinweise in früheren Einträgen erledigt.
+
+### Getestet
+Chromium (Playwright, lokaler Server): Das aus der JSON-Datei gebaute DOM von `projekte.html` ist identisch mit dem statischen HTML, kein Überlauf bei 320 bis 1440 px.
+
 ## 2026-12-17 – GitHub-Anbindung: immer der aktuelle Stand
 
 ### Geändert

@@ -6,6 +6,10 @@
       "art": "Studium, im Team",
       "name": "PlantBuddy",
       "text": "In WGs und Büros kümmern sich oft mehrere Personen um dieselben Pflanzen. Dafür haben wir im Modul WPR1 ein App-Konzept erarbeitet. Im Team entstanden der Projektauftrag, die Systemziele und die Grobanforderungen, unter anderem für Pflegeaufgaben und Erinnerungen. Mein Beitrag lag im Requirements Engineering, im Business Model und im Pitching.",
+      "tools": [
+        "UML-Diagramme",
+        "Figma"
+      ],
       "bild": {
         "src": "assets/projekte/plantbuddy.webp",
         "width": 860,
@@ -43,7 +47,6 @@
         "Pitching",
         "Teamarbeit",
         "Agile Methoden (Scrum, Kanban)",
-        "UML-Diagramme",
         "Präsentationen"
       ]
     },
