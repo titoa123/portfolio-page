@@ -41,7 +41,10 @@
         "Grobanforderungen",
         "Business Model",
         "Pitching",
-        "Teamarbeit"
+        "Teamarbeit",
+        "Agile Methoden (Scrum, Kanban)",
+        "UML-Diagramme",
+        "Präsentationen"
       ]
     },
     {
@@ -84,7 +87,11 @@
         }
       ],
       "skills": [
-        "Teamarbeit"
+        "Teamarbeit",
+        "Präsentationen",
+        "SQL",
+        "Git",
+        "GitHub"
       ]
     },
     {
@@ -145,7 +152,10 @@
         "Teamarbeit",
         "User Stories",
         "MVP-Scope",
-        "Prototyping"
+        "Prototyping",
+        "Präsentationen",
+        "Agile Methoden (Scrum, Kanban)",
+        "UML-Diagramme"
       ]
     },
     {
@@ -331,6 +341,24 @@
           "label": "Mein Beitrag",
           "value": "Ich habe die Spielregeln und den Funktionsumfang definiert und die KI-gestützte Umsetzung gesteuert, unter anderem bei der Erweiterung auf 50 Level, die Touch-Steuerung und die Bedienung der Barriere."
         }
+      ]
+    }
+  ],
+  "kontexte": [
+    {
+      "id": "beruf",
+      "name": "Beruf",
+      "art": "Kundenbetreuung bei der Informaticon AG",
+      "skills": [
+        "Business Software",
+        "Kundenbetreuung",
+        "Softwareverkauf",
+        "Administration",
+        "Fakturierung",
+        "Projektorganisation",
+        "Events",
+        "Agile Methoden (Scrum, Kanban)",
+        "Präsentationen"
       ]
     }
   ]

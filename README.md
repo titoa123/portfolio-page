@@ -2,7 +2,7 @@
 
 Persönliches Portfolio für das Modul Web Engineering an der BFH, umgesetzt mit HTML, CSS und JavaScript ohne Framework und ohne Build-Schritt.
 
-Die Website besteht aus vier Seiten: Start, Mein Weg, Projekte und Hobbys. Auf der Projektseite stehen PlantBuddy, SkillSwap, ParkPrime, Homelab, Portal Islands, Dashboard und Escape the Tide gross untereinander, jeweils mit aufklappbaren «Projektdetails», dazu der Abschnitt «Quellcode auf GitHub». «Mein Weg» enthält den Zeitstrahl mit Fortschrittslinie, «Was ich daraus mache», die Skills und die Übersicht «Skills in meinen Projekten», «Hobbys» ein Kapitel pro Hobby. Alle Seiten funktionieren ohne JavaScript.
+Die Website besteht aus vier Seiten: Start, Mein Weg, Projekte und Hobbys. Auf der Projektseite stehen PlantBuddy, SkillSwap, ParkPrime, Homelab, Portal Islands, Dashboard und Escape the Tide gross untereinander, jeweils mit aufklappbaren «Projektdetails», dazu der Abschnitt «Quellcode auf GitHub». «Mein Weg» enthält den Zeitstrahl mit Fortschrittslinie, «Was ich daraus mache», die Skills und die Übersicht «Skills in Projekten und Beruf», «Hobbys» ein Kapitel pro Hobby. Alle Seiten funktionieren ohne JavaScript.
 
 [Live-Seite auf GitHub Pages](https://titoa123.github.io/portfolio-page/)
 
@@ -10,7 +10,7 @@ Die Website besteht aus vier Seiten: Start, Mein Weg, Projekte und Hobbys. Auf d
 
 - **HTML** gliedert vier Seiten mit gemeinsamer Navigation. Ein Sprunglink führt direkt zum Hauptinhalt.
 - **CSS** ordnet Projekte ab 64rem mit Text links und Bild rechts an, mobil untereinander. Sichtbare Fokusrahmen unterstützen die Tastaturbedienung.
-- **JavaScript** (ES-Module, je Aufgabe eine Datei) aktualisiert die Jahreszahl im Footer, füllt die Linie des Zeitstrahls beim Scrollen (nicht bei reduzierter Bewegung), leitet alte Adressen auf die neuen Seiten um, stellt die Projekte aus `data/projects.json` dar, baut die Übersicht «Skills in meinen Projekten» und zeigt auf der Projektseite die Sprachanteile des öffentlichen GitHub-Repositories (Abruf von `api.github.com`, erst wenn der Abschnitt sichtbar wird, ohne Cookies und Zugangsdaten, eine Stunde zwischengespeichert). Ohne JavaScript bleiben alle Inhalte als statisches HTML lesbar.
+- **JavaScript** (ES-Module, je Aufgabe eine Datei) aktualisiert die Jahreszahl im Footer, füllt die Linie des Zeitstrahls beim Scrollen (nicht bei reduzierter Bewegung), leitet alte Adressen auf die neuen Seiten um, stellt die Projekte aus `data/projects.json` dar, baut die Übersicht «Skills in Projekten und Beruf» und zeigt auf der Projektseite die Sprachanteile des öffentlichen GitHub-Repositories (Abruf von `api.github.com`, erst wenn der Abschnitt sichtbar wird, ohne Cookies und Zugangsdaten, immer der aktuelle Stand, erneuert beim Zurückkehren zum Tab nach über einer Minute). Ohne JavaScript bleiben alle Inhalte als statisches HTML lesbar.
 - **GitHub Pages** veröffentlicht die statischen Dateien aus dem Stammverzeichnis von `main`.
 
 ## Struktur

@@ -1,5 +1,27 @@
 # Changelog
 
+## 2026-12-17 – GitHub-Anbindung: immer der aktuelle Stand
+
+### Geändert
+Der Zwischenspeicher von einer Stunde (Ü32) entfällt. Bei jedem Aufruf des Abschnitts wird der aktuelle Stand bei GitHub erfragt. Der Browser fragt dafür mit seinem gespeicherten Stand nach (`cache: 'no-cache'`, ETag), unveränderte Daten kommen als kurze Antwort 304 zurück und zählen nicht zum Abruflimit der öffentlichen Schnittstelle. Zusätzlich wird die Anzeige erneuert, wenn man nach mehr als einer Minute zum Tab zurückkehrt. Im Hintergrund wird nichts abgefragt. Der Datenschutzhinweis im Abschnitt ist angepasst. Bei einem Fehler bleibt die bisherige Anzeige stehen.
+
+### Warum
+Die Aufteilung soll so aktuell wie möglich sein. Eine Anzeige in Echtzeit (laufendes Abfragen oder Push) wäre für ein Portfolio unverhältnismässig und gäbe mehr Daten an GitHub weiter. Grenze: GitHub berechnet die Sprachanteile nach einem Push selbst und kann sie mit etwas Verzögerung aktualisieren.
+
+### Getestet
+Chromium (Playwright, lokaler Server): Erstladen 2 Abrufe, nach 61 s und Tab-Rückkehr erneut 2, bei erneutem Wechsel unter einer Minute keine. 403 simuliert: Hinweis erscheint, Anzeige bleibt.
+
+## 2026-12-17 – Skills-Übersicht: Beruf, weitere Zuordnungen, Dashboard-Link
+
+### Neu
+Die Übersicht auf `mein-weg.html` heisst jetzt «Skills in Projekten und Beruf» und hat eine Spalte «Beruf» (Kundenbetreuung bei der Informaticon AG). Neue Zuordnungen nach Angaben des Projektinhabers: Präsentationen (PlantBuddy, SkillSwap, ParkPrime, Beruf), Agile Methoden (PlantBuddy, ParkPrime, Beruf), UML-Diagramme (PlantBuddy, ParkPrime), SQL, Git und GitHub (SkillSwap). Die Skills der Gruppe «Business und Kundenbetreuung» sowie Projektorganisation und Events sind dem Beruf zugeordnet, wie es der Text im Abschnitt beschreibt. Die Daten stehen in `data/projects.json` (neues Feld `kontexte`).
+
+### Geändert
+Die Tabelle erscheint erst ab 64 rem (vorher 48 rem), darunter bleibt die Liste, weil bei 768 px acht Spalten zu eng waren und Wörter mitten im Wort umbrachen. Spaltenbreiten sind fest, die Spaltenköpfe kleiner. Bei «Softwareentwicklung und Design» führt jetzt auch ein Link zum Dashboard, die Links stehen in der Reihenfolge der Projekte.
+
+### Getestet
+Chromium (Playwright, lokaler Server): `mein-weg.html` bei 320, 768, 1023, 1024, 1100 und 1440 px, kein Überlauf, keine Konsolenfehler. Spaltenköpfe brechen ab 1024 px nur noch an Leerzeichen um. Sichtprüfung der Screenshots bei 768, 1024 und 1440 px.
+
 ## Überarbeitung Ü32 – GitHub-Anbindung auf der Projektseite
 
 ### Neu

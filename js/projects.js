@@ -7,15 +7,14 @@ const dataUrl = new URL('../data/projects.json', import.meta.url);
 let projectsPromise;
 
 // Die Datei wird pro Seitenaufruf nur einmal geladen und von mehreren Modulen genutzt.
-export function loadProjects() {
+export function loadProjectData() {
   projectsPromise ??= fetch(dataUrl)
     .then((response) => {
       if (!response.ok) {
         throw new Error('projects.json: HTTP ' + response.status);
       }
       return response.json();
-    })
-    .then((data) => data.projekte);
+    });
   return projectsPromise;
 }
 
@@ -100,7 +99,7 @@ export async function initProjects() {
   }
 
   try {
-    const projects = await loadProjects();
+    const { projekte: projects } = await loadProjectData();
 
     if (projectPage) {
       renderProjectPage(projectPage, projects);
