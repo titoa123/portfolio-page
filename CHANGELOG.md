@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-17 – Prüfung in Firefox und WebKit](#2026-12-17--prüfung-in-firefox-und-webkit)
 - [2026-12-17 – ParkPrime-Prototyp: Startbildschirm festgelegt](#2026-12-17--parkprime-prototyp-startbildschirm-festgelegt)
 - [Überarbeitung Ü33 – Gesamtprüfung](#überarbeitung-ü33--gesamtprüfung)
 - [2026-12-17 – PlantBuddy-Technologien, Angaben bestätigt](#2026-12-17--plantbuddy-technologien-angaben-bestätigt)
@@ -80,6 +81,16 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 
 </details>
 
+## 2026-12-17 – Prüfung in Firefox und WebKit
+
+### Geprüft
+Playwright mit Firefox 155 und WebKit 26.6 (beide unter Linux, lokaler Server): alle vier Seiten bei 320, 375, 768, 1024, 1440 und 1920 px, mit und ohne JavaScript. Kein horizontaler Überlauf, keine Konsolenfehler eigener Ressourcen. Das aus `data/projects.json` gebaute DOM ist in beiden Browsern identisch mit dem statischen HTML. Die Skills-Übersicht erscheint (48 Zeilen, 9 Spalten), Projektdetails lassen sich per Enter öffnen, der Zeitstrahl füllt sich bis zum letzten Schritt, das Porträt mit Maske wird korrekt dargestellt. axe-core: in beiden Browsern keine Verstösse ausser den bekannten dekorativen Kapitelnummern auf `hobbys.html`. Die GitHub-Sprachanteile erscheinen in WebKit.
+
+### Einschränkungen
+- In Firefox wurde die GitHub-Abfrage in der Prüfumgebung wegen eines nicht vertrauten Zertifikats des Umgebungs-Proxys abgelehnt (`SEC_ERROR_UNKNOWN_ISSUER`). Das betrifft nur die Prüfumgebung. Dabei bestätigte sich der Rückfall: Hinweis erscheint, statische Angabe bleibt.
+- WebKit unter Linux ist nicht dasselbe wie Safari auf iOS oder macOS. Safari und echte Touch-Geräte bleiben zu prüfen.
+- Figma-Prototyp und Showroom wurden hier ohne Figma-Inhalt geprüft (Figma blockiert).
+
 ## 2026-12-17 – ParkPrime-Prototyp: Startbildschirm festgelegt
 
 ### Geändert
@@ -105,7 +116,7 @@ Chromium (Playwright, lokaler Server): alle Seiten bei 320, 375, 600, 767, 768, 
 
 ### Nicht geprüft
 
-Firefox, WebKit, Safari, echte Touch-Geräte, Screenreader, die Figma-Einbettung im echten Browser (in der Prüfumgebung gesperrt) und der Showroom-Link.
+~~Firefox, WebKit~~ (erledigt, siehe «Prüfung in Firefox und WebKit»), Safari, echte Touch-Geräte, Screenreader, die Figma-Einbettung im echten Browser (in der Prüfumgebung gesperrt) und ~~der Showroom-Link~~ (erreichbar, siehe «ParkPrime-Prototyp: Startbildschirm festgelegt»).
 
 ### Bestätigt
 

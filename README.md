@@ -77,10 +77,10 @@ Vier Seiten mit sieben Projekten, Zeitstrahl «Mein Weg», fünf Kompetenzbereic
 
 ### Geprüft
 
-Chromium (Breiten von 320 bis 1920 px, mit und ohne JavaScript), HTML und CSS mit dem Nu Html Checker (keine Meldungen), automatische Barrierefreiheitsprüfung mit axe-core, Tastaturbedienung, reduzierte Bewegung.
+Chromium, Firefox und WebKit unter Linux (Breiten von 320 bis 1920 px, mit und ohne JavaScript), HTML und CSS mit dem Nu Html Checker (keine Meldungen), automatische Barrierefreiheitsprüfung mit axe-core, Tastaturbedienung, reduzierte Bewegung.
 
 ### Noch offen
 
-- Firefox und WebKit sind noch nicht geprüft.
 - Die manuelle Screenreader-Prüfung in Schritt 4.2 steht aus.
-- Der Test auf echter Touch-Hardware und in echtem Safari steht aus.
+- Der Test auf echter Touch-Hardware und in echtem Safari (WebKit unter Linux ist geprüft) steht aus.
+- Startbildschirm und Schärfe des Figma-Prototyps im echten Browser.
