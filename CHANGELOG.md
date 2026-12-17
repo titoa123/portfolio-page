@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-17 – Skill-Tags erweitert
+
+### Geändert
+Die Tags bei den Skills sind ergänzt. Requirements Engineering: Projektauftrag, Systemziele, MVP-Scope und UML (UML nach Angabe des Projektinhabers). Projektmanagement und Zusammenarbeit: Business Model, Pitching, Abschlusspräsentation. Softwareentwicklung und Design: TypeScript, Vue 3, Vite, Node.js, Strapi, REST-API, SQLite, PostgreSQL, Jupyter Notebook, Java, Fabric, C#, GitHub Actions. IT-Infrastruktur: LXC-Container, Docker Compose, Home Assistant. Alle Tags ausser UML stehen schon bei den Projekten auf `projekte.html` und sind dort belegt.
+
+### Offen
+Weitere Werkzeuge und Methoden, die der Projektinhaber genutzt hat (z. B. weitere Diagrammarten), sind noch zu nennen.
+
 ## 2026-12-17 – Zeitstrahl-Linie am Seitenanfang, ParkPrime-Beitrag
 
 ### Korrigiert
