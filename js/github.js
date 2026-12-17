@@ -46,7 +46,16 @@ function languageShares(languages) {
 }
 
 const percentFormat = new Intl.NumberFormat(t.locale, { maximumFractionDigits: 1 });
-const dateFormat = new Intl.DateTimeFormat(t.locale, { dateStyle: 'long' });
+// Datum und Uhrzeit immer in Schweizer Zeit, damit alle Besuchenden dieselbe Angabe sehen
+// (die Seite richtet sich an ein Schweizer Publikum). Beide Teile einzeln formatiert,
+// weil dateStyle + timeStyle je nach Sprache «um» oder «at» als Bindewort einfügen.
+const dateFormat = new Intl.DateTimeFormat(t.locale, { dateStyle: 'long', timeZone: 'Europe/Zurich' });
+const timeFormat = new Intl.DateTimeFormat(t.locale, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Zurich' });
+
+function formatDateTime(isoString) {
+  const date = new Date(isoString);
+  return `${dateFormat.format(date)}, ${timeFormat.format(date)}`;
+}
 
 function renderLanguages(languages) {
   const shares = languageShares(languages);
@@ -71,7 +80,7 @@ async function showRepository(item) {
   const data = await loadRepository(item.dataset.repo);
 
   target.replaceChildren(...renderLanguages(data.languages),
-    el('p', { class: 'repo-meta' }, t.lastChange + dateFormat.format(new Date(data.pushedAt)) + t.shareNote));
+    el('p', { class: 'repo-meta' }, t.lastChange + formatDateTime(data.pushedAt) + t.shareNote));
 }
 
 export function initGithub() {
