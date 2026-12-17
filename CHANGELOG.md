@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 – Skills: Miro entfernt
+
+### Geändert
+Das Tag «Miro» bei Projektmanagement und Zusammenarbeit entfällt auf Wunsch des Projektinhabers. Der Eintrag «Skill-Tags: Diagramme, Methoden, Werkzeuge» weiter unten nennt Miro noch als damals ergänzt.
+
 ## 2026-12-17 – Zeitstrahl: gleichmässige Füllung ab dem ersten Scrollen
 
 ### Korrigiert
