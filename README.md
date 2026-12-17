@@ -2,7 +2,7 @@
 
 Persönliches Portfolio für das Modul Web Engineering an der BFH, umgesetzt mit HTML, CSS und JavaScript ohne Framework und ohne Build-Schritt.
 
-Die Website besteht aus drei Seiten: Start, Projekte und Über mich. Auf der Projektseite stehen PlantBuddy, SkillSwap, ParkPrime, Homelab, Portal Islands, Dashboard und Escape the Tide gross untereinander, jeweils mit aufklappbaren «Projektdetails» und Sprungzeile oben. «Über mich» enthält Zeitstrahl, Skills und Hobbys. Alle Seiten funktionieren ohne JavaScript.
+Die Website besteht aus drei Seiten: Start, Projekte und Über mich. Auf der Projektseite stehen PlantBuddy, SkillSwap, ParkPrime, Homelab, Portal Islands, Dashboard und Escape the Tide gross untereinander, jeweils mit aufklappbaren «Projektdetails». «Über mich» enthält Zeitstrahl, Skills und Hobbys. Alle Seiten funktionieren ohne JavaScript.
 
 [Live-Seite auf GitHub Pages](https://titoa123.github.io/portfolio-page/)
 

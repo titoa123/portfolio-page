@@ -99,15 +99,18 @@
           <div>
       <span class="project-kind"><span class="project-number" aria-hidden="true">04</span> Eigenes Projekt</span>
                 <h2 id="homelab-title">Homelab</h2>
-      <p>In meinem Homelab betreibe ich auf Proxmox eigene Dienste und beschäftige mich mit Virtualisierung, Netzwerken und Datensicherung. Interne Anwendungen und öffentlich erreichbare Gameserver halte ich in getrennten Netzbereichen.</p>
-                <ul class="tools" aria-label="Technologien"><li>Proxmox</li><li>Virtualisierung</li><li>Netzwerksegmentierung</li><li>Datensicherung</li></ul>
+      <p>Mein Homelab ist meine Lern- und Betriebsumgebung für selbst gehostete Anwendungen, Heimautomatisierung und Gameserver. Ich betreibe es auf Proxmox mit virtuellen Maschinen und Containern. Öffentlich erreichbare Gameserver halte ich bewusst getrennt von der internen Verwaltung.</p>
+                <ul class="tools" aria-label="Technologien"><li>Proxmox</li><li>Docker Compose</li><li>Home Assistant</li><li>Netzwerksegmentierung</li><li>Datensicherung</li></ul>
           </div>
           <img src="assets/projekte/homelab.webp" width="865" height="595" loading="lazy" alt="Offenes Computergehäuse mit Lüfter und Kühlkörper">
           <details class="project-more">
       <summary>Projektdetails</summary>
       <dl>
-        <div><dt>Art</dt><dd>Eigenes Projekt</dd></div>
-        <div><dt>Schwerpunkte</dt><dd>Virtualisierung mit Proxmox, Netzwerke, Datensicherung, getrennte Netzbereiche und Gameserver</dd></div>
+        <div><dt>Art</dt><dd>Eigenes Projekt, laufend in Betrieb und im Ausbau</dd></div>
+        <div><dt>Technik</dt><dd>Proxmox mit virtuellen Maschinen und LXC-Containern, Anwendungen mit Docker Compose, Home Assistant in einer eigenen VM</dd></div>
+        <div><dt>Aufbau</dt><dd>Gameserver laufen in einem eigenen Netzbereich, getrennt von der internen Verwaltung. Gesichert werden die Container, die Sicherungen kopiere ich extern.</dd></div>
+        <div><dt>Mein Beitrag</dt><dd>Seit 2025 plane und dokumentiere ich den Aufbau. Dienste, Zugriffe und Sicherungen richte ich selbst ein und teste sie.</dd></div>
+        <div><dt>Weiterentwicklung</dt><dd>Ich baue die Sicherungen und das Monitoring weiter aus.</dd></div>
       </dl>
           </details>
         </article>
@@ -115,15 +118,16 @@
           <div>
       <span class="project-kind"><span class="project-number" aria-hidden="true">05</span> Eigenes Projekt</span>
                 <h2 id="portal-islands-title">Portal Islands</h2>
-      <p>Portal Islands ist eine Minecraft-Mod für Inselexpeditionen: Spieler reisen gemeinsam los. Die Herausforderung ist die Rückkehr, denn jede Person soll danach wieder an ihrem eigenen Ausgangspunkt ankommen.</p>
-                <ul class="tools" aria-label="Technologien"><li>Java</li><li>Fabric</li></ul>
+      <p>Portal Islands ist eine Minecraft-Mod mit Expeditionen auf zehn eigens gestalteten Inseln, vom Leuchtturm über die Mine bis zum Dschungeltempel. Spieler reisen über Portale hin und kehren über ein Rückkehrportal zu ihrem Ausgangspunkt zurück. Die Mod ist noch in Entwicklung.</p>
+                <ul class="tools" aria-label="Technologien"><li>Java</li><li>Fabric</li><li>GitHub Actions</li></ul>
           </div>
           <img src="assets/projekte/portal-islands.webp" width="860" height="598" loading="lazy" alt="Schwebende Felseninsel mit Bäumen und Steinbogen auf einem runden Sockel, von einem goldenen Blitz durchzogen">
           <details class="project-more">
       <summary>Projektdetails</summary>
       <dl>
-        <div><dt>Art</dt><dd>Eigenes Projekt, Minecraft-Mod</dd></div>
-        <div><dt>Schwerpunkt</dt><dd>Gemeinsame Expeditionen und die Rückkehr jeder Person zum eigenen Ausgangspunkt</dd></div>
+        <div><dt>Art</dt><dd>Eigenes Projekt, Minecraft-Mod, in Entwicklung und noch nicht veröffentlicht</dd></div>
+        <div><dt>Spielablauf</dt><dd>Expeditionen auf zehn Inseln, Rückkehr über ein Rückkehrportal, eine ausbaubare eigene Insel mit Zentrallager, ein Wellenmodus («Last Stand»), Händler und ein Aufstieg zu Netherite-Ausrüstung. Der Mehrspielerbetrieb ist vorgesehen.</dd></div>
+        <div><dt>Umsetzung</dt><dd>Spielmechaniken und Spielzustände wie Speicherung und Rückkehr, Oberflächen für Zentrallager und Menüs, Inselgeneratoren, Texte auf Deutsch und Englisch sowie automatisierte Tests</dd></div>
       </dl>
           </details>
         </article>
@@ -131,14 +135,17 @@
           <div>
       <span class="project-kind"><span class="project-number" aria-hidden="true">06</span> Eigenes Projekt</span>
                 <h2 id="dashboard-title">Dashboard</h2>
-      <p>Mein Konzept für eine private Webübersicht zeigt Kalender, Aufgaben, Wetter und öffentlichen Verkehr auf einen Blick. So sieht man, was am Tag ansteht. Die Darstellung arbeitet mit Beispieldaten.</p>
+      <p>Das Dashboard ist meine private Web-Startseite für den Alltag. Es zeigt Termine, Aufgaben, Wetter und ÖV-Verbindungen auf einen Blick und bietet eigene Bereiche für Links und den Lernfortschritt. Es läuft und ich nutze es im privaten Netzwerk.</p>
+                <ul class="tools" aria-label="Technologien"><li>Vue 3</li><li>Vite</li><li>TypeScript</li><li>Strapi 5</li><li>PostgreSQL</li></ul>
           </div>
           <img src="assets/projekte/dashboard.webp" width="870" height="575" loading="lazy" alt="Tablet mit Kacheln für Kalender, Wetter, öffentlichen Verkehr und Aufgaben">
           <details class="project-more">
       <summary>Projektdetails</summary>
       <dl>
-        <div><dt>Art</dt><dd>Eigenes Projekt, Konzept mit Beispieldaten</dd></div>
-        <div><dt>Bereiche</dt><dd>Kalender, Aufgaben, Wetter und öffentlicher Verkehr</dd></div>
+        <div><dt>Art</dt><dd>Eigenes Projekt, lauffähig und im privaten Netzwerk in Nutzung</dd></div>
+        <div><dt>Funktionen</dt><dd>Kalenderübersicht für drei Tage, Aufgaben nach Fälligkeit, Wetter mit Stundenverlauf, ÖV-Verbindungen mit Verspätungsangaben, Sammlung von Apps und Links, Lernübersicht mit Notizen, Hell-Dunkel-Modus und Installation als Progressive Web App</dd></div>
+        <div><dt>Datenquellen</dt><dd>Kalender aus Google Kalender, Wetter von Open-Meteo, ÖV-Daten von transport.opendata.ch</dd></div>
+        <div><dt>Weiterentwicklung</dt><dd>Weitere Bereiche, etwa Kennzahlen zum Homelab, sind in Entwicklung. Die Bilddarstellung zeigt Beispieldaten.</dd></div>
       </dl>
           </details>
         </article>
@@ -146,14 +153,18 @@
           <div>
       <span class="project-kind"><span class="project-number" aria-hidden="true">07</span> Eigenes Projekt</span>
                 <h2 id="escape-the-tide-title">Escape the Tide</h2>
-      <p>Escape the Tide ist ein Taktikrätsel gegen die steigende Flut: Mit jedem gültigen Zug breitet sich das Wasser aus. Vor dem ersten Zug setzt man eine Barriere. Sie schützt den eigenen Weg und kann zugleich den Ausgang versperren.</p>
+      <p>Escape the Tide ist ein rundenbasiertes Taktikrätsel: Die Spielfigur muss den Leuchtturm erreichen, bevor die Flut sie einholt. Mit jedem gültigen Zug breitet sich das Wasser aus. Vor dem ersten Zug setzt man eine Barriere, die Wasser und Figur gleichermassen blockiert. Es gibt eine spielbare Entwicklungsversion im Browser.</p>
+                <ul class="tools" aria-label="Technologien"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>C#</li></ul>
           </div>
           <img src="assets/projekte/escape-the-tide.webp" width="870" height="582" loading="lazy" alt="Spielfeld aus Steinblöcken mit Wasser, einer Holzbarriere und einer Zielflagge">
           <details class="project-more">
       <summary>Projektdetails</summary>
       <dl>
-        <div><dt>Art</dt><dd>Eigenes Spielprojekt, Taktikrätsel</dd></div>
-        <div><dt>Spielprinzip</dt><dd>Das Wasser breitet sich mit jedem gültigen Zug aus. Die Barriere vor dem ersten Zug schützt den Weg, kann aber auch den Ausgang versperren.</dd></div>
+        <div><dt>Art</dt><dd>Eigenes Spielprojekt, Taktikrätsel, spielbare Entwicklungsversion im Browser</dd></div>
+        <div><dt>Spielprinzip</dt><dd>Das Wasser breitet sich mit jedem gültigen Zug auf angrenzende Felder aus, eine Vorschau zeigt die nächsten überfluteten Felder. Die Barriere vor dem ersten Zug schützt den Weg, kann aber auch den Ausgang versperren.</dd></div>
+        <div><dt>Umfang</dt><dd>50 Level in zehn Kapiteln. Steuerung mit Pfeiltasten oder WASD, auf dem Touchscreen mit Steuerkreuz oder direktem Antippen. Der Fortschritt wird lokal gespeichert, nach dem ersten Laden ist das Spiel auch offline spielbar.</dd></div>
+        <div><dt>Technik</dt><dd>Die Spiellogik ist in C# geschrieben und wird für den Browser nach JavaScript übertragen. Die Karten liegen als JSON-Daten vor, die hinterlegten Lösungswege aller Level sind automatisiert geprüft.</dd></div>
+        <div><dt>Mein Beitrag</dt><dd>Ich habe die Spielregeln und den Funktionsumfang definiert und die KI-gestützte Umsetzung gesteuert, darunter die Erweiterung auf 50 Level, die Touch-Steuerung und die Bedienung der Barriere.</dd></div>
       </dl>
           </details>
         </article>

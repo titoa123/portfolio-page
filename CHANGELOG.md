@@ -10,6 +10,12 @@ Die Texte aller sieben Projekte auf `projekte.html` sind überarbeitet: Jeder Ei
 
 PlantBuddy: 3. Semester, Team mit fünf Personen, Beitrag in Requirements Engineering, Business Model und Pitching. SkillSwap: 4. Semester, Team mit fünf Personen, Beitrag Frontend und Backend, als umgesetzte Plattform beschrieben. ParkPrime: 5. Semester, Team mit sechs Personen, gesamter technischer Teil in alleiniger Verantwortung, neuer Link zum Showroom neben dem Figma-Link. Das private SkillSwap-Repository ist nicht verlinkt.
 
+Homelab, Portal Islands, Dashboard und Escape the Tide (Angaben vom 17.12.2026): Das Dashboard gilt jetzt als lauffähig und im privaten Netzwerk genutzt (vorher «Konzept»), Escape the Tide als spielbare Entwicklungsversion mit 50 Level in zehn Kapiteln. Technologiezeilen wurden für alle vier ergänzt. Portal Islands ist als «in Entwicklung, nicht veröffentlicht» beschrieben, ohne Versionsnummern und Termine. Beim Homelab stehen nur allgemeine Angaben, ohne Sicherheitsdienste und Netzdetails. Als Beitrag steht bei Escape the Tide, dass ich Regeln und Funktionsumfang definiert und die KI-gestützte Umsetzung gesteuert habe. Unklare Angaben aus den Projektzusammenfassungen sind nicht übernommen.
+
+### Korrigiert
+
+`README.md` erwähnte noch die in Ü26 entfernte Sprungzeile auf der Projektseite.
+
 ### Warum
 
 Die Texte waren zu allgemein. Ergänzt wurden nur Angaben, die der Projektinhaber geliefert hat oder die schon auf der Seite standen. Rollen, Jahre, Teamgrössen, Ergebnisse und Stände ohne Beleg wurden nicht ergänzt.
@@ -20,7 +26,7 @@ Chromium (Playwright, lokaler HTTP-Server), 320, 768, 1024 und 1440 px: kein hor
 
 ### Offen
 
-Für Homelab, Portal Islands, Dashboard und Escape the Tide fehlen Angaben zu Stand und Technik, sie sind beim Projektinhaber angefragt. Technologien von PlantBuddy fehlen ebenfalls. Der Showroom-Link ist nicht auf Erreichbarkeit geprüft.
+Technologien von PlantBuddy fehlen. Wie viel KI-Unterstützung bei Portal Islands genannt wird, ist mit dem Projektinhaber zu klären. Der Showroom-Link ist nicht auf Erreichbarkeit geprüft.
 
 ## Überarbeitung Ü26 – Sprungzeile auf der Projektseite entfernt
 
