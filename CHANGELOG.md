@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-17 – Startseite: Projekte und Teaser (Konzept C3)
+
+### Neu
+Abschnitt «Projekte» mit drei Projektbildern (Portal Islands, Dashboard, Homelab, je mit Link auf die Projektseite) und dem Link «Alle Projekte».
+
+### Geändert
+Der Hero hat nur noch einen Button («Projekte entdecken»). Der Abschnitt «Mehr über mich» mit drei Teasern entfällt, stattdessen stehen die Teaser «Mein Weg» und «Hobbys» nebeneinander (Projekte sind jetzt eigener Abschnitt). Der Kontaktabschnitt hat die abgesetzte Hintergrundfarbe. Hero-Bild und Hero-Höhe bleiben, das Foto folgt später.
+
+### Warum
+Doppelungen der Navigation vermeiden: Der Header bleibt die Navigation, die Startseite zeigt Arbeit statt einer zweiten Linkliste. Konzept nach Entwürfen des Projektinhabers gewählt.
+
+### Getestet
+Chromium (Playwright, lokaler Server): Breiten 320, 768, 1024 und 1440 px, mit und ohne JavaScript, kein horizontaler Überlauf, alle Bilder geladen, keine Konsolenfehler und keine fehlenden Ressourcen. Links der Projektbilder und Teaser auf vorhandene Ziele geprüft, Sichtprüfung bei 320 und 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
+
 ## 2026-12-17 – Skills: Bemerkung als Unterüberschrift
 
 ### Geändert

@@ -16,7 +16,7 @@ Die Website besteht aus vier Seiten: Start, Mein Weg, Projekte und Hobbys. Auf d
 ## Struktur
 
 ```text
-index.html         Startseite mit Links zu den Seiten und Kontakt
+index.html         Startseite: Hero, drei Projekte, Teaser Mein Weg und Hobbys, Kontakt
 projekte.html      Alle sieben Projekte
 mein-weg.html      Zeitstrahl, Was ich daraus mache, Skills
 hobbys.html        Hobbys als Kapitel
