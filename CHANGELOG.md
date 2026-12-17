@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-17 – Kontaktbereich: Adresse als Link im Teaser-Stil](#2026-12-17--kontaktbereich-adresse-als-link-im-teaser-stil)
 - [2026-12-17 – GitHub-Anbindung: Uhrzeit bei «Letzte Änderung»](#2026-12-17--github-anbindung-uhrzeit-bei-letzte-änderung)
 - [2026-12-17 – Sprachbalken: deutlicher unterscheidbare Farben](#2026-12-17--sprachbalken-deutlicher-unterscheidbare-farben)
 - [2026-12-17 – Ladeanzeige für den ParkPrime-Prototyp](#2026-12-17--ladeanzeige-für-den-parkprime-prototyp)
@@ -86,6 +87,20 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-17 – Kontaktbereich: Adresse als Link im Teaser-Stil
+
+### Geändert
+
+- `index.html`, `en/index.html`, `css/styles.css`: Im Kontaktabschnitt der Startseite entfallen der Button «E-Mail schreiben» bzw. «Write an email» und die lose darunterstehende Adresse. Stattdessen steht unter dem Text eine Zeile im Stil der Teaser (goldene Linie, kleine Beschriftung «E-Mail» bzw. «Email», Adresse in Serifenschrift mit goldenem Pfeil). Die Adresse ist selbst der `mailto:`-Link und dadurch anklickbar. Es werden nur bestehende Farben und Schriften verwendet.
+
+### Warum
+
+Der Button wirkte für einen einzelnen Kontaktweg zu laut, und die Adresse darunter war unklickbar und beiläufig. Drei Alternativen (Textlink, Button neben Adresse, umrandete Zeile) wurden verglichen.
+
+### Getestet
+
+Deutsche und englische Startseite bei 320, 390, 768 und 1440 px in Chromium und Firefox: kein horizontaler Überlauf, keine Konsolenfehler, Link `mailto:titoa1@bfh.ch` vorhanden, Darstellung bei 390 und 1440 px angesehen. Nicht geprüft: WebKit (in der Prüfumgebung nicht lauffähig), Safari, Screenreader, echte Touch-Hardware.
 
 ## 2026-12-17 – GitHub-Anbindung: Uhrzeit bei «Letzte Änderung»
 
