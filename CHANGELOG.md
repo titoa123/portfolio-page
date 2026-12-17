@@ -7,6 +7,8 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-17 – Sprachbalken: deutlicher unterscheidbare Farben](#2026-12-17--sprachbalken-deutlicher-unterscheidbare-farben)
+- [2026-12-17 – Ladeanzeige für den ParkPrime-Prototyp](#2026-12-17--ladeanzeige-für-den-parkprime-prototyp)
 - [Überarbeitung Ü34 – Englische Version mit Sprachwähler](#überarbeitung-ü34--englische-version-mit-sprachwähler)
 - [2026-12-17 – Skills-Übersicht (Matrix) entfernt](#2026-12-17--skills-übersicht-matrix-entfernt)
 - [2026-12-17 – Eigene 404-Seite](#2026-12-17--eigene-404-seite)
@@ -83,6 +85,32 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-17 – Sprachbalken: deutlicher unterscheidbare Farben
+
+### Geändert
+
+- `css/styles.css`: Die Segmente des Sprachbalkens im Abschnitt «Quellcode auf GitHub» waren Abstufungen von Gold und Grau und kaum zu unterscheiden. Sie verwenden jetzt Gold (bestehender Akzent), gedämpftes Terrakotta, Salbeigrün und Flieder. Die Legende mit Prozentwerten bleibt, die Sprachen sind also nicht nur über die Farbe erkennbar.
+
+### Getestet
+
+Kontrast der Farben gegen die Seitenhintergründe (`#100e0c`, `#191511`): mindestens 4,9:1. Darstellung mit simulierter GitHub-Antwort auf der deutschen und der englischen Seite im Browser angesehen (Chromium).
+
+## 2026-12-17 – Ladeanzeige für den ParkPrime-Prototyp
+
+### Korrigiert
+
+- Der eingebettete Figma-Prototyp war beim Laden einige Sekunden komplett weiss, ohne dass erkennbar war, dass er lädt. Ursache: Der iframe ist bis zum Laden weiss. Jetzt bleibt er bis zum `load`-Ereignis unsichtbar, im dunklen Rahmen steht der Hinweis «Prototyp wird geladen …» bzw. «Loading prototype …» (`js/projects.js`, `js/i18n.js`, `css/styles.css`). Danach blendet der Prototyp ein.
+- Lädt er nach 15 Sekunden noch nicht, wird der iframe trotzdem gezeigt. Der Link «in Figma öffnen» unter dem Rahmen ist immer sichtbar.
+- Ohne JavaScript bleibt der iframe unverändert sichtbar. Bei reduzierter Bewegung gibt es weder Pulsieren noch Einblenden.
+
+### Getestet
+
+Chromium mit künstlich verzögerter Antwort von `embed.figma.com`: Hinweis sichtbar und iframe unsichtbar während des Ladens, danach Hinweis entfernt und iframe sichtbar, auf Deutsch und Englisch. Ohne JavaScript unverändert, bei reduzierter Bewegung keine Animation. Nicht geprüft: das Verhalten mit der echten Figma-Antwort im Browser (in der Prüfumgebung gesperrt).
+
+### Offen
+
+Die Seite enthält den iframe zuerst im statischen HTML, JavaScript ersetzt ihn danach durch die dynamisch erzeugte Version. Die Ladeanzeige gilt für die dynamische Version (kurz nach dem Seitenaufruf).
 
 ## Überarbeitung Ü34 – Englische Version mit Sprachwähler
 
