@@ -9,7 +9,7 @@ Persönliches Portfolio für das Modul Web Engineering an der BFH, umgesetzt mit
 | Seite | Datei | Inhalt |
 |---|---|---|
 | Start | `index.html` | Hero mit Porträt, drei Projekte, Teaser zu Mein Weg und Hobbys, Kontakt |
-| Mein Weg | `mein-weg.html` | Zeitstrahl mit Fortschrittslinie, «Was ich daraus mache», fünf Kompetenzbereiche mit Skills, Übersicht «Skills in Projekten und Beruf» |
+| Mein Weg | `mein-weg.html` | Zeitstrahl mit Fortschrittslinie, «Was ich daraus mache», fünf Kompetenzbereiche mit Skills |
 | Projekte | `projekte.html` | PlantBuddy, SkillSwap, ParkPrime, Homelab, Portal Islands, Dashboard und Escape the Tide gross untereinander, jeweils mit aufklappbaren «Projektdetails», dazu der Abschnitt «Quellcode auf GitHub» |
 | Hobbys | `hobbys.html` | Ein Kapitel pro Hobby (vier Hobbys) |
 | (Weiterleitung) | `ueber-mich.html` | Leitet auf `mein-weg.html` um |
@@ -30,7 +30,6 @@ Alle Seiten funktionieren ohne JavaScript.
 | `js/redirect.js` | leitet alte Adressen auf die neuen Seiten um |
 | `js/timeline.js` | füllt die Linie des Zeitstrahls beim Scrollen (nicht bei reduzierter Bewegung) |
 | `js/projects.js` | stellt die Projekte aus `data/projects.json` dar |
-| `js/skill-matrix.js` | baut die Übersicht «Skills in Projekten und Beruf» |
 | `js/github.js` | zeigt die Sprachanteile des öffentlichen GitHub-Repositories |
 | `js/dom.js` | Hilfsfunktion zum Erzeugen von Elementen |
 
@@ -47,13 +46,13 @@ Die Projekte stehen zweimal: in `data/projects.json` (Quelle für die Darstellun
 ```text
 index.html         Startseite
 projekte.html      Alle sieben Projekte und GitHub-Abschnitt
-mein-weg.html      Zeitstrahl, Was ich daraus mache, Skills, Skills-Übersicht
+mein-weg.html      Zeitstrahl, Was ich daraus mache, Skills
 hobbys.html        Hobbys als Kapitel
 ueber-mich.html    Nur noch Weiterleitung auf mein-weg.html
 404.html            Fehlerseite für unbekannte Adressen (absolute Pfade)
 css/styles.css     Layout, Typografie, Fokus und Bilddarstellung
 js/                ES-Module (main.js, footer.js, redirect.js, timeline.js,
-                   projects.js, skill-matrix.js, github.js, dom.js)
+                   projects.js, github.js, dom.js)
 data/projects.json Daten der sieben Projekte
 assets/projekte/   Sieben WebP-Motive der Projekte
 assets/seiten/     Porträt für die Startseite, Profil- und Hobbybilder
@@ -75,7 +74,7 @@ Danach <http://localhost:8080/> im Browser öffnen.
 
 ## Stand
 
-Vier Seiten mit sieben Projekten, Zeitstrahl «Mein Weg», fünf Kompetenzbereichen, Skills-Übersicht, GitHub-Anbindung und vier Hobbys (Überarbeitungen Ü13 bis Ü33). Das Porträt auf der Startseite ist eingebaut. Einzelheiten stehen im [Changelog](CHANGELOG.md).
+Vier Seiten mit sieben Projekten, Zeitstrahl «Mein Weg», fünf Kompetenzbereichen, GitHub-Anbindung und vier Hobbys (Überarbeitungen Ü13 bis Ü33, dazu datierte Korrekturen). Das Porträt auf der Startseite ist eingebaut. Einzelheiten stehen im [Changelog](CHANGELOG.md).
 
 ### Geprüft
 

@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-17 – Skills-Übersicht (Matrix) entfernt](#2026-12-17--skills-übersicht-matrix-entfernt)
 - [2026-12-17 – Eigene 404-Seite](#2026-12-17--eigene-404-seite)
 - [2026-12-17 – Prüfung in Firefox und WebKit](#2026-12-17--prüfung-in-firefox-und-webkit)
 - [2026-12-17 – ParkPrime-Prototyp: Startbildschirm festgelegt](#2026-12-17--parkprime-prototyp-startbildschirm-festgelegt)
@@ -81,6 +82,17 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-17 – Skills-Übersicht (Matrix) entfernt
+
+### Entfernt
+Die Übersicht «Skills in Projekten und Beruf» auf `mein-weg.html` entfällt ersatzlos, samt `js/skill-matrix.js`, den zugehörigen CSS-Regeln, dem Aufruf in `js/main.js` und den nur dafür gepflegten Daten in `data/projects.json` (Feld `skills` je Projekt und Block `kontexte`). Die Skill-Gruppen mit ihren Tags und Projektlinks auf derselben Seite bleiben unverändert. Der Hilfsstil `visually-hidden` bleibt, er wird für die Überschrift «Werdegang» gebraucht.
+
+### Warum
+Die Übersicht wiederholte, was die Skill-Bereiche darüber bereits zeigen, und störte den Lesefluss auf «Mein Weg». Entscheid des Projektinhabers. Die Einträge zu Ü31 und den späteren Anpassungen der Übersicht bleiben als Historie bestehen.
+
+### Getestet
+Chromium (Playwright, lokaler Server): alle vier Seiten bei 390 und 1440 px, mit und ohne JavaScript. Kein horizontaler Überlauf, keine Konsolenfehler, keine fehlenden Dateien (Meldungen von GitHub-API und Figma im Testaufbau ausgenommen). Auf `mein-weg.html` ist keine Übersicht mehr vorhanden, die fünf Skill-Bereiche bleiben. `projekte.html` zeigt weiterhin alle sieben Projekte aus `data/projects.json`. HTML der vier Seiten mit dem Nu Html Checker ohne Meldungen. `projects.json` ist gültiges JSON.
 
 ## 2026-12-17 – Eigene 404-Seite
 
