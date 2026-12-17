@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 – Skills: Bemerkung ausgerichtet
+
+### Korrigiert
+Die Bemerkung neben «Skills» stand frei neben der Überschrift. Sie steht jetzt ab 48rem in der rechten Spalte der Skill-Liste, auf der Grundlinie der Überschrift, mobil darunter. Sichtprüfung bei 1440, 768 und 390 px.
+
 ## 2026-12-17 – Startseite: Links zu den Seiten und Kontakt
 
 ### Neu

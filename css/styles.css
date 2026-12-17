@@ -482,7 +482,11 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
   .contact { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 }
 
-/* Skills: Überschrift mit kurzer Bemerkung daneben */
-.section-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 2rem; margin-bottom: var(--space-m); }
+/* Skills: Überschrift mit kurzer Bemerkung. Ab 48rem steht die Bemerkung in der rechten Skill-Spalte
+   auf der Grundlinie der Überschrift. */
+.section-head { display: grid; gap: var(--space-s) 3rem; align-items: baseline; margin-bottom: var(--space-m); }
 .section-head h2 { margin: 0; }
 .section-note { margin: 0; color: var(--color-muted); }
+@media (min-width: 48rem) {
+  .section-head { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
