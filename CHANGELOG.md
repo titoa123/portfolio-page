@@ -12,6 +12,8 @@ PlantBuddy: 3. Semester, Team mit fünf Personen, Beitrag in Requirements Engine
 
 Homelab, Portal Islands, Dashboard und Escape the Tide (Angaben vom 17.12.2026): Das Dashboard gilt jetzt als lauffähig und im privaten Netzwerk genutzt (vorher «Konzept»), Escape the Tide als spielbare Entwicklungsversion mit 50 Level in zehn Kapiteln. Technologiezeilen wurden für alle vier ergänzt. Portal Islands ist als «in Entwicklung, nicht veröffentlicht» beschrieben, ohne Versionsnummern und Termine. Beim Homelab stehen nur allgemeine Angaben, ohne Sicherheitsdienste und Netzdetails. Als Beitrag steht bei Escape the Tide, dass ich Regeln und Funktionsumfang definiert und die KI-gestützte Umsetzung gesteuert habe. Unklare Angaben aus den Projektzusammenfassungen sind nicht übernommen. Die Formulierung zum Beitrag («definiert, KI-gestützt umgesetzt») gilt nach Angabe des Projektinhabers allgemein für die Entwicklungsprojekte und steht deshalb auch bei Portal Islands und Dashboard, nicht bei den Teamprojekten und nicht beim Homelab.
 
+ParkPrime: Der klickbare Figma-Prototyp ist direkt auf der Projektseite eingebettet (iframe im Handy-Rahmen, `loading="lazy"`, feste Proportionen 9:19, `title`-Attribut, maximal 20 rem breit, damit mobil nichts überläuft). Die Bildunterschrift bleibt als Rückfall mit Link zu Figma stehen, auch wenn der Embed nicht lädt. Der Link in den Projektdetails entfällt, der Showroom-Link bleibt.
+
 ### Korrigiert
 
 `README.md` erwähnte noch die in Ü26 entfernte Sprungzeile auf der Projektseite.
