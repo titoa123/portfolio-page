@@ -13,8 +13,11 @@ Chromium (Playwright, lokaler Server): alle Seiten bei 320, 375, 600, 767, 768, 
 ### Nicht geprüft
 Firefox, WebKit, Safari, echte Touch-Geräte, Screenreader, die Figma-Einbettung im echten Browser (in der Prüfumgebung gesperrt) und der Showroom-Link. Die HTML-Syntax wurde nicht mit einem Validator geprüft.
 
+### Bestätigt
+Die Angabe «im Wallis» im Hobbytext Wandern stammt vom Projektinhaber (Rückmeldung zu den Hobbytexten). Sie fehlte nur in der Aufzählung des Eintrags «Hobbytexte ausgebaut» und bleibt unverändert.
+
 ### Offen
-Wandern nennt auch das Wallis. Die Angabe ist im Changelog der Hobbytexte nicht aufgeführt und vom Projektinhaber zu bestätigen. Die Prüfung auf echten Geräten steht noch aus.
+Die Prüfung auf echten Geräten steht noch aus.
 
 ## 2026-12-17 – PlantBuddy-Technologien, Angaben bestätigt
 
