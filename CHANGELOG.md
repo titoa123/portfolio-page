@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-17 – Startseite: Links zu den Seiten und Kontakt
+
+### Neu
+- Startseite: Abschnitt «Mehr über mich» mit Links zu Mein Weg, Projekte und Hobbys, jeweils mit einem Satz, der nur Belegtes nennt.
+- Startseite: Abschnitt «Schreib mir» mit E-Mail-Link (`mailto:`) und sichtbarer Adresse. Die Adresse hat der Projektinhaber für die Veröffentlichung angegeben. Kein LinkedIn-Link, weil es kein Profil gibt.
+- Skills: Bemerkung «Werkzeuge und Themen aus Beruf, Studium und eigenen Projekten.» neben der Überschrift.
+
+### Getestet
+Chromium, 320, 390 und 1440 px: kein horizontaler Überlauf auf Start und Mein Weg, ein `h1`, Sichtprüfung der Startseite bei 1440 px. Der `mailto:`-Link wurde nicht in einem Mailprogramm geöffnet.
+
 ## 2026-12-17 – Skill-Tags: Diagramme, Methoden, Werkzeuge
 
 ### Geändert

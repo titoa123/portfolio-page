@@ -464,3 +464,25 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
   .project-details .prototype { grid-row: 2; }
   .project-details .prototype ~ details { grid-row: 3; }
 }
+
+/* Startseite: Links zu den weiteren Seiten und Kontakt */
+.teasers { display: grid; gap: var(--space-m) 2rem; margin: var(--space-l) 0 0; padding: 0; list-style: none; }
+.teasers li { padding-top: .9rem; border-top: 1px solid var(--color-accent); }
+.teasers h3 { margin: 0 0 var(--space-s); font: 500 1.75rem/1.2 Georgia, "Times New Roman", serif; }
+.teasers h3 a { color: var(--color-text); text-decoration: none; }
+.teasers h3 a::after { content: " →"; color: var(--color-accent); }
+.teasers h3 a:hover { color: var(--color-accent); }
+.teasers p { margin: 0; color: var(--color-muted); max-width: 26rem; }
+.contact { display: grid; gap: 1.5rem 3rem; align-items: center; }
+.contact h2 { margin: 0; }
+.contact .lead { max-width: 34rem; }
+.contact-address { margin: 0; color: var(--color-muted); }
+@media (min-width: 48rem) {
+  .teasers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .contact { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+/* Skills: Überschrift mit kurzer Bemerkung daneben */
+.section-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 2rem; margin-bottom: var(--space-m); }
+.section-head h2 { margin: 0; }
+.section-note { margin: 0; color: var(--color-muted); }
