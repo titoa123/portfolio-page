@@ -498,7 +498,12 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 .contact { display: grid; gap: 1.5rem 3rem; align-items: center; }
 .contact h2 { margin: 0; }
 .contact .lead { max-width: 34rem; }
-.contact-address { margin: 0; color: var(--color-muted); }
+/* Kontakt-Adresse im Stil der Teaser: goldene Linie, kleine Beschriftung, Adresse in Serifenschrift mit Pfeil */
+.contact-mail { display: grid; gap: var(--space-xs); margin: 0; padding-top: .9rem; border-top: 1px solid var(--color-accent); }
+.contact-label { color: var(--color-muted); font-size: .95rem; }
+.contact-mail a { font: 500 clamp(1.5rem, 5.5vw, 1.75rem)/1.2 Georgia, "Times New Roman", serif; color: var(--color-text); text-decoration: none; overflow-wrap: anywhere; }
+.contact-mail a::after { content: " →"; color: var(--color-accent); }
+.contact-mail a:hover { color: var(--color-accent); }
 .teasers-two { margin-top: 0; }
 .section-bar { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-s) var(--space-m); }
 .section-bar h2 { margin: 0; }
