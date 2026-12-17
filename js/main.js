@@ -40,19 +40,25 @@ if (timeline) {
   const updateProgress = () => {
     framePending = false;
     const offset = dotOffset();
-    // Ganz oben auf der Seite ist nur der erste Punkt erreicht. Mit dem Scrollen wandert die
-    // Füllkante bis auf etwa die Mitte des sichtbaren Bereichs.
-    const firstDotY = steps[0].getBoundingClientRect().top + offset;
-    const ramp = Math.min(1, window.scrollY / (window.innerHeight * 0.5));
-    const fillEdge = Math.max(firstDotY, window.innerHeight * 0.55 * ramp);
+    const scrollY = window.scrollY;
+    // Dokumentpositionen der Punkte (Mitte)
+    const dots = steps.map((step) => step.getBoundingClientRect().top + scrollY + offset);
+    const firstDot = dots[0];
+    const lastDot = dots[dots.length - 1];
 
-    steps.forEach((step) => {
-      const box = step.getBoundingClientRect();
-      const dotY = box.top + offset;
-      const fill = Math.min(1, Math.max(0, (fillEdge - dotY) / box.height));
+    // Die Füllung folgt linear der Scrollstrecke: Beim Scrollen ab Seitenanfang beginnt sie sofort,
+    // und der letzte Punkt wird erreicht, wenn er auf etwa 55 % der Fensterhöhe steht.
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    const endScroll = Math.min(Math.max(lastDot - window.innerHeight * 0.55, 1), Math.max(maxScroll, 1));
+    const progress = Math.min(1, scrollY / endScroll);
+    const fillEdge = firstDot + (lastDot - firstDot) * progress;
+
+    steps.forEach((step, index) => {
+      const height = step.getBoundingClientRect().height;
+      const fill = Math.min(1, Math.max(0, (fillEdge - dots[index]) / height));
 
       step.style.setProperty('--fill', fill.toFixed(3));
-      step.classList.toggle('is-reached', dotY <= fillEdge);
+      step.classList.toggle('is-reached', dots[index] <= fillEdge + 0.5);
     });
   };
 

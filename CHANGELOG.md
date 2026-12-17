@@ -1,5 +1,47 @@
 # Changelog
 
+## 2026-12-17 – Kontakt in der Fusszeile, Kontakttext
+
+### Neu
+Die Fusszeile aller Seiten hat einen Link «Kontakt» zum Kontaktabschnitt auf der Startseite (`index.html#kontakt`).
+
+### Geändert
+Der Kontaktabschnitt heisst «Kontakt» statt «Schreib mir». Der Text lautet: «Fragen zu einem Projekt, zum Studium oder zur Arbeit? Am einfachsten erreichst du mich per E-Mail.»
+
+### Getestet
+Chromium: Fragment springt zum Kontaktabschnitt, kein horizontaler Überlauf bei 320 und 1440 px.
+
+## 2026-12-17 – ParkPrime-Prototyp füllt den Rahmen
+
+### Korrigiert
+Der Figma-Prototyp stand klein in einem hohen Rahmen mit viel Abstand. Der Rahmen hat jetzt die Proportionen des Prototyps (9:19, maximal 18 rem breit), und die Einbettung wird mit `--prototype-zoom: 1.28` leicht vergrössert und vom Rahmen beschnitten. Der Wert ist geschätzt aus dem Screenshot des Projektinhabers (Prototyp füllte rund 75 % der Rahmenhöhe), weil Figma in der Prüfumgebung nicht lädt.
+
+### Offen
+Die Darstellung ist im echten Browser zu kontrollieren. Der Zoomfaktor lässt sich in `css/styles.css` an einer Stelle ändern.
+
+## 2026-12-17 – Skills: Präsentationen
+
+### Geändert
+Das Tag «Abschlusspräsentation» bei Projektmanagement und Zusammenarbeit heisst «Präsentationen».
+
+## 2026-12-17 – Skills: Miro entfernt
+
+### Geändert
+Das Tag «Miro» bei Projektmanagement und Zusammenarbeit entfällt auf Wunsch des Projektinhabers. Der Eintrag «Skill-Tags: Diagramme, Methoden, Werkzeuge» weiter unten nennt Miro noch als damals ergänzt.
+
+## 2026-12-17 – Zeitstrahl: gleichmässige Füllung ab dem ersten Scrollen
+
+### Korrigiert
+Die Füllung begann erst, wenn der Zeitstrahl schon zur Hälfte durchgescrollt war, und sprang dann in grossen Schritten. Ursache: Die Füllkante hing an der Fensterposition der Punkte und wurde mit `max` nach unten begrenzt. Jetzt ist die Füllung linear an die Scrollstrecke gekoppelt: Ab dem ersten Scrollschritt wächst sie, und der letzte Punkt ist erreicht, wenn er auf etwa 55 % der Fensterhöhe steht. Bei reduzierter Bewegung und ohne JavaScript unverändert vollständig gefüllt.
+
+### Getestet
+Skript mit Scrollschritten von 0 bis zum Seitenende bei 1440×900, 1920×1080, 390×844 und 1024×600: Der Fortschritt steigt gleichmässig, oben ist nur Schritt 1 erreicht, unten alles gefüllt.
+
+## 2026-12-17 – Skills: Bemerkung ausgerichtet
+
+### Korrigiert
+Die Bemerkung neben «Skills» stand frei neben der Überschrift. Sie steht jetzt ab 48rem in der rechten Spalte der Skill-Liste, auf der Grundlinie der Überschrift, mobil darunter. Sichtprüfung bei 1440, 768 und 390 px.
+
 ## 2026-12-17 – Startseite: Links zu den Seiten und Kontakt
 
 ### Neu

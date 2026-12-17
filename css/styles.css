@@ -457,8 +457,10 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 
 /* ParkPrime: eingebetteter Figma-Prototyp im Handy-Rahmen, feste Proportionen gegen Layoutverschiebung */
 .project-details .prototype { grid-column: 1 / -1; margin: 0; display: grid; justify-items: center; gap: var(--space-s); min-width: 0; }
-.prototype-frame { width: min(100%, 22rem); aspect-ratio: 5 / 7; overflow: hidden; background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius); }
-.prototype-frame iframe { display: block; width: 100%; height: 100%; border: 0; background: var(--color-bg); }
+/* Der Prototyp hat Handy-Proportionen (9:19). Figma lässt rundherum Rand, darum wird die Einbettung
+   leicht vergrössert (--prototype-zoom) und vom Rahmen beschnitten, damit der Prototyp den Rahmen fast füllt. */
+.prototype-frame { --prototype-zoom: 1.28; width: min(100%, 18rem); aspect-ratio: 9 / 19; overflow: hidden; background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius); }
+.prototype-frame iframe { display: block; width: 100%; height: 100%; border: 0; background: var(--color-bg); transform: scale(var(--prototype-zoom)); }
 .prototype figcaption { max-width: 36rem; font: .95rem/1.5 var(--font-body); color: var(--color-muted); text-align: center; text-wrap: balance; }
 @media (min-width: 64rem) {
   .project-details .prototype { grid-row: 2; }
@@ -482,7 +484,11 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
   .contact { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 }
 
-/* Skills: Überschrift mit kurzer Bemerkung daneben */
-.section-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 2rem; margin-bottom: var(--space-m); }
+/* Skills: Überschrift mit kurzer Bemerkung. Ab 48rem steht die Bemerkung in der rechten Skill-Spalte
+   auf der Grundlinie der Überschrift. */
+.section-head { display: grid; gap: var(--space-s) 3rem; align-items: baseline; margin-bottom: var(--space-m); }
 .section-head h2 { margin: 0; }
 .section-note { margin: 0; color: var(--color-muted); }
+@media (min-width: 48rem) {
+  .section-head { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
