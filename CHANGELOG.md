@@ -103,7 +103,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 
 ### Warum
 
-Die Sprache steckt in der Adresse. Ein geteilter Link zeigt deshalb dieselbe Sprache, die Seiten funktionieren ohne JavaScript, und es braucht weder Build-Schritt noch Framework. Es gibt keine automatische Weiterleitung nach Browsersprache. Die Übersetzung gibt Bedeutung und Ich-Form der deutschen Texte wieder, ohne neue Aussagen; Eigennamen und Technologien bleiben unverändert, schweizerische Bezeichnungen stehen bei der ersten Erwähnung zusätzlich im Original (Wirtschaftsmittelschule, Berufsmaturität, Rekrutenschule).
+Die Sprache steckt in der Adresse. Ein geteilter Link zeigt deshalb dieselbe Sprache, die Seiten funktionieren ohne JavaScript, und es braucht weder Build-Schritt noch Framework. Es gibt keine automatische Weiterleitung nach Browsersprache. Die Übersetzung gibt Bedeutung und Ich-Form der deutschen Texte wieder, ohne neue Aussagen; Eigennamen und Technologien bleiben unverändert, schweizerische Bezeichnungen stehen bei der ersten Erwähnung zusätzlich im Original (Wirtschaftsmittelschule, Berufsmaturität, Rekrutenschule). Nach einer ersten Rückmeldung wurden holprige Formulierungen sprachlich geglättet (Satzbau, Kommasetzung, Wortwahl), ohne die Bedeutung zu verändern.
 
 ### Getestet
 
