@@ -39,9 +39,12 @@ if (timeline) {
 
   const updateProgress = () => {
     framePending = false;
-    // Die Füllung reicht bis auf etwa die Mitte des sichtbaren Bereichs.
-    const fillEdge = window.innerHeight * 0.55;
     const offset = dotOffset();
+    // Ganz oben auf der Seite ist nur der erste Punkt erreicht. Mit dem Scrollen wandert die
+    // Füllkante bis auf etwa die Mitte des sichtbaren Bereichs.
+    const firstDotY = steps[0].getBoundingClientRect().top + offset;
+    const ramp = Math.min(1, window.scrollY / (window.innerHeight * 0.5));
+    const fillEdge = Math.max(firstDotY, window.innerHeight * 0.55 * ramp);
 
     steps.forEach((step) => {
       const box = step.getBoundingClientRect();

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-17 – Zeitstrahl-Linie am Seitenanfang, ParkPrime-Beitrag
+
+### Korrigiert
+Beim Öffnen von «Mein Weg» war die goldene Linie schon fast bis zum vierten Punkt gefüllt, während die Punkte noch grau waren. Ursache: Die Füllkante stand fest bei 55 % der Fensterhöhe, auf grossen Fenstern lag deshalb ein Grossteil des Zeitstrahls schon «dahinter». Jetzt ist ganz oben nur der erste Punkt erreicht und die Linie noch leer. Mit dem Scrollen wandert die Füllkante bis auf etwa die Mitte des Fensters. Geprüft mit Skript bei 1440×900, 1920×1080, 390×844 und 1024×600: oben nur Schritt 1 erreicht, am Ende alles gefüllt.
+
+### Geändert
+ParkPrime, Mein Beitrag: «Der gesamte technische Teil einschliesslich des Python-Notebooks, in alleiniger Verantwortung».
+
 ## 2026-12-17 – Projektdetails vereinheitlicht
 
 ### Geändert
