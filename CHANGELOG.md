@@ -1,5 +1,22 @@
 # Changelog
 
+## Überarbeitung Ü31 – Skills in meinen Projekten (Matrix)
+
+### Neu
+Auf `mein-weg.html` zeigt ein Abschnitt unter «Skills» eine Übersicht, in welchen Projekten ich welchen Skill angewendet habe (`js/skill-matrix.js`). Die Skill-Gruppen und Namen stammen aus den vorhandenen Skill-Tags im HTML, die Zuordnung zu Projekten aus `data/projects.json` (Technologien der Projekte und das neue Feld `skills`). Es gibt keine Bibliothek und keine Prozentwerte, nur Zuordnungen, die in den Projekttexten belegt sind. Ab 48 rem ist es eine Tabelle mit Projekten als Spalten (Kopfzeile bleibt beim Scrollen sichtbar), auf dem Handy eine Liste mit den Projektnamen pro Skill, ohne Scrollleiste.
+
+### Belegte Zuordnungen
+Technologien aus der Projektkarte (z. B. Java und Fabric bei Portal Islands, Vue 3 und TypeScript bei SkillSwap und Dashboard). Zusätzlich aus den Projekttexten: Teamarbeit (PlantBuddy, SkillSwap, ParkPrime, jeweils Teamarbeit im Studium), Projektauftrag, Systemziele, Grobanforderungen, Business Model und Pitching bei PlantBuddy, User Stories, MVP-Scope und Prototyping bei ParkPrime, Virtualisierung, LXC-Container und Gameserver beim Homelab, Strapi bei Dashboard («Strapi 5»). Skills ohne klaren Projektbeleg (z. B. Agile Methoden, UML-Diagramme, SQL, Git, Präsentationen, Beruf) erscheinen nicht in der Übersicht.
+
+### Geändert
+Ohne JavaScript bleibt der Abschnitt ausgeblendet. Die Projektlinks bei den einzelnen Skills ersetzen ihn dann wie bisher. Ein `visually-hidden`-Hilfsstil für Text nur für Hilfstechnik wurde ergänzt.
+
+### Getestet
+Chromium (Playwright, lokaler Server): `mein-weg.html` bei 320, 375, 600, 767, 768, 1024, 1440 und 1920 px, mit und ohne JavaScript: kein horizontaler Überlauf, keine Konsolenfehler. Sichtprüfung der Screenshots bei 390 und 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
+
+### Offen
+Die Skill-Links im Abschnitt «Softwareentwicklung und Design» nennen das Dashboard nicht, obwohl es dort Technologien nutzt. Die Übersicht führt es auf.
+
 ## Überarbeitung Ü30 – Projektdaten aus JSON-Datei
 
 ### Neu
