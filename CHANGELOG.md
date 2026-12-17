@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-17 – Zeitstrahl: gleichmässige Füllung ab dem ersten Scrollen
+
+### Korrigiert
+Die Füllung begann erst, wenn der Zeitstrahl schon zur Hälfte durchgescrollt war, und sprang dann in grossen Schritten. Ursache: Die Füllkante hing an der Fensterposition der Punkte und wurde mit `max` nach unten begrenzt. Jetzt ist die Füllung linear an die Scrollstrecke gekoppelt: Ab dem ersten Scrollschritt wächst sie, und der letzte Punkt ist erreicht, wenn er auf etwa 55 % der Fensterhöhe steht. Bei reduzierter Bewegung und ohne JavaScript unverändert vollständig gefüllt.
+
+### Getestet
+Skript mit Scrollschritten von 0 bis zum Seitenende bei 1440×900, 1920×1080, 390×844 und 1024×600: Der Fortschritt steigt gleichmässig, oben ist nur Schritt 1 erreicht, unten alles gefüllt.
+
 ## 2026-12-17 – Skills: Bemerkung ausgerichtet
 
 ### Korrigiert
