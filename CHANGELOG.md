@@ -1,5 +1,16 @@
 # Changelog
 
+## Überarbeitung Ü29 – JavaScript in Module aufgeteilt
+
+### Geändert
+`js/main.js` enthielt Jahresanzeige, Umleitung alter Adressen und Zeitstrahl in einer Datei. Jede Aufgabe steht jetzt in einem eigenen ES-Modul (`footer.js`, `redirect.js`, `timeline.js`). `main.js` bindet sie nur noch ein und startet sie. Jedes Modul prüft selbst, ob die nötigen Elemente auf der Seite vorhanden sind. Das Verhalten ist unverändert, der Code der Funktionen wurde nur in Funktionen verpackt.
+
+### Warum
+Kleinere Dateien mit einer Aufgabe sind leichter zu lesen, zu erklären und zu ändern. Die folgenden Pakete (Projektdaten, Skills, GitHub) bekommen ebenfalls je ein Modul.
+
+### Getestet
+Chromium (Playwright, lokaler Server): alle vier Seiten bei 320, 768, 1024 und 1440 px, mit und ohne JavaScript, keine Konsolenfehler. Jahr im Footer, Zeitstrahl-Füllung und Umleitung `index.html#plantbuddy` funktionieren wie zuvor. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
+
 ## 2026-12-17 – Startseite: Porträt im Hero
 
 ### Neu

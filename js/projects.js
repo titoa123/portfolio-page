@@ -1,0 +1,114 @@
+// Projektdaten: Die Projekte stehen in data/projects.json und werden damit auf der Projektseite
+// und in der Auswahl der Startseite dargestellt. Das HTML enthält denselben Inhalt als Rückfall,
+// damit die Seiten ohne JavaScript (oder wenn die Datei nicht lädt) lesbar bleiben.
+import { el } from './dom.js';
+
+const dataUrl = new URL('../data/projects.json', import.meta.url);
+let projectsPromise;
+
+// Die Datei wird pro Seitenaufruf nur einmal geladen und von mehreren Modulen genutzt.
+export function loadProjects() {
+  projectsPromise ??= fetch(dataUrl)
+    .then((response) => {
+      if (!response.ok) {
+        throw new Error('projects.json: HTTP ' + response.status);
+      }
+      return response.json();
+    })
+    .then((data) => data.projekte);
+  return projectsPromise;
+}
+
+function renderImage({ src, width, height, alt, lazy }) {
+  return el('img', { src, width, height, loading: lazy ? 'lazy' : null, alt });
+}
+
+function renderPrototype({ embed, title, caption, linkText, linkHref }) {
+  const [before, after] = caption.split('{link}');
+  const link = el('a', { href: linkHref, target: '_blank', rel: 'noopener noreferrer' }, linkText);
+  const iframe = el('iframe', { src: embed, title, loading: 'lazy', allowfullscreen: true });
+
+  return el('figure', { class: 'prototype' },
+    el('div', { class: 'prototype-frame' }, el('div', { class: 'prototype-screen' }, iframe)),
+    el('figcaption', {}, before, link, after));
+}
+
+function renderDetail({ label, value }) {
+  const content = typeof value === 'string'
+    ? value
+    : el('a', { href: value.href, target: '_blank', rel: 'noopener noreferrer' }, value.text);
+
+  return el('div', {}, el('dt', {}, label), el('dd', {}, content));
+}
+
+function renderArticle(project) {
+  const intro = el('div', {},
+    el('span', { class: 'project-kind' },
+      el('span', { class: 'project-number', 'aria-hidden': 'true' }, project.nr),
+      ' ' + project.art),
+    el('h2', { id: project.id + '-title' }, project.name),
+    el('p', {}, project.text));
+
+  if (project.tools) {
+    intro.append(el('ul', { class: 'tools', 'aria-label': 'Technologien' },
+      ...project.tools.map((tool) => el('li', {}, tool))));
+  }
+
+  return el('article', { id: project.id, 'aria-labelledby': project.id + '-title' },
+    intro,
+    renderImage(project.bild),
+    project.prototyp ? renderPrototype(project.prototyp) : '',
+    el('details', { class: 'project-more' },
+      el('summary', {}, 'Projektdetails'),
+      el('dl', {}, ...project.details.map(renderDetail))));
+}
+
+function renderProjectPage(container, projects) {
+  // Bereits aufgeklappte Projektdetails bleiben beim Austausch offen.
+  const openIds = [...container.querySelectorAll('article')]
+    .filter((article) => article.querySelector('details')?.open)
+    .map((article) => article.id);
+  const articles = projects.map(renderArticle);
+
+  articles.forEach((article) => {
+    if (openIds.includes(article.id)) {
+      article.querySelector('details').open = true;
+    }
+  });
+  container.replaceChildren(...articles);
+}
+
+function renderStartPicks(container, projects) {
+  const picks = projects
+    .filter((project) => project.startseite)
+    .sort((a, b) => a.startseite.reihenfolge - b.startseite.reihenfolge);
+
+  container.replaceChildren(...picks.map((project) =>
+    el('li', {},
+      el('a', { href: 'projekte.html#' + project.id },
+        renderImage({ ...project.bild, lazy: true }),
+        el('span', { class: 'pick-name' }, project.name),
+        el('span', { class: 'pick-kind' }, project.startseite.label)))));
+}
+
+export async function initProjects() {
+  const projectPage = document.querySelector('.project-details');
+  const startPicks = document.querySelector('.project-picks');
+
+  if (!projectPage && !startPicks) {
+    return;
+  }
+
+  try {
+    const projects = await loadProjects();
+
+    if (projectPage) {
+      renderProjectPage(projectPage, projects);
+    }
+    if (startPicks) {
+      renderStartPicks(startPicks, projects);
+    }
+  } catch {
+    // Das statische HTML bleibt als Rückfall stehen.
+  }
+}
