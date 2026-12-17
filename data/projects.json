@@ -38,16 +38,6 @@
           "label": "Stand",
           "value": "Konzept, nicht umgesetzt."
         }
-      ],
-      "skills": [
-        "Projektauftrag",
-        "Systemziele",
-        "Grobanforderungen",
-        "Business Model",
-        "Pitching",
-        "Teamarbeit",
-        "Agile Methoden (Scrum, Kanban)",
-        "Präsentationen"
       ]
     },
     {
@@ -88,13 +78,6 @@
           "label": "Stand",
           "value": "Umgesetzte Plattform."
         }
-      ],
-      "skills": [
-        "Teamarbeit",
-        "Präsentationen",
-        "SQL",
-        "Git",
-        "GitHub"
       ]
     },
     {
@@ -150,15 +133,6 @@
             "href": "https://showroom-bcs.digisus-lab.ch/parkprime-clever-parkieren-entspannt-ankommen/"
           }
         }
-      ],
-      "skills": [
-        "Teamarbeit",
-        "User Stories",
-        "MVP-Scope",
-        "Prototyping",
-        "Präsentationen",
-        "Agile Methoden (Scrum, Kanban)",
-        "UML-Diagramme"
       ]
     },
     {
@@ -206,12 +180,7 @@
       "startseite": {
         "reihenfolge": 3,
         "label": "Privat"
-      },
-      "skills": [
-        "Virtualisierung",
-        "LXC-Container",
-        "Gameserver"
-      ]
+      }
     },
     {
       "id": "portal-islands",
@@ -299,10 +268,7 @@
       "startseite": {
         "reihenfolge": 2,
         "label": "Privat"
-      },
-      "skills": [
-        "Strapi"
-      ]
+      }
     },
     {
       "id": "escape-the-tide",
@@ -344,24 +310,6 @@
           "label": "Mein Beitrag",
           "value": "Ich habe die Spielregeln und den Funktionsumfang definiert und die KI-gestützte Umsetzung gesteuert, unter anderem bei der Erweiterung auf 50 Level, die Touch-Steuerung und die Bedienung der Barriere."
         }
-      ]
-    }
-  ],
-  "kontexte": [
-    {
-      "id": "beruf",
-      "name": "Beruf",
-      "art": "Kundenbetreuung bei der Informaticon AG",
-      "skills": [
-        "Business Software",
-        "Kundenbetreuung",
-        "Softwareverkauf",
-        "Administration",
-        "Fakturierung",
-        "Projektorganisation",
-        "Events",
-        "Agile Methoden (Scrum, Kanban)",
-        "Präsentationen"
       ]
     }
   ]
