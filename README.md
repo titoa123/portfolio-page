@@ -24,7 +24,7 @@ ueber-mich.html    Nur noch Weiterleitung auf mein-weg.html
 css/styles.css     Layout, Typografie, Fokus und Bilddarstellung
 js/main.js         Jahresanzeige und Umleitung alter Adressen
 assets/projekte/   Sieben WebP-Motive der Projekte
-assets/seiten/     Bilder für Start, Profil und Hobbys
+assets/seiten/     Porträt für die Startseite, Profil- und Hobbybilder
 CHANGELOG.md       Änderungen und Prüfergebnisse pro Arbeitspaket
 README.md          Projektübersicht
 ```
@@ -43,4 +43,4 @@ Danach <http://localhost:8080/> im Browser öffnen.
 
 ## Fortschritt
 
-Vier Seiten mit sieben Projekten, Zeitstrahl «Mein Weg», fünf Kompetenzbereichen und vier Hobbys (Überarbeitungen Ü13 bis Ü28). Die Prüfung lief in Chromium. Firefox und WebKit sind noch nicht geprüft. Offen sind ausserdem die manuelle Screenreader-Prüfung in Schritt 4.2 und der Test auf echter Touch-Hardware. Das Foto für die Startseite folgt. Einzelheiten stehen im [Changelog](CHANGELOG.md).
+Vier Seiten mit sieben Projekten, Zeitstrahl «Mein Weg», fünf Kompetenzbereichen und vier Hobbys (Überarbeitungen Ü13 bis Ü28). Die Prüfung lief in Chromium. Firefox und WebKit sind noch nicht geprüft. Offen sind ausserdem die manuelle Screenreader-Prüfung in Schritt 4.2 und der Test auf echter Touch-Hardware. Das Porträt auf der Startseite ist eingebaut. Einzelheiten stehen im [Changelog](CHANGELOG.md).
