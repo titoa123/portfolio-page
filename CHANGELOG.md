@@ -8,7 +8,6 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <summary>Übersicht aller Einträge</summary>
 
 - [2026-12-17 – Kontaktbereich: Adresse als Link im Teaser-Stil](#2026-12-17--kontaktbereich-adresse-als-link-im-teaser-stil)
-
 - [2026-12-17 – GitHub-Anbindung: Uhrzeit bei «Letzte Änderung»](#2026-12-17--github-anbindung-uhrzeit-bei-letzte-änderung)
 - [2026-12-17 – Sprachbalken: deutlicher unterscheidbare Farben](#2026-12-17--sprachbalken-deutlicher-unterscheidbare-farben)
 - [2026-12-17 – Ladeanzeige für den ParkPrime-Prototyp](#2026-12-17--ladeanzeige-für-den-parkprime-prototyp)
