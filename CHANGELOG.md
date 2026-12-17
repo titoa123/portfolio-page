@@ -1,149 +1,429 @@
 # Changelog
 
+Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie es geprüft wurde. Die neuesten Einträge stehen oben.
+
+**Aufbau eines Eintrags:** `## Überarbeitung ÜXX – Titel` für Überarbeitungspakete (fortlaufend nummeriert), `## Datum – Titel` für kleinere Korrekturen und Ergänzungen. Darunter stehen nur die jeweils relevanten Abschnitte: Neu, Geändert, Korrigiert, Entfernt, Warum, Getestet, Offen. Erledigte Hinweise in älteren Einträgen sind durchgestrichen und mit dem erledigenden Eintrag ergänzt.
+
+<details>
+<summary>Übersicht aller Einträge</summary>
+
+- [2026-12-17 – Prüfung in Firefox und WebKit](#2026-12-17--prüfung-in-firefox-und-webkit)
+- [2026-12-17 – ParkPrime-Prototyp: Startbildschirm festgelegt](#2026-12-17--parkprime-prototyp-startbildschirm-festgelegt)
+- [Überarbeitung Ü33 – Gesamtprüfung](#überarbeitung-ü33--gesamtprüfung)
+- [2026-12-17 – PlantBuddy-Technologien, Angaben bestätigt](#2026-12-17--plantbuddy-technologien-angaben-bestätigt)
+- [2026-12-17 – GitHub-Anbindung: immer der aktuelle Stand](#2026-12-17--github-anbindung-immer-der-aktuelle-stand)
+- [2026-12-17 – Skills-Übersicht: Beruf, weitere Zuordnungen, Dashboard-Link](#2026-12-17--skills-übersicht-beruf-weitere-zuordnungen-dashboard-link)
+- [Überarbeitung Ü32 – GitHub-Anbindung auf der Projektseite](#überarbeitung-ü32--github-anbindung-auf-der-projektseite)
+- [Überarbeitung Ü31 – Skills in meinen Projekten (Matrix)](#überarbeitung-ü31--skills-in-meinen-projekten-matrix)
+- [Überarbeitung Ü30 – Projektdaten aus JSON-Datei](#überarbeitung-ü30--projektdaten-aus-json-datei)
+- [Überarbeitung Ü29 – JavaScript in Module aufgeteilt](#überarbeitung-ü29--javascript-in-module-aufgeteilt)
+- [2026-12-17 – Startseite: Porträt im Hero](#2026-12-17--startseite-porträt-im-hero)
+- [2026-12-17 – Hobbytexte ausgebaut](#2026-12-17--hobbytexte-ausgebaut)
+- [2026-12-17 – Hobby Technik mit Bild, Hobby-Teaser persönlicher](#2026-12-17--hobby-technik-mit-bild-hobby-teaser-persönlicher)
+- [2026-12-17 – Startseite: Projekte und Teaser (Konzept C3)](#2026-12-17--startseite-projekte-und-teaser-konzept-c3)
+- [2026-12-17 – Skills: Bemerkung als Unterüberschrift](#2026-12-17--skills-bemerkung-als-unterüberschrift)
+- [2026-12-17 – ParkPrime-Prototyp scharf, Rahmen als Handy-Blende](#2026-12-17--parkprime-prototyp-scharf-rahmen-als-handy-blende)
+- [2026-12-17 – Kontakt in der Fusszeile, Kontakttext](#2026-12-17--kontakt-in-der-fusszeile-kontakttext)
+- [2026-12-17 – ParkPrime-Prototyp füllt den Rahmen](#2026-12-17--parkprime-prototyp-füllt-den-rahmen)
+- [2026-12-17 – Skills: Präsentationen](#2026-12-17--skills-präsentationen)
+- [2026-12-17 – Skills: Miro entfernt](#2026-12-17--skills-miro-entfernt)
+- [2026-12-17 – Zeitstrahl: gleichmässige Füllung ab dem ersten Scrollen](#2026-12-17--zeitstrahl-gleichmässige-füllung-ab-dem-ersten-scrollen)
+- [2026-12-17 – Skills: Bemerkung ausgerichtet](#2026-12-17--skills-bemerkung-ausgerichtet)
+- [2026-12-17 – Startseite: Links zu den Seiten und Kontakt](#2026-12-17--startseite-links-zu-den-seiten-und-kontakt)
+- [2026-12-17 – Skill-Tags: Diagramme, Methoden, Werkzeuge](#2026-12-17--skill-tags-diagramme-methoden-werkzeuge)
+- [2026-12-17 – Skill-Tags erweitert](#2026-12-17--skill-tags-erweitert)
+- [2026-12-17 – Zeitstrahl-Linie am Seitenanfang, ParkPrime-Beitrag](#2026-12-17--zeitstrahl-linie-am-seitenanfang-parkprime-beitrag)
+- [2026-12-17 – Projektdetails vereinheitlicht](#2026-12-17--projektdetails-vereinheitlicht)
+- [2026-12-17 – Projekttexte geprüft und überarbeitet](#2026-12-17--projekttexte-geprüft-und-überarbeitet)
+- [2026-12-17 – Korrekturen Mein Weg, Hobbys und Projekte](#2026-12-17--korrekturen-mein-weg-hobbys-und-projekte)
+- [Überarbeitung Ü28 – Mein Weg und Hobbys als eigene Seiten](#überarbeitung-ü28--mein-weg-und-hobbys-als-eigene-seiten)
+- [Überarbeitung Ü27 – Projekttexte überarbeitet](#überarbeitung-ü27--projekttexte-überarbeitet)
+- [Überarbeitung Ü26 – Sprungzeile auf der Projektseite entfernt](#überarbeitung-ü26--sprungzeile-auf-der-projektseite-entfernt)
+- [Überarbeitung Ü25 – Projektseite wärmer gestaltet, Technologien ergänzt](#überarbeitung-ü25--projektseite-wärmer-gestaltet-technologien-ergänzt)
+- [Überarbeitung Ü24 – Gesamtprüfung und Dokumentation des Umbaus](#überarbeitung-ü24--gesamtprüfung-und-dokumentation-des-umbaus)
+- [Überarbeitung Ü23 – Startseite für ein Foto vorbereitet](#überarbeitung-ü23--startseite-für-ein-foto-vorbereitet)
+- [Überarbeitung Ü22 – Projektseite mit allen Projekten](#überarbeitung-ü22--projektseite-mit-allen-projekten)
+- [Überarbeitung Ü21 – Seitenstruktur und Navigation](#überarbeitung-ü21--seitenstruktur-und-navigation)
+- [2026-12-16 – Neues ParkPrime-Motiv](#2026-12-16--neues-parkprime-motiv)
+- [2026-12-16 – Skills: Python und SQL](#2026-12-16--skills-python-und-sql)
+- [2026-12-16 – Rundgang: acht Sekunden, ohne sichtbare Beschriftung](#2026-12-16--rundgang-acht-sekunden-ohne-sichtbare-beschriftung)
+- [2026-12-16 – Korrektur der Projektansicht](#2026-12-16--korrektur-der-projektansicht)
+- [2026-12-16 – Grafiken SkillSwap und ParkPrime](#2026-12-16--grafiken-skillswap-und-parkprime)
+- [Überarbeitung Ü20 – Gesamtprüfung und Dokumentation](#überarbeitung-ü20--gesamtprüfung-und-dokumentation)
+- [Überarbeitung Ü19 – Hobbys und Footer](#überarbeitung-ü19--hobbys-und-footer)
+- [Überarbeitung Ü18 – Startseite und Navigation](#überarbeitung-ü18--startseite-und-navigation)
+- [Überarbeitung Ü17 – Skills erweitern](#überarbeitung-ü17--skills-erweitern)
+- [Überarbeitung Ü16 – Mein Weg](#überarbeitung-ü16--mein-weg)
+- [Überarbeitung Ü15 – Projektarchiv mit sieben Projekten](#überarbeitung-ü15--projektarchiv-mit-sieben-projekten)
+- [Überarbeitung Ü14 – Projektgrafik ParkPrime](#überarbeitung-ü14--projektgrafik-parkprime)
+- [Überarbeitung Ü13 – Projektinhalte vorbereiten](#überarbeitung-ü13--projektinhalte-vorbereiten)
+- [2026-11-28 – Projektrundgang und Fortschritt in der README](#2026-11-28--projektrundgang-und-fortschritt-in-der-readme)
+- [2026-11-28 – Ladeverhalten der Hobbygalerie](#2026-11-28--ladeverhalten-der-hobbygalerie)
+- [Überarbeitung Ü12 – Projektarchiv ohne Sprünge](#überarbeitung-ü12--projektarchiv-ohne-sprünge)
+- [Überarbeitung Ü11 – Integration und Dokumentation](#überarbeitung-ü11--integration-und-dokumentation)
+- [Überarbeitung Ü10 – Automatischer Projektrundgang](#überarbeitung-ü10--automatischer-projektrundgang)
+- [Überarbeitung Ü9 – Projektkatalog](#überarbeitung-ü9--projektkatalog)
+- [Überarbeitung Ü8 – Grundlayout und Seiten](#überarbeitung-ü8--grundlayout-und-seiten)
+- [Überarbeitung Ü7 – Projektgrafiken](#überarbeitung-ü7--projektgrafiken)
+- [2026-11-25 – Arbeitspaket 4.1 – Browser-Kompatibilität](#2026-11-25--arbeitspaket-41--browser-kompatibilität)
+- [2026-11-25 – Überarbeitung Ü6 – Dokumentation aktualisieren](#2026-11-25--überarbeitung-ü6--dokumentation-aktualisieren)
+- [2026-11-23 – Überarbeitung Ü5 – Karten und Abstände abstimmen](#2026-11-23--überarbeitung-ü5--karten-und-abstände-abstimmen)
+- [2026-11-23 – Überarbeitung Ü4 – Texte straffen](#2026-11-23--überarbeitung-ü4--texte-straffen)
+- [2026-11-23 – Überarbeitung Ü3 – Kontakt und Profil bereinigen](#2026-11-23--überarbeitung-ü3--kontakt-und-profil-bereinigen)
+- [2026-11-23 – Überarbeitung Ü2 – PlantBuddy auf belegte Inhalte kürzen](#2026-11-23--überarbeitung-ü2--plantbuddy-auf-belegte-inhalte-kürzen)
+- [2026-11-23 – Überarbeitung Ü1 – Mobile Kopfzeile und Sprungziele](#2026-11-23--überarbeitung-ü1--mobile-kopfzeile-und-sprungziele)
+- [2026-11-20 – Arbeitspaket 3.2 – Projektfilter](#2026-11-20--arbeitspaket-32--projektfilter)
+- [2026-11-20 – Arbeitspaket 3.1 – Projektkategorien vorbereiten](#2026-11-20--arbeitspaket-31--projektkategorien-vorbereiten)
+- [2026-11-20 – Arbeitspaket 2.3 – Skills und Profil](#2026-11-20--arbeitspaket-23--skills-und-profil)
+- [2026-11-20 – Arbeitspaket 2.2 – Homelab-Fallbeispiel](#2026-11-20--arbeitspaket-22--homelab-fallbeispiel)
+- [2026-11-20 – Arbeitspaket 2.1 – PlantBuddy-Fallbeispiel](#2026-11-20--arbeitspaket-21--plantbuddy-fallbeispiel)
+- [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
+
+</details>
+
+## 2026-12-17 – Prüfung in Firefox und WebKit
+
+### Geprüft
+Playwright mit Firefox 155 und WebKit 26.6 (beide unter Linux, lokaler Server): alle vier Seiten bei 320, 375, 768, 1024, 1440 und 1920 px, mit und ohne JavaScript. Kein horizontaler Überlauf, keine Konsolenfehler eigener Ressourcen. Das aus `data/projects.json` gebaute DOM ist in beiden Browsern identisch mit dem statischen HTML. Die Skills-Übersicht erscheint (48 Zeilen, 9 Spalten), Projektdetails lassen sich per Enter öffnen, der Zeitstrahl füllt sich bis zum letzten Schritt, das Porträt mit Maske wird korrekt dargestellt. axe-core: in beiden Browsern keine Verstösse ausser den bekannten dekorativen Kapitelnummern auf `hobbys.html`. Die GitHub-Sprachanteile erscheinen in WebKit.
+
+### Einschränkungen
+- In Firefox wurde die GitHub-Abfrage in der Prüfumgebung wegen eines nicht vertrauten Zertifikats des Umgebungs-Proxys abgelehnt (`SEC_ERROR_UNKNOWN_ISSUER`). Das betrifft nur die Prüfumgebung. Dabei bestätigte sich der Rückfall: Hinweis erscheint, statische Angabe bleibt.
+- WebKit unter Linux ist nicht dasselbe wie Safari auf iOS oder macOS. Safari und echte Touch-Geräte bleiben zu prüfen.
+- Figma-Prototyp und Showroom wurden hier ohne Figma-Inhalt geprüft (Figma blockiert).
+
+## 2026-12-17 – ParkPrime-Prototyp: Startbildschirm festgelegt
+
+### Geändert
+Die Einbettung des Figma-Prototyps hat jetzt den Startpunkt `node-id=6-3` und `starting-point-node-id=6:3`. Es ist derselbe Einstieg, den der Showroom-Beitrag zu ParkPrime mit «ParkPrime testen» verwendet (Referenzfahrt). Vorher fehlte die Angabe, und Figma wählte den Startbildschirm selbst.
+
+### Geprüft
+Cloud-Browser (Chromium): Der Showroom-Link ist erreichbar, der Beitrag passt inhaltlich zur Projektbeschreibung (Parkhäuser und Park-and-Ride in Bern, Figma-Prototyp, Python-Notebook als Proof of Concept). Der Prototyp ist ohne Anmeldung öffentlich abrufbar. Die Prototyp-Ansicht blieb dort beim Laden bei rund 99 % stehen (Cloud-Browser ohne Grafikbeschleunigung), der Startbildschirm konnte deshalb nicht gesehen werden.
+
+### Offen
+Startbildschirm und Schärfe im echten Browser prüfen. Der Startpunkt lässt sich in `data/projects.json` und `projekte.html` an einer Stelle zurücknehmen.
+
+## Überarbeitung Ü33 – Gesamtprüfung
+
+### Korrigiert
+
+- `mein-weg.html`: Der Zeitstrahl begann direkt mit Überschriften der Ebene 3 unter der Seitenüberschrift. Ein ausgeblendeter Titel «Werdegang» (Ebene 2) schliesst die Lücke in der Gliederung, optisch ändert sich nichts.
+- `projekte.html`: Der Tastaturfokus im eingebetteten ParkPrime-Prototyp war nicht sichtbar, weil der Rahmen vom beschnittenen Bildschirmbereich abgeschnitten wurde. Der Fokusrahmen sitzt jetzt am äusseren Bereich.
+- Kommentar in `js/skill-matrix.js` genauer formuliert.
+
+### Geprüft
+
+Chromium (Playwright, lokaler Server): alle Seiten bei 320, 375, 600, 767, 768, 1023, 1024, 1100, 1440 und 1920 px, mit und ohne JavaScript, kein horizontaler Überlauf, keine Konsolenfehler eigener Ressourcen. 200 % Schriftgrösse ohne Überlauf, auch bei der Skills-Übersicht. Alle internen Links, Anker und Bildpfade vorhanden, keine doppelten Ids, ein `h1` je Seite, alle externen Links mit `rel="noopener noreferrer"`, alle Bildmasse im HTML und in `data/projects.json` stimmen mit den Dateien überein, keine unbenutzten Bilder. Automatische Prüfung mit axe-core (WCAG 2 A/AA, Best Practices) auf Start, Projekte, Mein Weg und Hobbys bei 390 und 1440 px: keine Verstösse ausser den beiden oben genannten und den grossen, aria-versteckten Kapitelnummern auf `hobbys.html` (bewusst abgeschwächte Dekoration). Tastaturbedienung: Sprunglink, Navigation, Projektdetails mit Enter und Leertaste, sichtbarer Fokus. Reduzierte Bewegung: Zeitstrahl bleibt gefüllt, keine Scrollsteuerung. Rechtschreibung: kein ß, Texte der Seiten gelesen. HTML aller fünf Seiten und `css/styles.css` mit dem Nu Html Checker: keine Meldungen (geprüft wird das statische HTML, nicht der per JavaScript erzeugte Inhalt).
+
+### Nicht geprüft
+
+~~Firefox, WebKit~~ (erledigt, siehe «Prüfung in Firefox und WebKit»), Safari, echte Touch-Geräte, Screenreader, die Figma-Einbettung im echten Browser (in der Prüfumgebung gesperrt) und ~~der Showroom-Link~~ (erreichbar, siehe «ParkPrime-Prototyp: Startbildschirm festgelegt»).
+
+### Bestätigt
+
+Die Angabe «im Wallis» im Hobbytext Wandern stammt vom Projektinhaber (Rückmeldung zu den Hobbytexten). Sie fehlte nur in der Aufzählung des Eintrags «Hobbytexte ausgebaut» und bleibt unverändert.
+
+### Offen
+
+Die Prüfung auf echten Geräten steht noch aus.
+
+## 2026-12-17 – PlantBuddy-Technologien, Angaben bestätigt
+
+### Neu
+
+PlantBuddy zeigt die Technologien «UML-Diagramme» und «Figma» (Angabe des Projektinhabers), in `projekte.html` und in `data/projects.json`. In der Skills-Übersicht erscheint Figma damit auch bei PlantBuddy.
+
+### Bestätigt
+
+Der Projektinhaber hat bestätigt: Java und Fabric bei Portal Islands stimmen, bei Dashboard und Escape the Tide fehlen keine Technologien, die Studienbezeichnung «Digital Business & AI» ist richtig, der Zeitstrahl bleibt ohne Jahrangaben. Damit sind die entsprechenden «Offen»-Hinweise in früheren Einträgen erledigt.
+
+### Getestet
+
+Chromium (Playwright, lokaler Server): Das aus der JSON-Datei gebaute DOM von `projekte.html` ist identisch mit dem statischen HTML, kein Überlauf bei 320 bis 1440 px.
+
+## 2026-12-17 – GitHub-Anbindung: immer der aktuelle Stand
+
+### Geändert
+
+Der Zwischenspeicher von einer Stunde (Ü32) entfällt. Bei jedem Aufruf des Abschnitts wird der aktuelle Stand bei GitHub erfragt. Der Browser fragt dafür mit seinem gespeicherten Stand nach (`cache: 'no-cache'`, ETag), unveränderte Daten kommen als kurze Antwort 304 zurück und zählen nicht zum Abruflimit der öffentlichen Schnittstelle. Zusätzlich wird die Anzeige erneuert, wenn man nach mehr als einer Minute zum Tab zurückkehrt. Im Hintergrund wird nichts abgefragt. Der Datenschutzhinweis im Abschnitt ist angepasst. Bei einem Fehler bleibt die bisherige Anzeige stehen.
+
+### Warum
+
+Die Aufteilung soll so aktuell wie möglich sein. Eine Anzeige in Echtzeit (laufendes Abfragen oder Push) wäre für ein Portfolio unverhältnismässig und gäbe mehr Daten an GitHub weiter. Grenze: GitHub berechnet die Sprachanteile nach einem Push selbst und kann sie mit etwas Verzögerung aktualisieren.
+
+### Getestet
+
+Chromium (Playwright, lokaler Server): Erstladen 2 Abrufe, nach 61 s und Tab-Rückkehr erneut 2, bei erneutem Wechsel unter einer Minute keine. 403 simuliert: Hinweis erscheint, Anzeige bleibt.
+
+## 2026-12-17 – Skills-Übersicht: Beruf, weitere Zuordnungen, Dashboard-Link
+
+### Neu
+
+Die Übersicht auf `mein-weg.html` heisst jetzt «Skills in Projekten und Beruf» und hat eine Spalte «Beruf» (Kundenbetreuung bei der Informaticon AG). Neue Zuordnungen nach Angaben des Projektinhabers: Präsentationen (PlantBuddy, SkillSwap, ParkPrime, Beruf), Agile Methoden (PlantBuddy, ParkPrime, Beruf), UML-Diagramme (PlantBuddy, ParkPrime), SQL, Git und GitHub (SkillSwap). Die Skills der Gruppe «Business und Kundenbetreuung» sowie Projektorganisation und Events sind dem Beruf zugeordnet, wie es der Text im Abschnitt beschreibt. Die Daten stehen in `data/projects.json` (neues Feld `kontexte`).
+
+### Geändert
+
+Die Tabelle erscheint erst ab 64 rem (vorher 48 rem), darunter bleibt die Liste, weil bei 768 px acht Spalten zu eng waren und Wörter mitten im Wort umbrachen. Spaltenbreiten sind fest, die Spaltenköpfe kleiner. Bei «Softwareentwicklung und Design» führt jetzt auch ein Link zum Dashboard, die Links stehen in der Reihenfolge der Projekte.
+
+### Getestet
+
+Chromium (Playwright, lokaler Server): `mein-weg.html` bei 320, 768, 1023, 1024, 1100 und 1440 px, kein Überlauf, keine Konsolenfehler. Spaltenköpfe brechen ab 1024 px nur noch an Leerzeichen um. Sichtprüfung der Screenshots bei 768, 1024 und 1440 px.
+
+## Überarbeitung Ü32 – GitHub-Anbindung auf der Projektseite
+
+### Neu
+
+Am Ende von `projekte.html` steht der Abschnitt «Quellcode auf GitHub» mit Link zum öffentlichen Repository `titoa123/portfolio-page`, der Aufteilung der Programmiersprachen (Balken und Liste mit Anteilen nach Codemenge) und dem Datum der letzten Änderung (`js/github.js`). Die Repository-Liste im HTML enthält nur dieses eine Repository, weil es mein einziges öffentliches ist. Es gibt keine automatische Suche nach weiteren Repositories, private Repositories sind nicht eingebunden, es werden keine Zugangsdaten verwendet.
+
+### Datenschutz
+
+Der Abruf bei `api.github.com` startet erst, wenn der Abschnitt sichtbar wird. Er läuft ohne Cookies, ohne Zugangsdaten und ohne Referrer. GitHub sieht dabei die IP-Adresse der Besucherin oder des Besuchers. Darauf weist der Abschnitt selbst hin. ~~Das Ergebnis wird eine Stunde in `sessionStorage` zwischengespeichert, damit nicht bei jedem Aufruf neu abgefragt wird.~~ Seither wird immer der aktuelle Stand abgefragt, siehe «GitHub-Anbindung: immer der aktuelle Stand». Die öffentliche Schnittstelle erlaubt ohne Anmeldung nur 60 Abfragen pro Stunde und IP-Adresse, unveränderte Antworten (304) zählen nicht dazu.
+
+### Rückfall
+
+Antwortet GitHub nicht (Fehler, Ratenlimit, offline) oder ist JavaScript aus, bleibt die statische Angabe «Geschrieben in HTML, CSS und JavaScript.» stehen. Bei einem Fehler erscheint zusätzlich ein kurzer Hinweis.
+
+### Getestet
+
+Chromium (Playwright, lokaler Server): echte Abfrage liefert HTML 61.8 %, CSS 32.4 %, JavaScript 5.8 % und das Änderungsdatum. Antwort 403 simuliert: Hinweis erscheint, statische Angabe bleibt. Ohne JavaScript bleibt die statische Angabe. Bei 320, 375, 600, 767, 768, 1024, 1440 und 1920 px kein horizontaler Überlauf, Sichtprüfung bei 390 und 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
+
+## Überarbeitung Ü31 – Skills in meinen Projekten (Matrix)
+
+### Neu
+
+Auf `mein-weg.html` zeigt ein Abschnitt unter «Skills» eine Übersicht, in welchen Projekten ich welchen Skill angewendet habe (`js/skill-matrix.js`). Die Skill-Gruppen und Namen stammen aus den vorhandenen Skill-Tags im HTML, die Zuordnung zu Projekten aus `data/projects.json` (Technologien der Projekte und das neue Feld `skills`). Es gibt keine Bibliothek und keine Prozentwerte, nur Zuordnungen, die in den Projekttexten belegt sind. Ab ~~48 rem~~ (seither 64 rem, siehe «Skills-Übersicht: Beruf, weitere Zuordnungen, Dashboard-Link») ist es eine Tabelle mit Projekten als Spalten (Kopfzeile bleibt beim Scrollen sichtbar), auf dem Handy eine Liste mit den Projektnamen pro Skill, ohne Scrollleiste.
+
+### Belegte Zuordnungen
+
+Technologien aus der Projektkarte (z. B. Java und Fabric bei Portal Islands, Vue 3 und TypeScript bei SkillSwap und Dashboard). Zusätzlich aus den Projekttexten: Teamarbeit (PlantBuddy, SkillSwap, ParkPrime, jeweils Teamarbeit im Studium), Projektauftrag, Systemziele, Grobanforderungen, Business Model und Pitching bei PlantBuddy, User Stories, MVP-Scope und Prototyping bei ParkPrime, Virtualisierung, LXC-Container und Gameserver beim Homelab, Strapi bei Dashboard («Strapi 5»). Skills ohne klaren Projektbeleg erscheinen nicht in der Übersicht. ~~Dazu gehörten z. B. Agile Methoden, UML-Diagramme, SQL, Git, Präsentationen und Beruf.~~ Sie sind seither zugeordnet, siehe «Skills-Übersicht: Beruf, weitere Zuordnungen, Dashboard-Link».
+
+### Geändert
+
+Ohne JavaScript bleibt der Abschnitt ausgeblendet. Die Projektlinks bei den einzelnen Skills ersetzen ihn dann wie bisher. Ein `visually-hidden`-Hilfsstil für Text nur für Hilfstechnik wurde ergänzt.
+
+### Getestet
+
+Chromium (Playwright, lokaler Server): `mein-weg.html` bei 320, 375, 600, 767, 768, 1024, 1440 und 1920 px, mit und ohne JavaScript: kein horizontaler Überlauf, keine Konsolenfehler. Sichtprüfung der Screenshots bei 390 und 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
+
+### Offen
+
+~~Die Skill-Links im Abschnitt «Softwareentwicklung und Design» nennen das Dashboard nicht, obwohl es dort Technologien nutzt. Die Übersicht führt es auf.~~ Erledigt: Der Link zum Dashboard ist ergänzt (siehe «Skills-Übersicht: Beruf, weitere Zuordnungen, Dashboard-Link»).
+
+## Überarbeitung Ü30 – Projektdaten aus JSON-Datei
+
+### Neu
+
+Die sieben Projekte stehen in `data/projects.json` (Nummer, Art, Name, Text, Technologien, Bild mit Massen und Alternativtext, Prototyp, Projektdetails, Auswahl für die Startseite). Das Modul `js/projects.js` lädt die Datei und baut daraus die Projektliste auf `projekte.html` und die drei Projektbilder in der Auswahl auf `index.html`. Ein kleiner Helfer (`js/dom.js`) erzeugt die Elemente, Texte werden dabei immer als Text eingefügt.
+
+### Geändert
+
+Das HTML enthält denselben Inhalt weiterhin statisch. Es dient als Rückfall: Ohne JavaScript oder wenn die Datei nicht lädt, bleiben die Seiten vollständig lesbar. Beim Austausch bleiben bereits aufgeklappte Projektdetails offen.
+
+### Warum
+
+Die Projektdaten haben so eine zentrale Quelle, die auch für weitere Funktionen (Skills-Übersicht) genutzt wird. Eine Lösung ohne Doppelung würde einen Build-Schritt brauchen, der für dieses Projekt ausgeschlossen ist. Deshalb gilt: Wer ein Projekt ändert, passt `data/projects.json` und das statische HTML an. Dass beide denselben Stand haben, wurde im Test geprüft.
+
+### Getestet
+
+Chromium (Playwright, lokaler Server): Das aus der JSON-Datei gebaute DOM von `projekte.html` und der Startseiten-Auswahl ist mit dem statischen HTML identisch (Elemente, Attribute und Texte verglichen). Datei nicht erreichbar (404 simuliert): alle sieben Projekte bleiben stehen. Ohne JavaScript unverändert. Direktlinks `projekte.html#skillswap` springen zum Projekt. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
+
+### Offen
+
+Die Pflege an zwei Stellen (JSON und HTML), siehe «Warum».
+
+## Überarbeitung Ü29 – JavaScript in Module aufgeteilt
+
+### Geändert
+
+`js/main.js` enthielt Jahresanzeige, Umleitung alter Adressen und Zeitstrahl in einer Datei. Jede Aufgabe steht jetzt in einem eigenen ES-Modul (`footer.js`, `redirect.js`, `timeline.js`). `main.js` bindet sie nur noch ein und startet sie. Jedes Modul prüft selbst, ob die nötigen Elemente auf der Seite vorhanden sind. Das Verhalten ist unverändert, der Code der Funktionen wurde nur in Funktionen verpackt.
+
+### Warum
+
+Kleinere Dateien mit einer Aufgabe sind leichter zu lesen, zu erklären und zu ändern. Die folgenden Pakete (Projektdaten, Skills, GitHub) bekommen ebenfalls je ein Modul.
+
+### Getestet
+
+Chromium (Playwright, lokaler Server): alle vier Seiten bei 320, 768, 1024 und 1440 px, mit und ohne JavaScript, keine Konsolenfehler. Jahr im Footer, Zeitstrahl-Füllung und Umleitung `index.html#plantbuddy` funktionieren wie zuvor. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
+
 ## 2026-12-17 – Startseite: Porträt im Hero
 
 ### Neu
+
 Das Hero der Startseite zeigt das vom Projektinhaber gelieferte Foto (`assets/seiten/portrait.webp`, 1200×1500 px, 4:5, WebP, ca. 144 KB). Zuschnitt aus dem Querformat-Original mit dem Gesicht in der Mitte, Metadaten (EXIF) sind nicht enthalten. Die Ränder blenden per CSS-Maske weich in den dunklen Seitenhintergrund aus (kein Rechteck). Der Projektinhaber hat die Veröffentlichung bestätigt.
 
 ### Geändert
+
 Das Foto steht links, der Text rechts. Auf dem Handy steht das Foto über dem Text (höchstens 28 rem breit). Breite und Höhe sind gesetzt und das Seitenverhältnis fest (4:5), dadurch keine Layoutverschiebung. Alternativtext: sachliche Beschreibung des Fotos.
 
 ### Entfernt
+
 `assets/seiten/start.webp` (Computergrafik): nur noch an dieser Stelle verwendet, deshalb gelöscht. Sie bleibt in der Git-Historie.
 
 ### Getestet
+
 Chromium (Playwright, lokaler Server): 320, 390, 768, 1024, 1440 und 1920 px, mit und ohne JavaScript: kein horizontaler Überlauf, Bild lädt (1200 px intrinsisch), keine Konsolenfehler oder Fehlerantworten. Sichtprüfung der Screenshots bei 320, 390, 768 und 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft. Die Layoutverschiebung wurde nicht gemessen, sie ist durch Breite, Höhe und `aspect-ratio` ausgeschlossen.
 
 ## 2026-12-17 – Hobbytexte ausgebaut
 
 ### Geändert
+
 Die vier Kapitel auf `hobbys.html` haben erweiterte Texte aus Angaben des Projektinhabers: Wandern (Berner Oberland, Graubünden, Biwakieren), Reisen (unterschiedliche Länder, Kulturen, Essen), Leichtathletik (Nachwuchs LV Thun, Sprint über 100 m und 200 m in der Jugend, heute Joggen) und Technik (Homelab seit 2025, Dashboard, Portal Islands, Escape the Tide, mit Links auf die Projekte; Angaben aus den Projekttexten). Die Texte sind auf Wunsch des Projektinhabers flüssiger formuliert, Inhalte unverändert. Der Startseiten-Teaser «In meiner Freizeit bin ich gern unterwegs und beschäftige mich privat mit Technik.» passt weiterhin und bleibt unverändert.
 
 ### Getestet
+
 Chromium (Playwright, lokaler Server): hobbys.html bei 320, 768, 1024 und 1440 px, mit und ohne JavaScript: kein horizontaler Überlauf, alle Bilder geladen, keine Konsolenfehler, Sichtprüfung bei 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
 
 ## 2026-12-17 – Hobby Technik mit Bild, Hobby-Teaser persönlicher
 
 ### Neu
+
 Das Kapitel «Technik» auf `hobbys.html` hat ein Bild (`assets/seiten/technik.webp`, 900×669 px, WebP, ca. 52 KB, Rand im Ton des Seitenhintergrunds). Es ist das vom Projektinhaber gelieferte Motiv, aus dem PNG in WebP umgewandelt.
 
 ### Geändert
+
 Der Hobby-Teaser auf der Startseite zählt nicht mehr alle Hobbys auf, sondern lautet: «In meiner Freizeit bin ich gern unterwegs und beschäftige mich privat mit Technik.» Belegt sind Wandern und Reisen («unterwegs») und der private Technikbereich auf der Hobbyseite. Die Leichtathletik ist dort als früher beschrieben und bleibt deshalb ungenannt.
 
 ### Getestet
+
 Chromium (Playwright, lokaler Server): index.html und hobbys.html bei 320, 768, 1024 und 1440 px, mit und ohne JavaScript: kein horizontaler Überlauf, alle Bilder geladen, keine Konsolenfehler, Sichtprüfung des Kapitels Technik bei 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
 
 ## 2026-12-17 – Startseite: Projekte und Teaser (Konzept C3)
 
 ### Neu
+
 Abschnitt «Projekte» mit drei Projektbildern (Portal Islands, Dashboard, Homelab, je mit Link auf die Projektseite) und dem Link «Alle Projekte».
 
 ### Geändert
+
 Der Hero hat nur noch einen Button («Projekte entdecken»). Der Abschnitt «Mehr über mich» mit drei Teasern entfällt, stattdessen stehen die Teaser «Mein Weg» und «Hobbys» nebeneinander (Projekte sind jetzt eigener Abschnitt). Der Kontaktabschnitt hat die abgesetzte Hintergrundfarbe. Hero-Bild und Hero-Höhe bleiben, das Foto folgt später.
 
 ### Warum
+
 Doppelungen der Navigation vermeiden: Der Header bleibt die Navigation, die Startseite zeigt Arbeit statt einer zweiten Linkliste. Konzept nach Entwürfen des Projektinhabers gewählt.
 
 ### Getestet
+
 Chromium (Playwright, lokaler Server): Breiten 320, 768, 1024 und 1440 px, mit und ohne JavaScript, kein horizontaler Überlauf, alle Bilder geladen, keine Konsolenfehler und keine fehlenden Ressourcen. Links der Projektbilder und Teaser auf vorhandene Ziele geprüft, Sichtprüfung bei 320 und 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
 
 ## 2026-12-17 – Skills: Bemerkung als Unterüberschrift
 
 ### Geändert
+
 Die Bemerkung «Werkzeuge und Themen aus Beruf, Studium und eigenen Projekten.» steht als kleine Unterüberschrift direkt unter «Skills» (statt in der rechten Spalte). Sichtprüfung bei 1440 und 390 px nach Entwurf des Projektinhabers.
 
 ## 2026-12-17 – ParkPrime-Prototyp scharf, Rahmen als Handy-Blende
 
 ### Korrigiert
+
 Der Prototyp war unscharf, weil die Einbettung per CSS-`transform: scale` vergrössert wurde (Pixelbild wird hochskaliert). Jetzt ist der `iframe` echt um den Faktor `--prototype-zoom` (1.28) grösser und wird zentriert vom Rahmen beschnitten, Figma rendert ihn in der grösseren Fläche scharf. Der Rahmen ist eine schmale schwarze Handy-Blende (0.4 rem, stark gerundet) direkt um den Bildschirm.
 
 ### Offen
+
 Wegen gesperrter Figma-Hosts in der Prüfumgebung nur die Geometrie geprüft (Rahmen 288×608 px bei 1440 px, kein Überlauf bei 320 px). Schärfe und Randabstand im echten Browser kontrollieren, der Zoom lässt sich an einer Stelle ändern.
 
 ## 2026-12-17 – Kontakt in der Fusszeile, Kontakttext
 
 ### Neu
+
 Die Fusszeile aller Seiten hat einen Link «Kontakt» zum Kontaktabschnitt auf der Startseite (`index.html#kontakt`).
 
 ### Geändert
+
 Der Kontaktabschnitt heisst «Kontakt» statt «Schreib mir». Der Text lautet: «Fragen zu einem Projekt, zum Studium oder zur Arbeit? Am einfachsten erreichst du mich per E-Mail.»
 
 ### Getestet
+
 Chromium: Fragment springt zum Kontaktabschnitt, kein horizontaler Überlauf bei 320 und 1440 px.
 
 ## 2026-12-17 – ParkPrime-Prototyp füllt den Rahmen
 
 ### Korrigiert
+
 Der Figma-Prototyp stand klein in einem hohen Rahmen mit viel Abstand. Der Rahmen hat jetzt die Proportionen des Prototyps (9:19, maximal 18 rem breit), und die Einbettung wird mit `--prototype-zoom: 1.28` leicht vergrössert und vom Rahmen beschnitten. Der Wert ist geschätzt aus dem Screenshot des Projektinhabers (Prototyp füllte rund 75 % der Rahmenhöhe), weil Figma in der Prüfumgebung nicht lädt.
 
 ### Offen
+
 Die Darstellung ist im echten Browser zu kontrollieren. Der Zoomfaktor lässt sich in `css/styles.css` an einer Stelle ändern.
 
 ## 2026-12-17 – Skills: Präsentationen
 
 ### Geändert
+
 Das Tag «Abschlusspräsentation» bei Projektmanagement und Zusammenarbeit heisst «Präsentationen».
 
 ## 2026-12-17 – Skills: Miro entfernt
 
 ### Geändert
+
 Das Tag «Miro» bei Projektmanagement und Zusammenarbeit entfällt auf Wunsch des Projektinhabers. Der Eintrag «Skill-Tags: Diagramme, Methoden, Werkzeuge» weiter unten nennt Miro noch als damals ergänzt.
 
 ## 2026-12-17 – Zeitstrahl: gleichmässige Füllung ab dem ersten Scrollen
 
 ### Korrigiert
+
 Die Füllung begann erst, wenn der Zeitstrahl schon zur Hälfte durchgescrollt war, und sprang dann in grossen Schritten. Ursache: Die Füllkante hing an der Fensterposition der Punkte und wurde mit `max` nach unten begrenzt. Jetzt ist die Füllung linear an die Scrollstrecke gekoppelt: Ab dem ersten Scrollschritt wächst sie, und der letzte Punkt ist erreicht, wenn er auf etwa 55 % der Fensterhöhe steht. Bei reduzierter Bewegung und ohne JavaScript unverändert vollständig gefüllt.
 
 ### Getestet
+
 Skript mit Scrollschritten von 0 bis zum Seitenende bei 1440×900, 1920×1080, 390×844 und 1024×600: Der Fortschritt steigt gleichmässig, oben ist nur Schritt 1 erreicht, unten alles gefüllt.
 
 ## 2026-12-17 – Skills: Bemerkung ausgerichtet
 
 ### Korrigiert
+
 Die Bemerkung neben «Skills» stand frei neben der Überschrift. Sie steht jetzt ab 48rem in der rechten Spalte der Skill-Liste, auf der Grundlinie der Überschrift, mobil darunter. Sichtprüfung bei 1440, 768 und 390 px.
 
 ## 2026-12-17 – Startseite: Links zu den Seiten und Kontakt
 
 ### Neu
+
 - Startseite: Abschnitt «Mehr über mich» mit Links zu Mein Weg, Projekte und Hobbys, jeweils mit einem Satz, der nur Belegtes nennt.
 - Startseite: Abschnitt «Schreib mir» mit E-Mail-Link (`mailto:`) und sichtbarer Adresse. Die Adresse hat der Projektinhaber für die Veröffentlichung angegeben. Kein LinkedIn-Link, weil es kein Profil gibt.
 - Skills: Bemerkung «Werkzeuge und Themen aus Beruf, Studium und eigenen Projekten.» neben der Überschrift.
 
 ### Getestet
+
 Chromium, 320, 390 und 1440 px: kein horizontaler Überlauf auf Start und Mein Weg, ein `h1`, Sichtprüfung der Startseite bei 1440 px. Der `mailto:`-Link wurde nicht in einem Mailprogramm geöffnet.
 
 ## 2026-12-17 – Skill-Tags: Diagramme, Methoden, Werkzeuge
 
 ### Geändert
+
 Nach Angabe des Projektinhabers ergänzt: «UML-Diagramme» (Oberbegriff statt einzelner Diagrammarten) bei Requirements Engineering, «Agile Methoden (Scrum, Kanban)» und «Miro» bei Projektmanagement und Zusammenarbeit. Jira nutzt er nicht und steht nicht dort.
 
 ## 2026-12-17 – Skill-Tags erweitert
 
 ### Geändert
+
 Die Tags bei den Skills sind ergänzt. Requirements Engineering: Projektauftrag, Systemziele, MVP-Scope und UML (UML nach Angabe des Projektinhabers). Projektmanagement und Zusammenarbeit: Business Model, Pitching, Abschlusspräsentation. Softwareentwicklung und Design: TypeScript, Vue 3, Vite, Node.js, Strapi, REST-API, SQLite, PostgreSQL, Jupyter Notebook, Java, Fabric, C#, GitHub Actions. IT-Infrastruktur: LXC-Container, Docker Compose, Home Assistant. Alle Tags ausser UML stehen schon bei den Projekten auf `projekte.html` und sind dort belegt.
 
 ### Offen
+
 Weitere Werkzeuge und Methoden, die der Projektinhaber genutzt hat (z. B. weitere Diagrammarten), sind noch zu nennen.
 
 ## 2026-12-17 – Zeitstrahl-Linie am Seitenanfang, ParkPrime-Beitrag
 
 ### Korrigiert
+
 Beim Öffnen von «Mein Weg» war die goldene Linie schon fast bis zum vierten Punkt gefüllt, während die Punkte noch grau waren. Ursache: Die Füllkante stand fest bei 55 % der Fensterhöhe, auf grossen Fenstern lag deshalb ein Grossteil des Zeitstrahls schon «dahinter». Jetzt ist ganz oben nur der erste Punkt erreicht und die Linie noch leer. Mit dem Scrollen wandert die Füllkante bis auf etwa die Mitte des Fensters. Geprüft mit Skript bei 1440×900, 1920×1080, 390×844 und 1024×600: oben nur Schritt 1 erreicht, am Ende alles gefüllt.
 
 ### Geändert
+
 ParkPrime, Mein Beitrag: «Der gesamte technische Teil einschliesslich des Python-Notebooks, in alleiniger Verantwortung».
 
 ## 2026-12-17 – Projektdetails vereinheitlicht
 
 ### Geändert
+
 Die Projektdetails sind nach den neuen Angaben geprüft. Die drei Studienprojekte folgen jetzt derselben Reihenfolge (Kontext, Ausgangslage, Ergebnis im Team, Mein Beitrag, Stand). Bei SkillSwap heisst «Umfang im Team» jetzt «Ergebnis im Team», steht vor «Mein Beitrag», und ein Stand («Umgesetzte Plattform.») ist ergänzt. Bei Portal Islands heisst «Umsetzung» jetzt «Umfang», wie bei Escape the Tide. Alle übrigen Angaben blieben nach der Prüfung unverändert, weil sie zu den Angaben des Projektinhabers passen.
 
 ### Getestet
+
 Chromium, Sichtprüfung der Projektdetails, kein horizontaler Überlauf.
 
 ## 2026-12-17 – Projekttexte geprüft und überarbeitet
 
 ### Geändert
+
 - PlantBuddy: Der doppelte Hinweis «nicht umgesetzt» steht nur noch im Stand («Konzept, nicht umgesetzt.»).
 - SkillSwap: Modul WSEG ergänzt, «Gruppenarbeit» heisst «Teamarbeit», die Zeile «Ziel» entfällt, weil sie den Einstiegstext wiederholte.
 - ParkPrime: Der Prototyp vergleicht Parkmöglichkeiten am Ziel nach Zeit und Kosten (statt der unklaren «Berechnung ab frei wählbarem Startpunkt»). Das Python-Notebook (Jupyter) als Proof of Concept ist ergänzt, auch als Technologie und im Ergebnis. «Navigation starten» führt laut Stand zu Google Maps.
@@ -153,21 +433,25 @@ Chromium, Sichtprüfung der Projektdetails, kein horizontaler Überlauf.
 - Escape the Tide: «übersetzt» statt «übertragen», Beitrag leicht geglättet.
 
 ### Getestet
+
 Chromium, Sichtprüfung der Projektseite, kein horizontaler Überlauf. Die Texte stammen aus den Angaben des Projektinhabers vom 17.12.2026.
 
 ## 2026-12-17 – Korrekturen Mein Weg, Hobbys und Projekte
 
 ### Korrigiert
+
 - Zeitstrahl: Die goldene Linie beginnt jetzt genau am ersten Punkt und endet am letzten. Vorher lief eine durchgehende Linie mit festem Abstand oben und unten, die Füllung begann deshalb zwischen den Punkten. Jetzt zeichnet jeder Schritt das Linienstück bis zum nächsten Punkt (`--fill` je Schritt statt einer Variable für die ganze Liste).
 - Hobbys: Die Nummern ab 02 brachen um und wirkten uneinheitlich, weil die Serifenschrift Mediävalziffern verwendet. Nummern stehen jetzt in der Fliesstextschrift mit gleich breiten Ziffern, ohne Umbruch. Dasselbe gilt für die Nummern im Zeitstrahl.
 - ParkPrime: Der Prototyp wird mit `scaling=contain` eingebettet und der Rahmen um den Prototyp ist auf einen schlichten Rand im Seitenton reduziert (Seitenverhältnis 5:7). Die Bildunterschrift ist kürzer und gleichmässig umgebrochen.
 
 ### Geändert
+
 - Rekrutenschule heisst «Rekrutenschule als Truppenbuchhalter». «Organisation von Softwarepräsentationen» heisst überall «Organisation von Events» (Zeitstrahl, Skill-Text, Tag).
 - Showroom-Link ohne Zusatz «(neuer Tab)», der Link öffnet weiterhin in einem neuen Tab.
 - Bei Homelab und Dashboard heisst das Feld «Weiterentwicklung» jetzt «Geplant», die Sätze beginnen mit «Geplant ist» beziehungsweise «Geplant sind».
 
 ### Getestet
+
 Chromium, 390 und 1440 px: kein horizontaler Überlauf, Sichtprüfung der Linie, der Hobbys und der Projektseite. Der Figma-Prototyp lässt sich in der Prüfumgebung nicht laden (Hosts gesperrt), Rahmen und Skalierung sind deshalb im echten Browser zu kontrollieren.
 
 ## Überarbeitung Ü28 – Mein Weg und Hobbys als eigene Seiten
@@ -615,7 +899,7 @@ Auf `b4b69fd` in WebKit 27.2 bei 320 × 900 CSS-Pixeln reproduziert. Bei aktivem
 
 Die beiden Skills-Links erhalten mit `.skill a { display: inline-block; }` eine Trefferfläche in Zeilenhöhe. In WebKit misst der PlantBuddy-Link nun 193,28 × 25,59 px. Obwohl der Textbereich weiterhin 0 px Höhe meldet, trifft dieselbe Koordinate jetzt den Link. Über den jeweiligen Skills-Link liessen sich PlantBuddy und Homelab in allen drei Engines ab Dashboard per Mauskoordinaten und per Tab/Enter öffnen. Projekthash, aktive Auswahl und sichtbarer Titel stimmten in allen zwölf Fällen. Der 3-px-Fokusrahmen war bei beiden Links in allen Engines sichtbar. Der lokale Firefox-Aufbau zeigte Ersatzglyphen. Die Prüfung mit echtem Screenreader (Schritt 4.2) und der Test auf Touch-Hardware bleiben separat offen.
 
-### Offene Punkte
+### Offen
 
 - Offen bleiben echte Touch-Eingabe auf Hardware und Schritt 4.2, die separate manuelle Screenreader-Prüfung.
 
@@ -651,7 +935,7 @@ In `css/styles.css` erlaubt `overflow-wrap: anywhere` am Body einen Umbruch inne
 
 Nachprüfung mit Chromium 159.0.8154.6, Firefox 159.0 und WebKit 27.2 bei 320, 768, 1024 und 1440 CSS-px: In allen 60 Auswahlen war genau der passende Artikel sichtbar und der zugehörige Link aktiv. `clientWidth` und `scrollWidth` entsprachen jeweils der Viewportbreite. Die Sichtkontrolle aller fünf Grossansichten bei 320 und 1440 px sowie der fünf Miniaturen bei 1440 px zeigte in allen drei Engines vollständige Motive.
 
-### Offene Punkte
+### Offen
 
 Schritt 4.2 bleibt für die separate Screenreader-Prüfung offen.
 
@@ -777,7 +1061,7 @@ In Firefox zählt die Ü1-Reihe 1393 Prüfungen. Nach dem letzten Link springt d
 - **Asynchrones Fokus-Scrollen und sanftes Scrollen:** Automatisierte Tests müssen warten, bis die Scrollposition stabil ist, sonst messen sie Zwischenstände.
 - **Testumgebung vs. Seite:** Abweichungen erst auf ihre Ursache prüfen, bevor man den Code ändert. Hier lag sie bei den Schriften der Testumgebung und beim Messzeitpunkt.
 
-### Offene Punkte
+### Offen
 
 - **Echtes Safari auf macOS und iOS:** nicht geprüft. Zu beachten: Safari springt mit Tab standardmässig nicht zu Links, das braucht Option+Tab oder eine Einstellung. Ausserdem den Fokusrahmen und die Zeilenlänge mit der Systemschrift prüfen.
 - **Desktop-Versionen von Firefox und Chrome:** nur die Playwright-Builds headless unter Linux mit DejaVu Sans geprüft, nicht mit den Systemschriften von Windows (Segoe UI) oder macOS.
@@ -818,7 +1102,7 @@ In Firefox zählt die Ü1-Reihe 1393 Prüfungen. Nach dem letzten Link springt d
 - `git diff --check` ohne Befund.
 - Kein Browsertest, weil sich nur Dokumentation ändert.
 
-### Offene Punkte
+### Offen
 
 - **Hobbys:** Bei 1440 px steht wegen der 65ch-Grenze «gerne.» allein auf der zweiten Zeile. Der Text bleibt wie in Ü4 festgelegt.
 - **PlantBuddy:** persönlicher Beitrag, Anforderungsbeispiel mit Prüfkriterium, veröffentlichbarer Beleg mit Freigabe des Teams. Siehe Ü2.
@@ -905,7 +1189,7 @@ Lokal mit `http-server` und Playwright (Chromium, headless):
 - **Fokus-Scrollen:** Browser scrollen fokussierte Elemente nur ins Bild, wenn ihr Rahmenkasten nicht sichtbar ist. Ein Fokusrahmen ausserhalb (`outline-offset` positiv) kann dabei abgeschnitten werden.
 - **WCAG 2.2, 2.4.7 «Focus Visible»:** Der Fokus ist sichtbar und unterscheidet sich vom ausgewählten Zustand.
 
-### Offene Punkte
+### Offen
 
 - In «Hobbys» steht bei 1440 px wegen der 65ch-Grenze das Wort «gerne.» allein auf der zweiten Zeile. Der Text bleibt wie in Ü4 festgelegt.
 - ~~Die README-Aktualisierung (Technologien und Struktur) folgt in Ü6.~~ Erledigt in Ü6.
@@ -963,7 +1247,7 @@ Lokal mit `http-server` und Playwright (Chromium, headless) bei 320, 768 und 144
 - **Texte als Ganzes lesen:** Jede Aussage steht an einer Stelle; Skills verweisen auf Projekte, statt sie zu wiederholen.
 - **Inklusive Sprache:** «Kundinnen und Kunden» statt der rein männlichen Form.
 
-### Offene Punkte
+### Offen
 
 - **Offene Profilangaben (unverändert aus Ü3):** genaue Studienbezeichnung und ein öffentlicher Kontaktweg.
 - **Bewusst nicht vereinheitlicht:** Der Einstieg sagt «Kundenbetreuer für Business Software», «Über mich» «Kundenbetreuer Business Software». Beide Formulierungen sind so vorgegeben.
@@ -1013,7 +1297,7 @@ Lokal mit `http-server` und Playwright (Chromium, headless) bei 320, 768 und 144
 - **Keine toten Sprungziele:** Abschnitt und Navigationslink werden gemeinsam entfernt, danach wird nach Verweisen auf die alte ID gesucht.
 - **Sequenzielle Fokusnavigation:** Tab folgt der Reihenfolge im DOM. Ein Sprung per Enter verschiebt den Startpunkt für den nächsten Tab.
 
-### Offene Punkte
+### Offen
 
 Fehlende Profilangaben. Sie werden erst ergänzt, wenn sie bestätigt und zur Veröffentlichung freigegeben sind, und ersetzen die entsprechenden offenen Punkte aus Arbeitspaket 1 und 2.3:
 
@@ -1068,7 +1352,7 @@ Lokal mit `http-server` und Playwright (Chromium, headless) bei 320, 768 und 144
 - **Belegte Inhalte statt Platzhalter:** Öffentlich steht nur, was nachweisbar ist. Offenes wird intern im Changelog geführt.
 - **Toten CSS-Code entfernen:** Regeln nur löschen, wenn kein Element sie mehr nutzt. Das ist hier per Suche nach den Klassennamen geprüft.
 
-### Offene Punkte
+### Offen
 
 Offene Inhalte zu PlantBuddy. Sie werden erst öffentlich, wenn sie vorliegen und freigegeben sind; sie ersetzen die offenen Punkte aus Arbeitspaket 2.1:
 
@@ -1120,7 +1404,7 @@ Lokal mit `http-server` und Playwright (Chromium, headless). Insgesamt 1390 Prü
 - **WCAG 2.2, 2.4.11 «Focus Not Obscured (Minimum)»:** Fokussierte Elemente dürfen nicht von fixierten Inhalten verdeckt werden.
 - **Breakpoints in `rem`:** Sie wachsen mit der eingestellten Standardschriftgrösse mit.
 
-### Offene Punkte
+### Offen
 
 - ~~Die README nennt unter «Technologien» noch `scroll-margin-top`. Das wird mit Überarbeitungspaket 5 (Dokumentation) angepasst.~~ Erledigt in Ü6.
 - ~~Bei 375 px × 700 px schneidet der Fensterrand beim Tabben vorwärts den Fokusrahmen der Filter-Schaltflächen unten um 7 px ab, weil der Browser nur minimal scrollt. Die Schaltflächen bleiben sichtbar. Der Effekt bestand schon vorher und hängt nicht mit der Kopfzeile zusammen.~~ Erledigt in Ü5 (Fokusrahmen innen).
@@ -1173,7 +1457,7 @@ Lokal mit `http-server` und Playwright (Chromium, headless), Filter-Testreihe be
 - **Progressive Enhancement:** Filter erst nach erfolgreicher Initialisierung einblenden.
 - **CSS-Spezifität und `!important`:** `[hidden]` sicher gegen `display`-Regeln durchsetzen.
 
-### Offene Punkte
+### Offen
 
 - Manueller Screenreader-Test (Ansage von `aria-pressed` und Statusmeldung) steht aus.
 - Prüfung in weiteren Browsern (Firefox, Safari) steht aus.
@@ -1207,7 +1491,7 @@ Lokal mit `http-server` und Playwright (Chromium, headless) bei 320, 768 und 192
 - **Trennung von Inhalt und Logik:** Der Filter stützt sich auf Metadaten statt auf sichtbaren Text.
 - **Progressive Enhancement:** Ohne JavaScript bleiben alle Karten sichtbar; der Filter in 3.2 ist eine Ergänzung.
 
-### Offene Punkte
+### Offen
 
 - ~~Filter und Schaltflächen folgen in Arbeitspaket 3.2.~~ Erledigt in Arbeitspaket 3.2.
 - ~~Das sichtbare Label von PlantBuddy lautet «Teamkonzept · Fallbeispiel», nicht «Studienprojekt»; klären, ob es für den Filter angeglichen werden soll.~~ Erledigt in Arbeitspaket 3.2 (Label «Studienprojekt · Teamkonzept»).
@@ -1250,7 +1534,7 @@ Lokal mit `http-server` und Playwright (Chromium, headless) bei 320, 768 und 192
 - **Belegte Aussagen:** Kompetenzen über konkrete Projekte belegen statt über Selbsteinschätzungen wie Stufen oder Jahre.
 - **Interne Verlinkung mit Ankern:** Skills verweisen per Fragment-Link (`#id`) auf die passende Projektkarte; funktioniert ohne JavaScript.
 
-### Offene Punkte
+### Offen
 
 - **Beruflicher Profil-Link** (z. B. LinkedIn): nicht bestätigt – im Abschnitt Kontakt ergänzen, sobald er bestätigt ist.
 - **Genaue Studienbezeichnung:** geht aus den Projektunterlagen nicht hervor – bei Bedarf in «Über mich» ergänzen.
@@ -1291,7 +1575,7 @@ Lokal mit `http-server` und Playwright (Chromium, headless) bei 320, 768 und 192
 - **Netzwerksegmentierung (als Thema):** Interne Dienste und öffentlich erreichbare Dienste werden voneinander getrennt.
 - **Wartbares CSS:** Nach dem Entfernen von Inhalten auch die ungenutzten Regeln und Variablen entfernen.
 
-### Offene Punkte
+### Offen
 
 - Ein manueller Screenreader-Test der Seite steht noch aus.
 - PlantBuddy-Platzhalter aus 2.1 bleiben offen.
@@ -1335,7 +1619,7 @@ Lokal mit `http-server` und Playwright (Chromium, headless) bei 320, 768 und 192
 - **CSS Grid:** `grid-column: 1 / -1` lässt eine Karte das ganze Raster überspannen; verschachteltes Grid für die Teilabschnitte.
 - **Ehrliche Dokumentation:** Fehlende Belege werden sichtbar als Platzhalter gekennzeichnet statt erfunden.
 
-### Offene Punkte
+### Offen
 
 - **Mein Beitrag:** persönlicher Beitrag im Team (z. B. welche Teile von Projektauftrag, Systemzielen oder Grobanforderungen) fehlt – Platzhalter «Mein konkreter Beitrag zum Projekt wird hier ergänzt.»
 - **Anforderungsbeispiel:** eine dokumentierte Anforderung aus den Grobanforderungen (Wortlaut, ggf. ID aus den Unterlagen), der zugrunde liegende Bedarf und ein daraus abgeleitetes Prüfkriterium (als Vorschlag gekennzeichnet) fehlen – Platzhalter «Eine konkrete Anforderung mit zugehörigem Prüfkriterium wird hier ergänzt.»
@@ -1384,7 +1668,7 @@ Lokal mit `http-server` und Playwright (Chromium, headless) bei 320, 768, 1024 u
 - **ES-Module:** `<script type="module">` wird automatisch verzögert ausgeführt.
 - **Relative Pfade:** nötig für GitHub Pages unter einem Repositorypfad.
 
-### Offene Punkte
+### Offen
 
 - Beruflicher Profil-Link (z. B. LinkedIn) fehlt im Projekt – im Abschnitt Kontakt ergänzen, sobald bestätigt.
 - Genaue Studienbezeichnung geht aus den Projektunterlagen nicht hervor – bei Bedarf in «Über mich» ergänzen.
