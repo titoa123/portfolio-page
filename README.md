@@ -53,4 +53,4 @@ Danach <http://localhost:8080/> im Browser öffnen.
 
 ## Fortschritt
 
-Vier Seiten mit sieben Projekten, Zeitstrahl «Mein Weg», fünf Kompetenzbereichen, Skills-Übersicht, GitHub-Anbindung und vier Hobbys (Überarbeitungen Ü13 bis Ü32). Die Prüfung lief in Chromium. Firefox und WebKit sind noch nicht geprüft. Offen sind ausserdem die manuelle Screenreader-Prüfung in Schritt 4.2 und der Test auf echter Touch-Hardware. Das Porträt auf der Startseite ist eingebaut. Einzelheiten stehen im [Changelog](CHANGELOG.md).
+Vier Seiten mit sieben Projekten, Zeitstrahl «Mein Weg», fünf Kompetenzbereichen, Skills-Übersicht, GitHub-Anbindung und vier Hobbys (Überarbeitungen Ü13 bis Ü33). Die Prüfung lief in Chromium. Firefox und WebKit sind noch nicht geprüft. Offen sind ausserdem die manuelle Screenreader-Prüfung in Schritt 4.2 und der Test auf echter Touch-Hardware. Das Porträt auf der Startseite ist eingebaut. Einzelheiten stehen im [Changelog](CHANGELOG.md).

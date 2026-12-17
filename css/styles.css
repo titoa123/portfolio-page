@@ -574,3 +574,6 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 .repo-status { margin: var(--space-s) 0 0; color: var(--color-muted); }
 .repo-status:empty { display: none; }
 .repo-privacy { max-width: 46rem; margin: var(--space-m) 0 0; font-size: .95rem; color: var(--color-muted); }
+
+/* Tastaturfokus im eingebetteten Prototyp: Der Rahmen steht ausserhalb des beschnittenen Bereichs */
+.prototype-screen:focus-within { outline: var(--focus-ring); outline-offset: 3px; }

@@ -1,5 +1,21 @@
 # Changelog
 
+## Überarbeitung Ü33 – Gesamtprüfung
+
+### Korrigiert
+- `mein-weg.html`: Der Zeitstrahl begann direkt mit Überschriften der Ebene 3 unter der Seitenüberschrift. Ein ausgeblendeter Titel «Werdegang» (Ebene 2) schliesst die Lücke in der Gliederung, optisch ändert sich nichts.
+- `projekte.html`: Der Tastaturfokus im eingebetteten ParkPrime-Prototyp war nicht sichtbar, weil der Rahmen vom beschnittenen Bildschirmbereich abgeschnitten wurde. Der Fokusrahmen sitzt jetzt am äusseren Bereich.
+- Kommentar in `js/skill-matrix.js` genauer formuliert.
+
+### Geprüft
+Chromium (Playwright, lokaler Server): alle Seiten bei 320, 375, 600, 767, 768, 1023, 1024, 1100, 1440 und 1920 px, mit und ohne JavaScript, kein horizontaler Überlauf, keine Konsolenfehler eigener Ressourcen. 200 % Schriftgrösse ohne Überlauf, auch bei der Skills-Übersicht. Alle internen Links, Anker und Bildpfade vorhanden, keine doppelten Ids, ein `h1` je Seite, alle externen Links mit `rel="noopener noreferrer"`, alle Bildmasse im HTML und in `data/projects.json` stimmen mit den Dateien überein, keine unbenutzten Bilder. Automatische Prüfung mit axe-core (WCAG 2 A/AA, Best Practices) auf Start, Projekte, Mein Weg und Hobbys bei 390 und 1440 px: keine Verstösse ausser den beiden oben genannten und den grossen, aria-versteckten Kapitelnummern auf `hobbys.html` (bewusst abgeschwächte Dekoration). Tastaturbedienung: Sprunglink, Navigation, Projektdetails mit Enter und Leertaste, sichtbarer Fokus. Reduzierte Bewegung: Zeitstrahl bleibt gefüllt, keine Scrollsteuerung. Rechtschreibung: kein ß, Texte der Seiten gelesen.
+
+### Nicht geprüft
+Firefox, WebKit, Safari, echte Touch-Geräte, Screenreader, die Figma-Einbettung im echten Browser (in der Prüfumgebung gesperrt) und der Showroom-Link. Die HTML-Syntax wurde nicht mit einem Validator geprüft.
+
+### Offen
+Wandern nennt auch das Wallis. Die Angabe ist im Changelog der Hobbytexte nicht aufgeführt und vom Projektinhaber zu bestätigen. Die Prüfung auf echten Geräten steht noch aus.
+
 ## 2026-12-17 – PlantBuddy-Technologien, Angaben bestätigt
 
 ### Neu

@@ -2,7 +2,7 @@
 // Die Skill-Gruppen und Skill-Namen stehen schon im HTML (Abschnitt «Skills»),
 // die Zuordnung kommt aus data/projects.json: Technologien und Feld «skills» der Projekte sowie
 // die Skills des Berufs (Feld «kontexte»).
-// Es werden nur belegte Zuordnungen angezeigt, keine Bewertungen. Ohne JavaScript bleibt
+// Es werden nur belegte Zuordnungen angezeigt, keine Einschätzung der Kenntnisse. Ohne JavaScript bleibt
 // der Abschnitt ausgeblendet, die Links bei den einzelnen Skills ersetzen ihn dann.
 import { el } from './dom.js';
 import { loadProjectData } from './projects.js';
