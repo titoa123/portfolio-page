@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-17 – Startseite: Porträt im Hero
+
+### Neu
+Das Hero der Startseite zeigt das vom Projektinhaber gelieferte Foto (`assets/seiten/portrait.webp`, 1200×1500 px, 4:5, WebP, ca. 144 KB). Zuschnitt aus dem Querformat-Original mit dem Gesicht in der Mitte, Metadaten (EXIF) sind nicht enthalten. Die Ränder blenden per CSS-Maske weich in den dunklen Seitenhintergrund aus (kein Rechteck). Der Projektinhaber hat die Veröffentlichung bestätigt.
+
+### Geändert
+Das Foto steht links, der Text rechts. Auf dem Handy steht das Foto über dem Text (höchstens 28 rem breit). Breite und Höhe sind gesetzt und das Seitenverhältnis fest (4:5), dadurch keine Layoutverschiebung. Alternativtext: sachliche Beschreibung des Fotos.
+
+### Entfernt
+`assets/seiten/start.webp` (Computergrafik): nur noch an dieser Stelle verwendet, deshalb gelöscht. Sie bleibt in der Git-Historie.
+
+### Getestet
+Chromium (Playwright, lokaler Server): 320, 390, 768, 1024, 1440 und 1920 px, mit und ohne JavaScript: kein horizontaler Überlauf, Bild lädt (1200 px intrinsisch), keine Konsolenfehler oder Fehlerantworten. Sichtprüfung der Screenshots bei 320, 390, 768 und 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft. Die Layoutverschiebung wurde nicht gemessen, sie ist durch Breite, Höhe und `aspect-ratio` ausgeschlossen.
+
 ## 2026-12-17 – Hobbytexte ausgebaut
 
 ### Geändert

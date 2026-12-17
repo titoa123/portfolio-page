@@ -300,8 +300,26 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 .nav-list a[aria-current] { color: var(--color-accent); text-decoration: underline; text-underline-offset: .35em; }
 @media (min-width: 48rem) {
   .spread { grid-template-columns: 1fr 1fr; }
-  .hero .spread { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .hero .spread { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 4rem; }
     }
+
+/* Hero-Foto: Hochformat 4:5 links, die Ränder blenden weich in den dunklen Seitenhintergrund aus.
+   Auf dem Handy steht das Foto über dem Text und ist in der Breite begrenzt. */
+.spread .hero-photo {
+  order: -1;
+  max-width: 28rem;
+  margin-inline: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 0;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 18%, #000 82%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 70%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 18%, #000 82%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 70%, transparent);
+  mask-composite: intersect;
+}
+@media (min-width: 48rem) {
+  .spread .hero-photo { max-width: 36rem; }
+}
 
 
 /* Projektdetails (Ü15): natives details-Element, ohne JavaScript bedienbar */
