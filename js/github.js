@@ -1,18 +1,22 @@
 // GitHub-Anbindung auf der Projektseite: zeigt für die im HTML aufgeführten öffentlichen Repositories
 // die Aufteilung der Programmiersprachen und den Zeitpunkt der letzten Änderung.
+// Aktualität: Bei jedem Abruf wird der aktuelle Stand bei GitHub erfragt. Der Browser fragt dabei mit
+// seinem gespeicherten Stand nach («no-cache» mit ETag), unveränderte Daten kommen als kurze Antwort
+// 304 zurück und zählen nicht zum Abruflimit. Die Anzeige wird erneuert, wenn man zum Tab zurückkehrt
+// und der letzte Abruf über eine Minute her ist. Es gibt keine ständige Abfrage im Hintergrund.
 // Datenschutz: Die Abfrage geht erst los, wenn der Abschnitt sichtbar wird, an die öffentliche
-// GitHub-Schnittstelle, ohne Zugangsdaten, ohne Cookies und ohne Referrer. Das Ergebnis wird eine Stunde
-// in der Sitzung zwischengespeichert, damit nicht bei jedem Seitenaufruf neu abgefragt wird.
-// Antwortet GitHub nicht (Fehler, Ratenlimit, offline), bleibt die statische Anzeige im HTML stehen.
+// GitHub-Schnittstelle, ohne Zugangsdaten, ohne Cookies und ohne Referrer.
+// Antwortet GitHub nicht (Fehler, Ratenlimit, offline), bleibt die bisherige Anzeige stehen.
 import { el } from './dom.js';
 
 const apiBase = 'https://api.github.com/repos/';
-const cacheMinutes = 60;
+const refreshAfterSeconds = 60;
 
 async function fetchJson(url) {
   const response = await fetch(url, {
     credentials: 'omit',
     referrerPolicy: 'no-referrer',
+    cache: 'no-cache',
     headers: { Accept: 'application/vnd.github+json' },
   });
 
@@ -23,30 +27,12 @@ async function fetchJson(url) {
 }
 
 async function loadRepository(fullName) {
-  const cacheKey = 'github:' + fullName;
-
-  try {
-    const cached = JSON.parse(sessionStorage.getItem(cacheKey));
-
-    if (cached && Date.now() - cached.time < cacheMinutes * 60 * 1000) {
-      return cached.data;
-    }
-  } catch {
-    // Kein Zugriff auf den Speicher oder ungültiger Eintrag: neu laden.
-  }
-
   const [repository, languages] = await Promise.all([
     fetchJson(apiBase + fullName),
     fetchJson(apiBase + fullName + '/languages'),
   ]);
-  const data = { pushedAt: repository.pushed_at, languages };
 
-  try {
-    sessionStorage.setItem(cacheKey, JSON.stringify({ time: Date.now(), data }));
-  } catch {
-    // Zwischenspeichern ist optional.
-  }
-  return data;
+  return { pushedAt: repository.pushed_at, languages };
 }
 
 // Bytes pro Sprache in Anteile umrechnen, sortiert vom grössten zum kleinsten Anteil.
@@ -95,31 +81,47 @@ export function initGithub() {
   }
 
   const status = section.querySelector('[data-github-status]');
-  let started = false;
+  let lastLoad = 0;
+  let loading = false;
 
   const load = async () => {
-    if (started) {
+    if (loading) {
       return;
     }
-    started = true;
+    loading = true;
 
     try {
       await Promise.all([...section.querySelectorAll('[data-repo]')].map(showRepository));
+      status.textContent = '';
     } catch {
-      status.textContent = 'Die Aufteilung der Sprachen kann gerade nicht von GitHub geladen werden. Angezeigt wird der Stand der Seite.';
+      status.textContent = 'Die Aufteilung der Sprachen kann gerade nicht von GitHub geladen werden. Angezeigt wird der letzte bekannte Stand.';
+    } finally {
+      lastLoad = Date.now();
+      loading = false;
     }
+  };
+
+  const refreshIfDue = () => {
+    if (lastLoad && !document.hidden && Date.now() - lastLoad > refreshAfterSeconds * 1000) {
+      load();
+    }
+  };
+
+  const start = () => {
+    load();
+    document.addEventListener('visibilitychange', refreshIfDue);
   };
 
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
       if (entries.some((entry) => entry.isIntersecting)) {
         observer.disconnect();
-        load();
+        start();
       }
     }, { rootMargin: '200px' });
 
     observer.observe(section);
   } else {
-    load();
+    start();
   }
 }
