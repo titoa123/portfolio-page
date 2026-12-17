@@ -29,9 +29,20 @@ function renderPrototype({ embed, title, caption, linkText, linkHref }) {
   const [before, after] = caption.split('{link}');
   const link = el('a', { href: linkHref, target: '_blank', rel: 'noopener noreferrer' }, linkText);
   const iframe = el('iframe', { src: embed, title, loading: 'lazy', allowfullscreen: true });
+  const note = el('p', { class: 'prototype-loading', role: 'status' }, t.prototypeLoading);
+  const screen = el('div', { class: 'prototype-screen is-loading' }, iframe, note);
+
+  // Bis der Prototyp geladen ist, bleibt der (sonst weisse) iframe unsichtbar und ein Hinweis steht dahinter.
+  // Lädt er nach 15 Sekunden noch nicht, wird er trotzdem gezeigt, der Link darunter führt zu Figma.
+  const showPrototype = () => {
+    screen.classList.remove('is-loading');
+    note.remove();
+  };
+  iframe.addEventListener('load', showPrototype, { once: true });
+  setTimeout(showPrototype, 15000);
 
   return el('figure', { class: 'prototype' },
-    el('div', { class: 'prototype-frame' }, el('div', { class: 'prototype-screen' }, iframe)),
+    el('div', { class: 'prototype-frame' }, screen),
     el('figcaption', {}, before, link, after));
 }
 

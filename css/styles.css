@@ -531,10 +531,11 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 .repo-meta { color: var(--color-muted); font-size: .95rem; }
 .language-bar { display: flex; height: .75rem; margin: var(--space-m) 0 var(--space-s); overflow: hidden; border-radius: var(--radius); background: var(--color-surface); }
 .language-segment { flex: var(--share) 0 0; min-width: 2px; }
+/* Gold als Akzent, dazu gedämpftes Terrakotta, Salbeigrün und Flieder: gut unterscheidbar, aber warm abgestimmt */
 .language-0 { background: var(--color-accent); }
-.language-1 { background: var(--color-accent-dark); opacity: .6; }
-.language-2 { background: var(--color-muted); opacity: .6; }
-.language-3 { background: var(--color-border); }
+.language-1 { background: #d1673f; }
+.language-2 { background: #7fa89b; }
+.language-3 { background: #9a8fb5; }
 .language-list { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0 0 var(--space-s); padding: 0; list-style: none; color: var(--color-muted); }
 .language-key { display: inline-block; width: .75rem; height: .75rem; margin-right: .4rem; border-radius: 50%; }
 .repo-status { margin: var(--space-s) 0 0; color: var(--color-muted); }
@@ -588,3 +589,13 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
   .lang-switch.is-enhanced .lang-list { left: auto; right: 0; }
 }
 .alt-language { margin-top: var(--space-xl); }
+
+/* Ladehinweis im Prototyp-Rahmen: Der iframe ist beim Laden weiss, deshalb bleibt er bis zum load-Ereignis unsichtbar */
+.prototype-screen iframe { transition: opacity .3s ease; }
+.prototype-screen.is-loading iframe { opacity: 0; }
+.prototype-loading { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: var(--space-m); font: .95rem/1.5 var(--font-body); color: var(--color-muted); text-align: center; animation: prototype-pulse 1.8s ease-in-out infinite; }
+@keyframes prototype-pulse { 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) {
+  .prototype-screen iframe { transition: none; }
+  .prototype-loading { animation: none; }
+}
