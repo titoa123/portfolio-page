@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 – Skills: Bemerkung als Unterüberschrift
+
+### Geändert
+Die Bemerkung «Werkzeuge und Themen aus Beruf, Studium und eigenen Projekten.» steht als kleine Unterüberschrift direkt unter «Skills» (statt in der rechten Spalte). Sichtprüfung bei 1440 und 390 px nach Entwurf des Projektinhabers.
+
 ## 2026-12-17 – ParkPrime-Prototyp scharf, Rahmen als Handy-Blende
 
 ### Korrigiert
