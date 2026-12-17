@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-17 – Kontakt in der Fusszeile, Kontakttext
+
+### Neu
+Die Fusszeile aller Seiten hat einen Link «Kontakt» zum Kontaktabschnitt auf der Startseite (`index.html#kontakt`).
+
+### Geändert
+Der Kontaktabschnitt heisst «Kontakt» statt «Schreib mir». Der Text lautet: «Fragen zu einem Projekt, zum Studium oder zur Arbeit? Am einfachsten erreichst du mich per E-Mail.»
+
+### Getestet
+Chromium: Fragment springt zum Kontaktabschnitt, kein horizontaler Überlauf bei 320 und 1440 px.
+
 ## 2026-12-17 – ParkPrime-Prototyp füllt den Rahmen
 
 ### Korrigiert
