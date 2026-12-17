@@ -1,5 +1,19 @@
 # Changelog
 
+## Überarbeitung Ü32 – GitHub-Anbindung auf der Projektseite
+
+### Neu
+Am Ende von `projekte.html` steht der Abschnitt «Quellcode auf GitHub» mit Link zum öffentlichen Repository `titoa123/portfolio-page`, der Aufteilung der Programmiersprachen (Balken und Liste mit Anteilen nach Codemenge) und dem Datum der letzten Änderung (`js/github.js`). Die Repository-Liste im HTML enthält nur dieses eine Repository, weil es mein einziges öffentliches ist. Es gibt keine automatische Suche nach weiteren Repositories, private Repositories sind nicht eingebunden, es werden keine Zugangsdaten verwendet.
+
+### Datenschutz
+Der Abruf bei `api.github.com` startet erst, wenn der Abschnitt sichtbar wird. Er läuft ohne Cookies, ohne Zugangsdaten und ohne Referrer. GitHub sieht dabei die IP-Adresse der Besucherin oder des Besuchers. Darauf weist der Abschnitt selbst hin. Das Ergebnis wird eine Stunde in `sessionStorage` zwischengespeichert, damit nicht bei jedem Aufruf neu abgefragt wird (die öffentliche Schnittstelle erlaubt ohne Anmeldung nur 60 Abfragen pro Stunde und IP-Adresse).
+
+### Rückfall
+Antwortet GitHub nicht (Fehler, Ratenlimit, offline) oder ist JavaScript aus, bleibt die statische Angabe «Geschrieben in HTML, CSS und JavaScript.» stehen. Bei einem Fehler erscheint zusätzlich ein kurzer Hinweis.
+
+### Getestet
+Chromium (Playwright, lokaler Server): echte Abfrage liefert HTML 61.8 %, CSS 32.4 %, JavaScript 5.8 % und das Änderungsdatum. Antwort 403 simuliert: Hinweis erscheint, statische Angabe bleibt. Ohne JavaScript bleibt die statische Angabe. Bei 320, 375, 600, 767, 768, 1024, 1440 und 1920 px kein horizontaler Überlauf, Sichtprüfung bei 390 und 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
+
 ## Überarbeitung Ü31 – Skills in meinen Projekten (Matrix)
 
 ### Neu

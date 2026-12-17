@@ -556,3 +556,21 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
   .matrix .matrix-dot { margin: 0; }
   .matrix .matrix-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
+
+/* GitHub-Anbindung auf der Projektseite */
+.repo-list { margin: var(--space-l) 0 0; padding: 0; list-style: none; }
+.repo { padding: var(--space-m) 0; border-top: 1px solid var(--color-border); }
+.repo h3 { margin: 0 0 var(--space-xs); overflow-wrap: anywhere; }
+.repo p { margin: 0 0 var(--space-s); }
+.repo-meta { color: var(--color-muted); font-size: .95rem; }
+.language-bar { display: flex; height: .75rem; margin: var(--space-m) 0 var(--space-s); overflow: hidden; border-radius: var(--radius); background: var(--color-surface); }
+.language-segment { flex: var(--share) 0 0; min-width: 2px; }
+.language-0 { background: var(--color-accent); }
+.language-1 { background: var(--color-accent-dark); opacity: .6; }
+.language-2 { background: var(--color-muted); opacity: .6; }
+.language-3 { background: var(--color-border); }
+.language-list { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0 0 var(--space-s); padding: 0; list-style: none; color: var(--color-muted); }
+.language-key { display: inline-block; width: .75rem; height: .75rem; margin-right: .4rem; border-radius: 50%; }
+.repo-status { margin: var(--space-s) 0 0; color: var(--color-muted); }
+.repo-status:empty { display: none; }
+.repo-privacy { max-width: 46rem; margin: var(--space-m) 0 0; font-size: .95rem; color: var(--color-muted); }
