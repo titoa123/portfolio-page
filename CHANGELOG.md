@@ -24,7 +24,7 @@ Die Texte waren zu allgemein. Ergänzt wurden nur Angaben, die der Projektinhabe
 
 ### Getestet
 
-Chromium (Playwright, lokaler HTTP-Server), 320, 768, 1024 und 1440 px: kein horizontaler Überlauf, ein `h1`, sieben Projekte, keine Konsolenfehler.
+Chromium (Playwright, lokaler HTTP-Server), 320, 768, 1024 und 1440 px: kein horizontaler Überlauf, ein `h1`, sieben Projekte, keine Konsolenfehler. Figma-Embed: Die Adresse wird von Figma angenommen und der Rahmen lädt die Datei «Parkprime». Der Prototyp selbst blieb in der Prüfumgebung weiss, weil dort weitere Figma-Hosts gesperrt sind. Die Anzeige und das Durchklicken des Prototyps sind deshalb nicht geprüft. Die Embed-Adresse hat keine Startansicht (`node-id`) und muss im Browser kontrolliert werden.
 
 ### Offen
 
