@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 – Skill-Tags: Diagramme, Methoden, Werkzeuge
+
+### Geändert
+Nach Angabe des Projektinhabers ergänzt: «UML-Diagramme» (Oberbegriff statt einzelner Diagrammarten) bei Requirements Engineering, «Agile Methoden (Scrum, Kanban)» und «Miro» bei Projektmanagement und Zusammenarbeit. Jira nutzt er nicht und steht nicht dort.
+
 ## 2026-12-17 – Skill-Tags erweitert
 
 ### Geändert
