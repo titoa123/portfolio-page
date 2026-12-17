@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-17 – ParkPrime-Prototyp: Startbildschirm festgelegt](#2026-12-17--parkprime-prototyp-startbildschirm-festgelegt)
 - [Überarbeitung Ü33 – Gesamtprüfung](#überarbeitung-ü33--gesamtprüfung)
 - [2026-12-17 – PlantBuddy-Technologien, Angaben bestätigt](#2026-12-17--plantbuddy-technologien-angaben-bestätigt)
 - [2026-12-17 – GitHub-Anbindung: immer der aktuelle Stand](#2026-12-17--github-anbindung-immer-der-aktuelle-stand)
@@ -78,6 +79,17 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-17 – ParkPrime-Prototyp: Startbildschirm festgelegt
+
+### Geändert
+Die Einbettung des Figma-Prototyps hat jetzt den Startpunkt `node-id=6-3` und `starting-point-node-id=6:3`. Es ist derselbe Einstieg, den der Showroom-Beitrag zu ParkPrime mit «ParkPrime testen» verwendet (Referenzfahrt). Vorher fehlte die Angabe, und Figma wählte den Startbildschirm selbst.
+
+### Geprüft
+Cloud-Browser (Chromium): Der Showroom-Link ist erreichbar, der Beitrag passt inhaltlich zur Projektbeschreibung (Parkhäuser und Park-and-Ride in Bern, Figma-Prototyp, Python-Notebook als Proof of Concept). Der Prototyp ist ohne Anmeldung öffentlich abrufbar. Die Prototyp-Ansicht blieb dort beim Laden bei rund 99 % stehen (Cloud-Browser ohne Grafikbeschleunigung), der Startbildschirm konnte deshalb nicht gesehen werden.
+
+### Offen
+Startbildschirm und Schärfe im echten Browser prüfen. Der Startpunkt lässt sich in `data/projects.json` und `projekte.html` an einer Stelle zurücknehmen.
 
 ## Überarbeitung Ü33 – Gesamtprüfung
 
