@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-17 – GitHub-Anbindung: Uhrzeit bei «Letzte Änderung»](#2026-12-17--github-anbindung-uhrzeit-bei-letzte-änderung)
 - [2026-12-17 – Sprachbalken: deutlicher unterscheidbare Farben](#2026-12-17--sprachbalken-deutlicher-unterscheidbare-farben)
 - [2026-12-17 – Ladeanzeige für den ParkPrime-Prototyp](#2026-12-17--ladeanzeige-für-den-parkprime-prototyp)
 - [Überarbeitung Ü34 – Englische Version mit Sprachwähler](#überarbeitung-ü34--englische-version-mit-sprachwähler)
@@ -85,6 +86,17 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-17 – GitHub-Anbindung: Uhrzeit bei «Letzte Änderung»
+
+**Geändert**
+- `js/github.js`: Bei «Letzte Änderung» steht neben dem Datum neu die Uhrzeit, z. B. «17. Dezember 2026, 17:10» (englisch: «17 December 2026, 17:10»).
+
+**Warum**
+- Datum allein sagt bei mehreren Änderungen am selben Tag wenig. Die Zeit wird fest in Schweizer Zeit (Europe/Zurich) angezeigt, damit alle Besuchenden dieselbe Angabe sehen und sie zur Schweizer Ausrichtung der Seite passt. Datum und Zeit werden getrennt formatiert, damit kein sprachabhängiges Bindewort («um», «at») eingefügt wird.
+
+**Getestet**
+- Chromium, 390 und 1440 px, deutsche und englische Seite: Anzeige, Umbruch, kein horizontaler Überlauf, keine Konsolenfehler (siehe PR).
 
 ## 2026-12-17 – Sprachbalken: deutlicher unterscheidbare Farben
 
