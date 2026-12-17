@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-17 – Hobbytexte ausgebaut
+
+### Geändert
+Die vier Kapitel auf `hobbys.html` haben erweiterte Texte aus Angaben des Projektinhabers: Wandern (Berner Oberland, Graubünden, Biwakieren), Reisen (unterschiedliche Länder, Kulturen, Essen), Leichtathletik (Nachwuchs LV Thun, Sprint über 100 m und 200 m in der Jugend, heute Joggen) und Technik (Homelab seit 2025, Dashboard, Portal Islands, Escape the Tide, mit Links auf die Projekte; Angaben aus den Projekttexten). Die Texte sind auf Wunsch des Projektinhabers flüssiger formuliert, Inhalte unverändert. Der Startseiten-Teaser «In meiner Freizeit bin ich gern unterwegs und beschäftige mich privat mit Technik.» passt weiterhin und bleibt unverändert.
+
+### Getestet
+Chromium (Playwright, lokaler Server): hobbys.html bei 320, 768, 1024 und 1440 px, mit und ohne JavaScript: kein horizontaler Überlauf, alle Bilder geladen, keine Konsolenfehler, Sichtprüfung bei 1440 px. Firefox, WebKit, Screenreader und echte Touch-Geräte nicht geprüft.
+
 ## 2026-12-17 – Hobby Technik mit Bild, Hobby-Teaser persönlicher
 
 ### Neu
