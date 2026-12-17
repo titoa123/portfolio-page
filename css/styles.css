@@ -481,8 +481,19 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 .contact h2 { margin: 0; }
 .contact .lead { max-width: 34rem; }
 .contact-address { margin: 0; color: var(--color-muted); }
+.teasers-two { margin-top: 0; }
+.section-bar { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-s) var(--space-m); }
+.section-bar h2 { margin: 0; }
+.project-picks { display: grid; gap: var(--space-l) 2rem; margin: var(--space-l) 0 0; padding: 0; list-style: none; }
+.project-picks a { display: block; text-decoration: none; color: var(--color-text); }
+.project-picks img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
+.pick-name { display: block; margin-top: .6rem; font: 500 1.5rem/1.2 Georgia, "Times New Roman", serif; }
+.pick-kind { color: var(--color-muted); font-size: .95rem; }
+.project-picks a:hover .pick-name { color: var(--color-accent); }
 @media (min-width: 48rem) {
   .teasers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .teasers-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-picks { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .contact { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 }
 
