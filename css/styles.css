@@ -418,18 +418,14 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
   .skill:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
-/* Startseite (Ü18): zwei Einstiege, der zweite zurückhaltend als Umriss */
+/* Startseite (Ü18): Einstiege nebeneinander, bei Platzmangel untereinander */
 .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; margin: 0; }
-.button.button-secondary { background: transparent; color: var(--color-accent); border: 1px solid var(--color-accent); }
-.button.button-secondary:hover { background: rgb(255 196 104 / .12); color: var(--color-accent-dark); }
 
 /* Footer (Ü19): Name und Jahr links, Rücksprung rechts */
 .site-footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; }
 
 /* Mehrseitige Struktur (Ü21 bis Ü24) */
 .page-intro { padding-bottom: 0; }
-.project-jump ul { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0; padding: 0; list-style: none; }
-.project-jump a { display: inline-block; padding-block: .25rem; }
 .page-intro + .section { padding-top: var(--space-l); }
 
 /* Projektseite: alle Projekte gross untereinander, Text links, Bild rechts, Details darunter */
@@ -458,7 +454,6 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 .project-more summary { transition: color .2s; }
 .project-more summary:hover { color: var(--color-accent-dark); }
 .project-more[open] summary { border-bottom: 1px solid var(--color-border); margin-bottom: var(--space-m); }
-.project-jump a { text-decoration-thickness: 1px; text-underline-offset: .25em; }
 .project-details article > img { border-radius: var(--radius); }
 @media (prefers-reduced-motion: reduce) { .project-more summary { transition: none; } }
 

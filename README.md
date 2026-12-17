@@ -56,7 +56,7 @@ mein-weg.html      Zeitstrahl, Was ich daraus mache, Skills
 hobbys.html        Hobbys als Kapitel
 en/                Englische Fassung der vier Seiten (index, my-path, projects, hobbies)
 ueber-mich.html    Nur noch Weiterleitung auf mein-weg.html
-404.html            Fehlerseite für unbekannte Adressen (absolute Pfade)
+404.html           Fehlerseite für unbekannte Adressen (absolute Pfade)
 css/styles.css     Layout, Typografie, Fokus und Bilddarstellung
 js/                ES-Module (main.js, footer.js, redirect.js, timeline.js,
                    projects.js, github.js, dom.js, i18n.js, language-switch.js)

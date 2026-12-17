@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-17 – Ungenutzte CSS-Regeln entfernt](#2026-12-17--ungenutzte-css-regeln-entfernt)
 - [2026-12-17 – Kontaktbereich: Adresse als Link im Teaser-Stil](#2026-12-17--kontaktbereich-adresse-als-link-im-teaser-stil)
 - [2026-12-17 – GitHub-Anbindung: Uhrzeit bei «Letzte Änderung»](#2026-12-17--github-anbindung-uhrzeit-bei-letzte-änderung)
 - [2026-12-17 – Sprachbalken: deutlicher unterscheidbare Farben](#2026-12-17--sprachbalken-deutlicher-unterscheidbare-farben)
@@ -87,6 +88,25 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-17 – Ungenutzte CSS-Regeln entfernt
+
+### Korrigiert
+
+- `css/styles.css`: Die Regeln `.button-secondary` (Umriss-Button) und `.project-jump` (Sprungzeile der Projektseite) sind entfernt. Beide Klassen kamen weder in einer HTML-Seite (Deutsch, Englisch, 404), noch in einem JavaScript-Modul oder in den Projektdaten vor. Der Button entfiel mit dem Kontaktumbau, die Sprungzeile mit Ü26. Der Kommentar bei `.hero-actions` beschreibt nun den tatsächlichen Stand.
+- `README.md`: Einrückung der Zeile `404.html` in der Dateistruktur angeglichen.
+
+### Warum
+
+Tote Regeln erschweren das Verständnis des Stylesheets. Die Klassen `language-0` bis `language-3` bleiben, weil `js/github.js` sie dynamisch erzeugt.
+
+### Getestet
+
+Automatischer Abgleich aller Klassen in `css/styles.css` mit HTML, JavaScript und JSON: danach keine ungenutzte Klasse mehr (ausser den dynamisch erzeugten). Alle neun Seiten (Deutsch, Englisch, 404) bei 320, 768, 1024 und 1440 px mit und ohne JavaScript in Chromium: kein horizontaler Überlauf, keine eigenen Konsolenfehler oder fehlenden Ressourcen (lokal fehlen nur die Figma-Anfragen und bei `404.html` die absoluten Pfade, die erst unter GitHub Pages greifen). Axe-core auf allen acht Inhaltsseiten bei 390 und 1440 px: nur die bereits dokumentierten aria-versteckten Kapitelnummern. Deutsche und englische Seiten haben gleiche Struktur (Überschriften, Bilder, Links, Projektdetails). Tastaturdurchlauf: überall sichtbarer Fokus. 200 % Schriftgrösse ohne Überlauf.
+
+### Offen
+
+Safari, Touch-Hardware und Screenreader bleiben ungeprüft. Firefox und WebKit wurden in dieser Prüfung nicht neu ausgeführt.
 
 ## 2026-12-17 – Kontaktbereich: Adresse als Link im Teaser-Stil
 
