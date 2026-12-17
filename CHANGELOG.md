@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [Überarbeitung Ü34 – Englische Version mit Sprachwähler](#überarbeitung-ü34--englische-version-mit-sprachwähler)
 - [2026-12-17 – Skills-Übersicht (Matrix) entfernt](#2026-12-17--skills-übersicht-matrix-entfernt)
 - [2026-12-17 – Eigene 404-Seite](#2026-12-17--eigene-404-seite)
 - [2026-12-17 – Prüfung in Firefox und WebKit](#2026-12-17--prüfung-in-firefox-und-webkit)
@@ -82,6 +83,38 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## Überarbeitung Ü34 – Englische Version mit Sprachwähler
+
+### Neu
+
+- Englische Fassung aller vier Seiten im Ordner `en/` (`index.html`, `my-path.html`, `projects.html`, `hobbies.html`), mit denselben Ids und Abschnitten wie die deutschen Seiten. Dadurch bleiben Ankerlinks wie `projects.html#plantbuddy` und der Sprachwechsel auf denselben Abschnitt möglich.
+- `data/projects.en.json`: englische Projektdaten mit derselben Struktur wie `data/projects.json`.
+- Sprachwähler oben rechts neben der Navigation. Ohne JavaScript sind es zwei Links (DE, EN), mit JavaScript ein kleines Auswahlmenü (`js/language-switch.js`). Die Einträge sind echte Links auf die andere Sprachfassung. Das Menü ist per Tastatur bedienbar (Enter, Pfeiltasten, Escape) und ein Wechsel behält den Abschnitt (`#...`) bei.
+- `js/i18n.js`: Sprache der Seite (aus dem `lang`-Attribut) und die Texte, die das JavaScript selbst erzeugt.
+- Auf allen Seiten `hreflang`-Verweise (de-CH, en, x-default), `og:locale:alternate` und je Sprache eigene `canonical`-Adresse.
+
+### Geändert
+
+- `js/projects.js`, `js/github.js`: Datei, Seitenname, Beschriftungen, Bildpfade (englische Seiten liegen in `en/`), Datums- und Zahlenformat (`en-GB`) richten sich nach der Sprache der Seite.
+- `js/redirect.js`: Die Umleitung alter Adressen gilt nur für die deutschen Seiten.
+- `404.html`: Text zweisprachig (Deutsch und Englisch) in einer Datei, mit Button zur englischen Startseite.
+- Alle deutschen Seiten: Kopfbereich um den Sprachwähler ergänzt (`css/styles.css`).
+
+### Warum
+
+Die Sprache steckt in der Adresse. Ein geteilter Link zeigt deshalb dieselbe Sprache, die Seiten funktionieren ohne JavaScript, und es braucht weder Build-Schritt noch Framework. Es gibt keine automatische Weiterleitung nach Browsersprache. Die Übersetzung gibt Bedeutung und Ich-Form der deutschen Texte wieder, ohne neue Aussagen; Eigennamen und Technologien bleiben unverändert, schweizerische Bezeichnungen stehen bei der ersten Erwähnung zusätzlich im Original (Wirtschaftsmittelschule, Berufsmaturität, Rekrutenschule). Nach einer ersten Rückmeldung wurden holprige Formulierungen sprachlich geglättet (Satzbau, Kommasetzung, Wortwahl), ohne die Bedeutung zu verändern.
+
+### Getestet
+
+Chromium (Playwright, lokaler Server): alle vier englischen und deutschen Seiten bei 320, 768, 1024 und 1440 px ohne horizontalen Überlauf, alle Bilder geladen, keine Konsolenfehler eigener Ressourcen. Sprachwähler: Öffnen mit Enter, Fokus auf den ersten Eintrag, Escape schliesst und gibt den Fokus zurück, Wechsel behält `#plantbuddy`. Englische Projektseite mit JavaScript (sieben Projekte, englische Beschriftungen) und ohne JavaScript (statisches HTML, zwei Sprachlinks). Interne Links, Anker und Bildpfade aller Seiten, keine doppelten Ids, ein `h1` je Seite. Die Struktur der beiden JSON-Dateien stimmt überein, der Text im englischen HTML stimmt mit der englischen JSON-Datei überein. Menü bei 320 px und 1440 px sowie die 404-Seite als Screenshot angesehen.
+
+### Offen
+
+- Firefox, WebKit, echtes Safari und Screenreader für die englische Version und den Sprachwähler nicht geprüft (in der Prüfumgebung nicht verfügbar).
+- Die Anzeige der Sprachanteile von GitHub auf der englischen Seite konnte hier nicht geprüft werden (die Prüfumgebung erreicht `api.github.com` nicht).
+- Inhaltliche Durchsicht der englischen Texte durch den Projektinhaber.
+- Projekte stehen jetzt je Sprache zweimal (JSON und HTML), bei Änderungen sind vier Stellen anzupassen.
 
 ## 2026-12-17 – Skills-Übersicht (Matrix) entfernt
 

@@ -1,0 +1,316 @@
+{
+  "projekte": [
+    {
+      "id": "plantbuddy",
+      "nr": "01",
+      "art": "Studies, team project",
+      "name": "PlantBuddy",
+      "text": "In shared flats and offices, several people often look after the same plants. To address this, we developed an app concept in the module WPR1. As a team, we produced the project charter, the system goals and the high-level requirements, including those for care tasks and reminders. My contribution was in requirements engineering, the business model and pitching.",
+      "tools": [
+        "UML diagrams",
+        "Figma"
+      ],
+      "bild": {
+        "src": "assets/projekte/plantbuddy.webp",
+        "width": 860,
+        "height": 560,
+        "alt": "Houseplant with round leaves in a beige pot",
+        "lazy": false
+      },
+      "details": [
+        {
+          "label": "Context",
+          "value": "Team project during my studies, module WPR1, 3rd semester, team of five people"
+        },
+        {
+          "label": "Starting point",
+          "value": "Several people share the care of the plants. PlantBuddy is meant to clarify who is responsible for what."
+        },
+        {
+          "label": "Team result",
+          "value": "Project charter, system goals and high-level requirements, including those for care tasks and reminders"
+        },
+        {
+          "label": "My contribution",
+          "value": "Requirements engineering, business model and pitching"
+        },
+        {
+          "label": "Status",
+          "value": "Concept, not implemented."
+        }
+      ]
+    },
+    {
+      "id": "skillswap",
+      "nr": "02",
+      "art": "Studies, team project",
+      "name": "SkillSwap",
+      "text": "SkillSwap is a platform where people offer and swap their skills and services with one another. We implemented it as a team during my studies. I was responsible for the frontend and backend.",
+      "tools": [
+        "Vue 3",
+        "TypeScript",
+        "Node.js",
+        "Strapi",
+        "SQLite",
+        "REST-API"
+      ],
+      "bild": {
+        "src": "assets/projekte/skillswap.webp",
+        "width": 870,
+        "height": 580,
+        "alt": "Two golden profile cards with symbols for different skills, connected by a glowing arc",
+        "lazy": true
+      },
+      "details": [
+        {
+          "label": "Context",
+          "value": "Team project during my studies, module WSEG, 4th semester, team of five people"
+        },
+        {
+          "label": "Team result",
+          "value": "Registration and login, management of skills, swap requests, API tests and final presentation"
+        },
+        {
+          "label": "My contribution",
+          "value": "Frontend and backend"
+        },
+        {
+          "label": "Status",
+          "value": "Implemented platform."
+        }
+      ]
+    },
+    {
+      "id": "parkprime",
+      "nr": "03",
+      "art": "Studies, team project",
+      "name": "ParkPrime",
+      "text": "“Practical parking”: In the module WPR2, our team developed a concept for car parks and park-and-ride facilities in Bern. The prototype compares parking options at the destination by time and cost. The results are a clickable Figma prototype, a product report with a technical concept and a Python notebook as a proof of concept. I was solely responsible for the entire technical part.",
+      "tools": [
+        "Figma",
+        "Python",
+        "Jupyter Notebook"
+      ],
+      "bild": {
+        "src": "assets/projekte/parkprime.webp",
+        "width": 870,
+        "height": 580,
+        "alt": "Model of a multi-storey car park with a spiral ramp and an entrance with a barrier, warmly lit",
+        "lazy": true
+      },
+      "prototyp": {
+        "embed": "https://embed.figma.com/proto/uaQTeNmRjH52J5WrLJ1Tjk?node-id=6-3&starting-point-node-id=6%3A3&embed-host=share&scaling=contain&hide-ui=1&bg-color=100e0c",
+        "title": "Clickable Figma prototype of ParkPrime (MVP)",
+        "caption": "You can click through the prototype right here or {link}.",
+        "linkText": "open it in Figma",
+        "linkHref": "https://www.figma.com/design/uaQTeNmRjH52J5WrLJ1Tjk"
+      },
+      "details": [
+        {
+          "label": "Context",
+          "value": "Team project during my studies, module WPR2, 5th semester, team of six people"
+        },
+        {
+          "label": "Starting point",
+          "value": "The City of Bern wants to keep private motor traffic out of the city centre and the residential districts. The focus is therefore on car parks and park-and-ride, not on on-street parking."
+        },
+        {
+          "label": "Team result",
+          "value": "User stories, MVP scope, Figma prototype (MVP), product report with a technical concept and a Python notebook (Jupyter) as a proof of concept"
+        },
+        {
+          "label": "My contribution",
+          "value": "The entire technical part, including the Python notebook, under my sole responsibility"
+        },
+        {
+          "label": "Status",
+          "value": "Concept with prototype and proof of concept, not a working application. The prototype covers only the MVP; “Start navigation” leads to Google Maps."
+        },
+        {
+          "label": "Showroom",
+          "value": {
+            "text": "View ParkPrime in the showroom",
+            "href": "https://showroom-bcs.digisus-lab.ch/parkprime-clever-parkieren-entspannt-ankommen/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "homelab",
+      "nr": "04",
+      "art": "Own project",
+      "name": "Homelab",
+      "text": "The homelab is my learning and operating environment for self-hosted applications, home automation and game servers. It runs on Proxmox with virtual machines and containers.",
+      "tools": [
+        "Proxmox",
+        "Docker Compose",
+        "Home Assistant",
+        "Network segmentation",
+        "Backups"
+      ],
+      "bild": {
+        "src": "assets/projekte/homelab.webp",
+        "width": 865,
+        "height": 595,
+        "alt": "Open computer case with fan and heat sink",
+        "lazy": true
+      },
+      "details": [
+        {
+          "label": "Type",
+          "value": "Own project, in ongoing operation and under continued development"
+        },
+        {
+          "label": "Technology",
+          "value": "Proxmox with virtual machines and LXC containers, applications with Docker Compose, Home Assistant in its own VM"
+        },
+        {
+          "label": "Setup",
+          "value": "Publicly accessible game servers run in their own network zone, separated from internal administration. The containers are backed up, and I additionally copy the backups to an external location."
+        },
+        {
+          "label": "My contribution",
+          "value": "Since 2025, I have been planning and documenting the setup. I set up and test services, access and backups myself."
+        },
+        {
+          "label": "Planned",
+          "value": "I plan to expand the backups and monitoring further."
+        }
+      ],
+      "startseite": {
+        "reihenfolge": 3,
+        "label": "Personal"
+      }
+    },
+    {
+      "id": "portal-islands",
+      "nr": "05",
+      "art": "Own project",
+      "name": "Portal Islands",
+      "text": "Portal Islands is a Minecraft mod with expeditions to ten specially designed islands, from the lighthouse and the mine to the jungle temple. Players travel there through portals and return to their starting point through a return portal. The mod is still in development.",
+      "tools": [
+        "Java",
+        "Fabric",
+        "GitHub Actions"
+      ],
+      "bild": {
+        "src": "assets/projekte/portal-islands.webp",
+        "width": 860,
+        "height": 598,
+        "alt": "Floating rocky island with trees and a stone arch on a round base, crossed by a golden bolt of lightning",
+        "lazy": true
+      },
+      "details": [
+        {
+          "label": "Type",
+          "value": "Own project, Minecraft mod, in development and not yet released"
+        },
+        {
+          "label": "Gameplay",
+          "value": "Expeditions to ten islands, return through a return portal, an expandable home island with a central storage, a wave mode (“Last Stand”), traders, and progression with new, stronger equipment. Multiplayer is planned."
+        },
+        {
+          "label": "Scope",
+          "value": "Game mechanics and game states such as saving and returning, interfaces for the central storage and menus, island generators, texts in German and English, and automated tests"
+        },
+        {
+          "label": "My contribution",
+          "value": "I defined the game mechanics and the feature set and guided the AI-assisted implementation."
+        }
+      ],
+      "startseite": {
+        "reihenfolge": 1,
+        "label": "Personal"
+      }
+    },
+    {
+      "id": "dashboard",
+      "nr": "06",
+      "art": "Own project",
+      "name": "Dashboard",
+      "text": "The dashboard is my private web start page for everyday life. It shows appointments, tasks, weather and public transport connections at a glance and has its own sections for links and learning progress. It is up and running, and I use it on my private network.",
+      "tools": [
+        "Vue 3",
+        "Vite",
+        "TypeScript",
+        "Strapi 5",
+        "PostgreSQL"
+      ],
+      "bild": {
+        "src": "assets/projekte/dashboard.webp",
+        "width": 870,
+        "height": 575,
+        "alt": "Tablet with tiles for calendar, weather, public transport and tasks",
+        "lazy": true
+      },
+      "details": [
+        {
+          "label": "Type",
+          "value": "Own project, up and running and in use on my private network"
+        },
+        {
+          "label": "Features",
+          "value": "Calendar overview for three days, tasks by due date, weather with an hourly forecast, public transport connections with delay information, a collection of apps and links, a learning overview with notes, light/dark mode and installation as a Progressive Web App"
+        },
+        {
+          "label": "Data sources",
+          "value": "Calendar from Google Calendar, weather from Open-Meteo, public transport data from transport.opendata.ch"
+        },
+        {
+          "label": "My contribution",
+          "value": "I defined the features and guided the AI-assisted implementation."
+        },
+        {
+          "label": "Planned",
+          "value": "I plan further sections, for example metrics for the homelab."
+        }
+      ],
+      "startseite": {
+        "reihenfolge": 2,
+        "label": "Personal"
+      }
+    },
+    {
+      "id": "escape-the-tide",
+      "nr": "07",
+      "art": "Own project",
+      "name": "Escape the Tide",
+      "text": "Escape the Tide is a turn-based tactical puzzle: the player character has to reach the lighthouse before the tide catches up with it. With every valid move, the water spreads. Before the first move, you place a barrier that blocks both the water and the character. There is a playable development version in the browser.",
+      "tools": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "C#"
+      ],
+      "bild": {
+        "src": "assets/projekte/escape-the-tide.webp",
+        "width": 870,
+        "height": 582,
+        "alt": "Game board made of stone blocks with water, a wooden barrier and a finish flag",
+        "lazy": true
+      },
+      "details": [
+        {
+          "label": "Type",
+          "value": "Own game project, tactical puzzle, playable development version in the browser"
+        },
+        {
+          "label": "Game principle",
+          "value": "With every valid move, the water spreads to adjacent tiles, and a preview shows the next tiles to be flooded. The barrier placed before the first move protects the path, but can also block the exit."
+        },
+        {
+          "label": "Scope",
+          "value": "50 levels in ten chapters. Controlled with the arrow keys or WASD, or on a touchscreen with a directional pad or by tapping directly. Progress is saved locally, and after the first load the game can also be played offline."
+        },
+        {
+          "label": "Technology",
+          "value": "The game logic is written in C# and translated to JavaScript for the browser. The maps are stored as JSON data, and the stored solutions for all levels are checked automatically."
+        },
+        {
+          "label": "My contribution",
+          "value": "I defined the game rules and the feature set and guided the AI-assisted implementation, including the expansion to 50 levels, the touch controls and the operation of the barrier."
+        }
+      ]
+    }
+  ]
+}

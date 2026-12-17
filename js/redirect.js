@@ -1,3 +1,5 @@
+import { lang } from './i18n.js';
+
 // Alte Adressen aus der Zeit der einseitigen Version (index.html#plantbuddy usw.)
 // und von der früheren Seite ueber-mich.html führen auf die neuen Seiten.
 const projectIds = ['plantbuddy', 'skillswap', 'parkprime', 'homelab', 'portal-islands', 'dashboard', 'escape-the-tide'];
@@ -10,7 +12,8 @@ const oldTargets = {
 };
 
 export function redirectLegacyAddresses() {
-  if (!document.querySelector('.hero, [data-legacy-redirect]') || !location.hash) {
+  // Die alten Adressen gab es nur auf den deutschen Seiten.
+  if (lang !== 'de' || !document.querySelector('.hero, [data-legacy-redirect]') || !location.hash) {
     return;
   }
 

@@ -17,6 +17,10 @@ Persönliches Portfolio für das Modul Web Engineering an der BFH, umgesetzt mit
 
 Alle Seiten funktionieren ohne JavaScript.
 
+### Englische Version
+
+Jede Seite gibt es auch auf Englisch im Ordner `en/` (`en/index.html`, `en/my-path.html`, `en/projects.html`, `en/hobbies.html`). Der Sprachwähler im Kopfbereich verlinkt auf die jeweils andere Fassung und behält den Abschnitt (`#...`) bei. Die Sprache steckt in der Adresse, ein geteilter Link zeigt also dieselbe Sprache. Es gibt keine automatische Weiterleitung nach Browsersprache. Die Fehlerseite `404.html` ist zweisprachig.
+
 ## Technik
 
 - **HTML** gliedert vier Seiten mit gemeinsamer Navigation. Ein Sprunglink führt direkt zum Hauptinhalt.
@@ -27,9 +31,11 @@ Alle Seiten funktionieren ohne JavaScript.
 | Modul | Aufgabe |
 |---|---|
 | `js/footer.js` | aktualisiert die Jahreszahl im Footer |
+| `js/i18n.js` | Sprache der Seite und die vom JavaScript erzeugten Texte |
+| `js/language-switch.js` | macht aus den Sprachlinks ein Auswahlmenü |
 | `js/redirect.js` | leitet alte Adressen auf die neuen Seiten um |
 | `js/timeline.js` | füllt die Linie des Zeitstrahls beim Scrollen (nicht bei reduzierter Bewegung) |
-| `js/projects.js` | stellt die Projekte aus `data/projects.json` dar |
+| `js/projects.js` | stellt die Projekte aus `data/projects.json` bzw. `data/projects.en.json` dar |
 | `js/github.js` | zeigt die Sprachanteile des öffentlichen GitHub-Repositories |
 | `js/dom.js` | Hilfsfunktion zum Erzeugen von Elementen |
 
@@ -39,7 +45,7 @@ Der Abschnitt «Quellcode auf GitHub» ruft `api.github.com` erst ab, wenn er si
 
 ### Projektdaten pflegen
 
-Die Projekte stehen zweimal: in `data/projects.json` (Quelle für die Darstellung mit JavaScript) und als statisches HTML in `projekte.html` und `index.html` (Rückfall ohne JavaScript). Bei Änderungen an einem Projekt müssen beide angepasst werden.
+Die Projekte stehen zweimal pro Sprache: in `data/projects.json` bzw. `data/projects.en.json` (Quelle für die Darstellung mit JavaScript) und als statisches HTML in `projekte.html` und `index.html` bzw. `en/projects.html` und `en/index.html` (Rückfall ohne JavaScript). Bei Änderungen an einem Projekt müssen alle vier Stellen angepasst werden.
 
 ## Dateistruktur
 
@@ -48,12 +54,13 @@ index.html         Startseite
 projekte.html      Alle sieben Projekte und GitHub-Abschnitt
 mein-weg.html      Zeitstrahl, Was ich daraus mache, Skills
 hobbys.html        Hobbys als Kapitel
+en/                Englische Fassung der vier Seiten (index, my-path, projects, hobbies)
 ueber-mich.html    Nur noch Weiterleitung auf mein-weg.html
 404.html            Fehlerseite für unbekannte Adressen (absolute Pfade)
 css/styles.css     Layout, Typografie, Fokus und Bilddarstellung
 js/                ES-Module (main.js, footer.js, redirect.js, timeline.js,
-                   projects.js, github.js, dom.js)
-data/projects.json Daten der sieben Projekte
+                   projects.js, github.js, dom.js, i18n.js, language-switch.js)
+data/              Daten der sieben Projekte (projects.json, projects.en.json)
 assets/projekte/   Sieben WebP-Motive der Projekte
 assets/seiten/     Porträt für die Startseite, Profil- und Hobbybilder
 CHANGELOG.md       Änderungen und Prüfergebnisse pro Arbeitspaket
@@ -74,7 +81,7 @@ Danach <http://localhost:8080/> im Browser öffnen.
 
 ## Stand
 
-Vier Seiten mit sieben Projekten, Zeitstrahl «Mein Weg», fünf Kompetenzbereichen, GitHub-Anbindung und vier Hobbys (Überarbeitungen Ü13 bis Ü33, dazu datierte Korrekturen). Das Porträt auf der Startseite ist eingebaut. Einzelheiten stehen im [Changelog](CHANGELOG.md).
+Vier Seiten, jeweils auf Deutsch und Englisch, mit sieben Projekten, Zeitstrahl «Mein Weg», fünf Kompetenzbereichen, GitHub-Anbindung und vier Hobbys (Überarbeitungen Ü13 bis Ü34, dazu datierte Korrekturen). Das Porträt auf der Startseite ist eingebaut. Einzelheiten stehen im [Changelog](CHANGELOG.md).
 
 ### Geprüft
 
@@ -82,6 +89,7 @@ Chromium, Firefox und WebKit unter Linux (Breiten von 320 bis 1920 px, mit und o
 
 ### Noch offen
 
+- Firefox, WebKit und Screenreader für die englische Version und den Sprachwähler.
 - Die manuelle Screenreader-Prüfung in Schritt 4.2 steht aus.
 - Der Test auf echter Touch-Hardware und in echtem Safari (WebKit unter Linux ist geprüft) steht aus.
 - Startbildschirm und Schärfe des Figma-Prototyps im echten Browser.

@@ -8,6 +8,7 @@
 // GitHub-Schnittstelle, ohne Zugangsdaten, ohne Cookies und ohne Referrer.
 // Antwortet GitHub nicht (Fehler, Ratenlimit, offline), bleibt die bisherige Anzeige stehen.
 import { el } from './dom.js';
+import { t } from './i18n.js';
 
 const apiBase = 'https://api.github.com/repos/';
 const refreshAfterSeconds = 60;
@@ -44,8 +45,8 @@ function languageShares(languages) {
     .sort((a, b) => b.share - a.share);
 }
 
-const percentFormat = new Intl.NumberFormat('de-CH', { maximumFractionDigits: 1 });
-const dateFormat = new Intl.DateTimeFormat('de-CH', { dateStyle: 'long' });
+const percentFormat = new Intl.NumberFormat(t.locale, { maximumFractionDigits: 1 });
+const dateFormat = new Intl.DateTimeFormat(t.locale, { dateStyle: 'long' });
 
 function renderLanguages(languages) {
   const shares = languageShares(languages);
@@ -60,7 +61,7 @@ function renderLanguages(languages) {
   const list = el('ul', { class: 'language-list' }, ...shares.map(({ name, share }, index) =>
     el('li', {},
       el('span', { class: 'language-key language-' + Math.min(index, 3), 'aria-hidden': 'true' }),
-      `${name} ${percentFormat.format(share)} %`)));
+      `${name} ${percentFormat.format(share)}${t.percent}`)));
 
   return [bar, list];
 }
@@ -70,7 +71,7 @@ async function showRepository(item) {
   const data = await loadRepository(item.dataset.repo);
 
   target.replaceChildren(...renderLanguages(data.languages),
-    el('p', { class: 'repo-meta' }, 'Letzte Änderung: ' + dateFormat.format(new Date(data.pushedAt)) + '. Anteile nach Codemenge, laut GitHub.'));
+    el('p', { class: 'repo-meta' }, t.lastChange + dateFormat.format(new Date(data.pushedAt)) + t.shareNote));
 }
 
 export function initGithub() {
@@ -94,7 +95,7 @@ export function initGithub() {
       await Promise.all([...section.querySelectorAll('[data-repo]')].map(showRepository));
       status.textContent = '';
     } catch {
-      status.textContent = 'Die Aufteilung der Sprachen kann gerade nicht von GitHub geladen werden. Angezeigt wird der letzte bekannte Stand.';
+      status.textContent = t.githubError;
     } finally {
       lastLoad = Date.now();
       loading = false;
