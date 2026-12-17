@@ -1,5 +1,28 @@
 # Changelog
 
+## Überarbeitung Ü28 – Mein Weg und Hobbys als eigene Seiten
+
+### Neu
+
+- `mein-weg.html`: Zeitstrahl mit Nummer und Art des Schritts links, goldene Linie mit Punkten. Die Linie füllt sich beim Scrollen (kleines Skript in `js/main.js`, Steuerung über die CSS-Variable `--progress`). Ohne JavaScript oder bei reduzierter Bewegung ist sie vollständig gefüllt, die Textfarben ändern sich nie. Darunter «Was ich daraus mache» mit Button zu den Projekten und das bisherige Profilbild.
+- `hobbys.html`: Einleitung, Kapitelübersicht und je Hobby ein Kapitel mit Nummer, Titel, Text und Bild (Wandern, Reisen, Leichtathletik) sowie ein viertes Kapitel «Technik» ohne Bild. Weitere Hobbys brauchen nur einen kopierten Block und einen Eintrag in der Übersicht.
+
+### Geändert
+
+Navigation in allen Seiten: Start, Mein Weg, Projekte, Hobbys. Der zweite Startseiten-Button heisst «Mein Weg». Die Zeitstrahltexte und die fünf Skill-Karten sind unverändert aus der bisherigen Seite übernommen (Entscheid des Projektinhabers). `ueber-mich.html` leitet nur noch weiter (Meta-Refresh, `noindex`); `js/main.js` setzt alte Fragmente um (`#hobbys` → `hobbys.html`, `#skills` und `#mein-weg` → `mein-weg.html`). Alte CSS-Regeln für Hobbybilder und den Zeitstrahl wurden ersetzt.
+
+### Warum
+
+Wunsch des Projektinhabers: Mein Weg vor Projekte, Hobbys als eigener Bereich mit mehr Platz, Zeitstrahl mit sichtbarem Fortschritt.
+
+### Getestet
+
+Chromium (Playwright, lokaler Server), 320, 768, 1024 und 1440 px: kein horizontaler Überlauf, ein `h1` pro Seite, keine Konsolenfehler ausser gesperrten Figma-Hosts der Prüfumgebung, alle internen Links und Fragmente gültig, Umleitungen von `ueber-mich.html` und `index.html` korrekt. Fortschrittslinie bei Scrollposition oben, Mitte und unten geprüft, bei reduzierter Bewegung und ohne JavaScript vollständig gefüllt. Screenshots bei 320 und 1440 px angesehen. Nicht geprüft: Firefox, WebKit, 200 % Schrift, Screenreader, Touch-Hardware.
+
+### Offen
+
+Texte zu Wandern, Reisen und Technik bestehen nur aus den bereits vorhandenen Sätzen. Jahre im Zeitstrahl fehlen.
+
 ## Überarbeitung Ü27 – Projekttexte überarbeitet
 
 ### Geändert
