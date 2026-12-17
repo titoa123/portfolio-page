@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 – Skills: Präsentationen
+
+### Geändert
+Das Tag «Abschlusspräsentation» bei Projektmanagement und Zusammenarbeit heisst «Präsentationen».
+
 ## 2026-12-17 – Skills: Miro entfernt
 
 ### Geändert
