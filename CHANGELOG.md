@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-17 – ParkPrime-Prototyp füllt den Rahmen
+
+### Korrigiert
+Der Figma-Prototyp stand klein in einem hohen Rahmen mit viel Abstand. Der Rahmen hat jetzt die Proportionen des Prototyps (9:19, maximal 18 rem breit), und die Einbettung wird mit `--prototype-zoom: 1.28` leicht vergrössert und vom Rahmen beschnitten. Der Wert ist geschätzt aus dem Screenshot des Projektinhabers (Prototyp füllte rund 75 % der Rahmenhöhe), weil Figma in der Prüfumgebung nicht lädt.
+
+### Offen
+Die Darstellung ist im echten Browser zu kontrollieren. Der Zoomfaktor lässt sich in `css/styles.css` an einer Stelle ändern.
+
 ## 2026-12-17 – Skills: Präsentationen
 
 ### Geändert
