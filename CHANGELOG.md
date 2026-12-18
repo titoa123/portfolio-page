@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-18 – Ladeanzeige des Prototyps bleibt länger sichtbar](#2026-12-18--ladeanzeige-des-prototyps-bleibt-länger-sichtbar)
 - [2026-12-18 – README: APIs und Lizenz, Porträt-Rand schmaler](#2026-12-18--readme-apis-und-lizenz-porträt-rand-schmaler)
 - [2026-12-17 – Ungenutzte CSS-Regeln entfernt](#2026-12-17--ungenutzte-css-regeln-entfernt)
 - [2026-12-17 – Kontaktbereich: Adresse als Link im Teaser-Stil](#2026-12-17--kontaktbereich-adresse-als-link-im-teaser-stil)
@@ -89,6 +90,18 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-18 – Ladeanzeige des Prototyps bleibt länger sichtbar
+
+### Korrigiert
+
+- Die Ladeanzeige «Prototyp wird geladen …» verschwand fast sofort, danach blieb der Rahmen leer. Ursache: Das `load`-Ereignis des iframes feuert, sobald Figmas Seitengerüst geladen ist, der Prototyp selbst wird erst danach gezeichnet (`js/projects.js`).
+- Der Prototyp wird jetzt erst gezeigt, wenn Figma die Nachricht `INITIAL_LOAD` oder `PRESENTED_NODE_CHANGED` sendet (Figma Embed API, `postMessage`, nur von figma.com und nur vom eigenen iframe akzeptiert). Die Anzeige bleibt mindestens 2 Sekunden sichtbar.
+- Rückfall, falls keine Nachricht eintrifft: 6 Sekunden nach dem `load`-Ereignis, spätestens nach 20 Sekunden wird der iframe trotzdem gezeigt. Der Link «in Figma öffnen» bleibt immer sichtbar. Ohne JavaScript, `role="status"` und reduzierte Bewegung unverändert.
+
+### Getestet
+
+Chromium mit nachgebildeter Figma-Antwort, die nach 3 Sekunden `INITIAL_LOAD` sendet: Anzeige bei 0,5 s und 1,5 s sichtbar, bei 3,5 s ausgeblendet, keine JS-Fehler. Nicht geprüft: das Verhalten mit der echten Figma-Antwort (in der Prüfumgebung gesperrt), insbesondere ob die Embed-URL die Nachrichten tatsächlich sendet; der Rückfall deckt diesen Fall ab. Rückfall-Zeiten nicht einzeln gemessen.
 
 ## 2026-12-18 – README: APIs und Lizenz, Porträt-Rand schmaler
 
