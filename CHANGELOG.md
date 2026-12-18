@@ -8,6 +8,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <summary>Übersicht aller Einträge</summary>
 
 - [2026-12-18 – Ladeanzeige des Prototyps bleibt länger sichtbar](#2026-12-18--ladeanzeige-des-prototyps-bleibt-länger-sichtbar)
+- [2026-12-18 – Hobbys: Kontrast der Kapitelnummern](#2026-12-18--hobbys-kontrast-der-kapitelnummern)
 - [2026-12-18 – README: APIs und Lizenz, Porträt-Rand schmaler](#2026-12-18--readme-apis-und-lizenz-porträt-rand-schmaler)
 - [2026-12-17 – Ungenutzte CSS-Regeln entfernt](#2026-12-17--ungenutzte-css-regeln-entfernt)
 - [2026-12-17 – Kontaktbereich: Adresse als Link im Teaser-Stil](#2026-12-17--kontaktbereich-adresse-als-link-im-teaser-stil)
@@ -102,6 +103,16 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 ### Getestet
 
 Chromium mit nachgebildeter Figma-Antwort, die nach 3 Sekunden `INITIAL_LOAD` sendet: Anzeige bei 0,5 s und 1,5 s sichtbar, bei 3,5 s ausgeblendet, keine JS-Fehler. Nicht geprüft: das Verhalten mit der echten Figma-Antwort (in der Prüfumgebung gesperrt), insbesondere ob die Embed-URL die Nachrichten tatsächlich sendet; der Rückfall deckt diesen Fall ab. Rückfall-Zeiten nicht einzeln gemessen.
+
+## 2026-12-18 – Hobbys: Kontrast der Kapitelnummern
+
+### Korrigiert
+
+- `css/styles.css`: Die grossen Kapitelnummern 01 bis 04 auf den Hobbys-Seiten (`.chapter-number`) hatten mit `opacity: .4` nur etwa 2,8:1 Kontrast zum Hintergrund. Mit `opacity: .6` sind es etwa 4,9:1, die Darstellung bleibt zurückhaltend. Die Änderung gilt für die deutsche und die englische Seite, weil beide dasselbe CSS verwenden.
+
+### Getestet
+
+- axe-core in Chromium auf `hobbys.html` und `en/hobbies.html`, je bei 390 und 1440 px: vorher 4 Kontrastbefunde (`color-contrast`) pro Seite und Breite, nachher keine Befunde, keine neuen Verstösse, kein horizontaler Überlauf.
 
 ## 2026-12-18 – README: APIs und Lizenz, Porträt-Rand schmaler
 
