@@ -98,6 +98,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 
 ### Entfernt
 
+- Die ungenutzte Funktion `pageKeys` in `js/translate.js` (nirgends aufgerufen).
 - Der Ordner `en/` mit vier Weiterleitungsseiten (`index.html`, `my-path.html`, `projects.html`, `hobbies.html`). Er war seit Ü35 nur noch ein Rest der früheren englischen Seiten. Vorher geprüft: Kein HTML, CSS, JS und keine Sprachdatei verweist darauf, es gibt weder Sitemap noch hreflang-Angaben.
 
 ### Geändert
@@ -111,10 +112,11 @@ Der Ordner hatte keine Funktion mehr, und die README enthielt veraltete Angaben 
 
 ### Getestet
 
-Chromium (lokaler Server), Breiten 320, 768, 1024 und 1440 px: Start, Mein Weg, Projekte, Hobbys und `ueber-mich.html` jeweils auf Deutsch und mit `?lang=en`. Keine fehlenden Ressourcen (kein Status ≥ 400 ausser den in der Prüfumgebung gesperrten externen Hosts Figma und GitHub), keine JS-Fehler, kein horizontaler Überlauf. `en/index.html` und eine unbekannte Adresse liefern 404 (Fehlerseite). Nicht geprüft: Firefox und WebKit (in dieser Prüfumgebung nicht installiert), Screenreader, Touch-Hardware.
+Chromium (lokaler Server), Breiten 320, 768, 1024 und 1440 px: Start, Mein Weg, Projekte, Hobbys und `ueber-mich.html` jeweils auf Deutsch und mit `?lang=en`. Keine fehlenden Ressourcen (kein Status ≥ 400 ausser den in der Prüfumgebung gesperrten externen Hosts Figma und GitHub), keine JS-Fehler, kein horizontaler Überlauf. `en/index.html` und eine unbekannte Adresse liefern 404 (Fehlerseite). Nach dem Entfernen von `pageKeys` wiederholt (Seiten DE/EN, Konsole ohne Fehler, `?i18n=check` funktioniert). Nicht geprüft: Firefox und WebKit (in dieser Prüfumgebung nicht installiert), Screenreader, Touch-Hardware.
 
 ### Offen
 
+- `ueber-mich.html` und `js/redirect.js` bleiben bewusst bestehen: Sie fangen alte, möglicherweise geteilte Adressen früherer Versionen ab.
 - Alte Adressen unter `/en/…` führen jetzt auf die 404-Seite. Eine Umleitung wurde bewusst nicht ergänzt: Die Adressen existierten nur kurze Zeit und wurden nirgends verlinkt.
 
 ## Überarbeitung Ü35 – Englisch über eine Sprachdatei statt eigener Seiten
