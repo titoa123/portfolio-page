@@ -99,13 +99,17 @@ export function initLanguageSwitch() {
     }
   });
 
-  // Fokus verlässt das Menü oder Klick daneben: schliessen
+  // Tastatur: Wandert der Fokus per Tab aus dem Menü, wird es geschlossen. Nur wenn der Fokus wirklich auf ein
+  // anderes Element wechselt (relatedTarget). Auf iOS-Safari fokussiert ein Tipp auf einen Link nichts, relatedTarget
+  // ist dann leer; würde das Menü hier schliessen, verschwände der Eintrag, bevor der Tipp als Klick ankommt.
   container.addEventListener('focusout', (event) => {
-    if (!container.contains(event.relatedTarget)) {
+    if (event.relatedTarget && !container.contains(event.relatedTarget)) {
       setOpen(false);
     }
   });
-  document.addEventListener('click', (event) => {
+  // Tipp oder Klick ausserhalb schliesst das Menü. pointerdown statt click, weil iOS-Safari auf nicht anklickbaren
+  // Flächen kein click an document meldet.
+  document.addEventListener('pointerdown', (event) => {
     if (!container.contains(event.target)) {
       setOpen(false);
     }

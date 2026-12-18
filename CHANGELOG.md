@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-18 – Sprachwähler per Tipp bedienbar, Prototyp einheitlich](#2026-12-18--sprachwähler-per-tipp-bedienbar-prototyp-einheitlich)
 - [2026-12-18 – Mobile Ansicht: Prototyp, Sprachwähler, Formulierung](#2026-12-18--mobile-ansicht-prototyp-sprachwähler-formulierung)
 - [2026-12-18 – Vollständiger Name auf der Website](#2026-12-18--vollständiger-name-auf-der-website)
 - [2026-12-18 – Repo aufgeräumt: Ordner en/ entfernt, README gekürzt](#2026-12-18--repo-aufgeräumt-ordner-en-entfernt-readme-gekürzt)
@@ -95,6 +96,22 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-18 – Sprachwähler per Tipp bedienbar, Prototyp einheitlich
+
+### Korrigiert
+- **Sprachwähler (Smartphone):** Auf dem iPhone liess sich die andere Sprache nicht wählen. Ursache: Das Menü schloss bei `focusout`, auch wenn kein anderes Element den Fokus erhielt. iOS-Safari fokussiert Links beim Tippen nicht; der Fokus geht dann ins Leere, das Menü wurde geschlossen, bevor der Tipp als Klick ankam. Jetzt schliesst das Menü nur noch, wenn der Fokus tatsächlich auf ein anderes Element ausserhalb wechselt (Tab). Tipps ausserhalb schliessen es über `pointerdown` (iOS meldet auf nicht anklickbaren Flächen kein `click` an `document`). Die Einträge sind mindestens 44 px hoch, mit `touch-action: manipulation`. Tastaturbedienung unverändert.
+- **ParkPrime-Prototyp:** Breite (18 rem) und Zoom (1,28) sind jetzt auf jedem Gerät und in jeder Ausrichtung gleich. Entfernt wurden die Kopplung der Höhe an die Fensterhöhe (85 %) und der Zoom 1 unter 48 rem. Figma erhält damit überall dieselbe Einbettungsgrösse und zeigt denselben Ausschnitt. Im Querformat wird die Seite gescrollt, statt den Rahmen zu verkleinern.
+
+### Geändert
+- `js/language-switch.js`, `css/styles.css`.
+
+### Getestet
+- Chromium mit Touch-Emulation, Breiten 320, 360, 390, 430, 768, 1024, 1440 px sowie 932 × 430 und 844 × 390, Deutsch und `?lang=en`: Tippen auf den anderen Sprachwahl-Eintrag wechselt die Sprache, Menü im Fenster, kein horizontaler Überlauf, Rahmen überall 288 × 608 px, keine JavaScript-Fehler (ausser gesperrte Figma-Anfragen der Prüfumgebung).
+- iOS-Verhalten (Tipp fokussiert nicht, aktives Element verliert den Fokus) in Chromium nachgestellt: alte Fassung bleibt auf Deutsch, neue wechselt.
+
+### Offen
+- Echter Figma-Inhalt in der Prüfumgebung nicht ladbar: Ob der Ausschnitt mit Zoom 1,28 auf dem Handy dem Desktop entspricht, ist auf einem echten Gerät zu bestätigen. Echtes Safari/iPhone nicht geprüft; WebKit und Firefox nicht verfügbar.
 
 ## 2026-12-18 – Mobile Ansicht: Prototyp, Sprachwähler, Formulierung
 
