@@ -12,7 +12,6 @@ Persönliches Portfolio für das Modul Web Engineering an der BFH, umgesetzt mit
 | Mein Weg | `mein-weg.html` | Zeitstrahl mit Fortschrittslinie, «Was ich daraus mache», fünf Kompetenzbereiche mit Skills |
 | Projekte | `projekte.html` | PlantBuddy, SkillSwap, ParkPrime, Homelab, Portal Islands, Dashboard und Escape the Tide gross untereinander, jeweils mit aufklappbaren «Projektdetails», dazu der Abschnitt «Quellcode auf GitHub» |
 | Hobbys | `hobbys.html` | Ein Kapitel pro Hobby (vier Hobbys) |
-| (Weiterleitung) | `ueber-mich.html` | Leitet auf `mein-weg.html` um |
 | (Fehlerseite) | `404.html` | Wird von GitHub Pages bei unbekannten Adressen angezeigt, mit Button zur Startseite |
 
 ## Funktionen
@@ -25,7 +24,7 @@ Persönliches Portfolio für das Modul Web Engineering an der BFH, umgesetzt mit
 - **Eingebetteter Prototyp:** Klickbarer ParkPrime-Prototyp von Figma mit Ladeanzeige.
 - **Responsiv:** Getestet bei 320, 768, 1024 und 1440 px.
 - **Barrierearm:** Sprunglink zum Hauptinhalt, sichtbare Fokusrahmen, Tastaturbedienung, Alternativtexte, reduzierte Bewegung wird beachtet.
-- **Eigene Fehlerseite:** `404.html` mit Weg zurück zur Startseite; alte Adressen (`ueber-mich.html`, frühere Anker) werden umgeleitet.
+- **Eigene Fehlerseite:** `404.html` mit Weg zurück zur Startseite.
 
 ## Technik
 
@@ -41,7 +40,6 @@ Persönliches Portfolio für das Modul Web Engineering an der BFH, umgesetzt mit
 | `js/i18n.js` | wählt die Sprache (Adresse, gemerkte Wahl), lädt die Sprachdatei und erzeugt die vom JavaScript gebrauchten Texte |
 | `js/translate.js` | ersetzt die deutschen Texte der Seite durch die Einträge der Sprachdatei |
 | `js/language-switch.js` | baut den Sprachwähler (DE \| EN) im Kopfbereich auf |
-| `js/redirect.js` | leitet alte Adressen (frühere Anker der einseitigen Version) auf die neuen Seiten um |
 | `js/timeline.js` | füllt die Linie des Zeitstrahls beim Scrollen (nicht bei reduzierter Bewegung) |
 | `js/prototype.js` | zeigt beim eingebetteten Figma-Prototyp eine Ladeanzeige |
 | `js/github.js` | zeigt die Sprachanteile des öffentlichen GitHub-Repositories |
@@ -71,10 +69,9 @@ index.html         Startseite
 projekte.html      Alle sieben Projekte und GitHub-Abschnitt
 mein-weg.html      Zeitstrahl, Was ich daraus mache, Skills
 hobbys.html        Hobbys als Kapitel
-ueber-mich.html    Nur noch Weiterleitung auf mein-weg.html
 404.html           Fehlerseite für unbekannte Adressen (absolute Pfade)
 css/styles.css     Layout, Typografie, Fokus und Bilddarstellung
-js/                ES-Module (main.js, footer.js, redirect.js, timeline.js, prototype.js,
+js/                ES-Module (main.js, footer.js, timeline.js, prototype.js,
                    github.js, dom.js, i18n.js, translate.js, language-switch.js)
                    und early-lang.js (klassisches Skript im Seitenkopf)
 data/i18n/en.json  Sprachdatei: deutscher Text → englischer Text

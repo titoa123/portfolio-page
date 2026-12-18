@@ -98,13 +98,13 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 
 ### Entfernt
 
+- `ueber-mich.html` und `js/redirect.js` (samt Einbindung in `js/main.js`): Nichts auf der Website verlinkt die Weiterleitungsseite, und die Umleitung der Anker der einseitigen Version (`#projekte`, `#plantbuddy` usw. auf der Startseite) hatte nur noch alte, kaum geteilte Adressen als Zweck. Diese führen jetzt auf die Startseite beziehungsweise bei `ueber-mich.html` auf die Fehlerseite.
 - Die ungenutzte Funktion `pageKeys` in `js/translate.js` (nirgends aufgerufen).
 - Der Ordner `en/` mit vier Weiterleitungsseiten (`index.html`, `my-path.html`, `projects.html`, `hobbies.html`). Er war seit Ü35 nur noch ein Rest der früheren englischen Seiten. Vorher geprüft: Kein HTML, CSS, JS und keine Sprachdatei verweist darauf, es gibt weder Sitemap noch hreflang-Angaben.
 
 ### Geändert
 
 - README: Der lange Abschnitt zur englischen Version ist durch eine kurze Liste «Funktionen» ersetzt, die nur Vorhandenes nennt. Die Pflege der Übersetzung steht kompakt bei «Projekte und Übersetzung pflegen». Die Dateistruktur führt `en/` nicht mehr auf.
-- Beschreibung von `js/redirect.js` präzisiert (frühere Anker der einseitigen Version).
 
 ### Warum
 
@@ -112,11 +112,10 @@ Der Ordner hatte keine Funktion mehr, und die README enthielt veraltete Angaben 
 
 ### Getestet
 
-Chromium (lokaler Server), Breiten 320, 768, 1024 und 1440 px: Start, Mein Weg, Projekte, Hobbys und `ueber-mich.html` jeweils auf Deutsch und mit `?lang=en`. Keine fehlenden Ressourcen (kein Status ≥ 400 ausser den in der Prüfumgebung gesperrten externen Hosts Figma und GitHub), keine JS-Fehler, kein horizontaler Überlauf. `en/index.html` und eine unbekannte Adresse liefern 404 (Fehlerseite). Nach dem Entfernen von `pageKeys` wiederholt (Seiten DE/EN, Konsole ohne Fehler, `?i18n=check` funktioniert). Nicht geprüft: Firefox und WebKit (in dieser Prüfumgebung nicht installiert), Screenreader, Touch-Hardware.
+Chromium (lokaler Server), Breiten 320, 768, 1024 und 1440 px: Start, Mein Weg, Projekte und Hobbys jeweils auf Deutsch und mit `?lang=en`. Keine fehlenden Ressourcen (kein Status ≥ 400 ausser den in der Prüfumgebung gesperrten externen Hosts Figma und GitHub), keine JS-Fehler, kein horizontaler Überlauf. `en/index.html`, `ueber-mich.html` und eine unbekannte Adresse liefern 404 (Fehlerseite). Nach dem Entfernen von `pageKeys`, `ueber-mich.html` und `js/redirect.js` wiederholt (Seiten DE/EN, Konsole ohne Fehler, `?i18n=check` funktioniert). Nicht geprüft: Firefox und WebKit (in dieser Prüfumgebung nicht installiert), Screenreader, Touch-Hardware.
 
 ### Offen
 
-- `ueber-mich.html` und `js/redirect.js` bleiben bewusst bestehen: Sie fangen alte, möglicherweise geteilte Adressen früherer Versionen ab.
 - Alte Adressen unter `/en/…` führen jetzt auf die 404-Seite. Eine Umleitung wurde bewusst nicht ergänzt: Die Adressen existierten nur kurze Zeit und wurden nirgends verlinkt.
 
 ## Überarbeitung Ü35 – Englisch über eine Sprachdatei statt eigener Seiten
