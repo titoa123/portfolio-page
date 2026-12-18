@@ -88,21 +88,6 @@ npx http-server -p 8080 -c-1
 
 Danach <http://localhost:8080/> im Browser öffnen.
 
-## Stand
-
-Vier Seiten, jeweils auf Deutsch und Englisch, mit sieben Projekten, Zeitstrahl «Mein Weg», fünf Kompetenzbereichen, GitHub-Anbindung und vier Hobbys (Überarbeitungen Ü13 bis Ü34, dazu datierte Korrekturen). Das Porträt auf der Startseite ist eingebaut. Einzelheiten stehen im [Changelog](CHANGELOG.md).
-
-### Geprüft
-
-Chromium, Firefox und WebKit unter Linux (Breiten von 320 bis 1920 px, mit und ohne JavaScript), HTML und CSS mit dem Nu Html Checker (keine Meldungen), automatische Barrierefreiheitsprüfung mit axe-core, Tastaturbedienung, reduzierte Bewegung.
-
-### Noch offen
-
-- Firefox, WebKit und Screenreader für die englische Version und den Sprachwähler.
-- Die manuelle Screenreader-Prüfung in Schritt 4.2 steht aus.
-- Der Test auf echter Touch-Hardware und in echtem Safari (WebKit unter Linux ist geprüft) steht aus.
-- Startbildschirm und Schärfe des Figma-Prototyps im echten Browser.
-
 ## Lizenz
 
-© 2026 Alessandro. Alle Rechte vorbehalten.
+© 2026 Alessandro Titolo. Alle Rechte vorbehalten.

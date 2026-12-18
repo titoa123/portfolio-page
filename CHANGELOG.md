@@ -94,7 +94,11 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 
 ### Neu
 
-- `README.md`: Abschnitt «Externe Dienste (APIs)» (GitHub REST API, eingebetteter Figma-Prototyp, ohne API-Key, keine Schlüssel im Code) und Abschnitt «Lizenz» (© 2026 Alessandro, alle Rechte vorbehalten).
+- `README.md`: Abschnitt «Externe Dienste (APIs)» (GitHub REST API, eingebetteter Figma-Prototyp, ohne API-Key, keine Schlüssel im Code) und Abschnitt «Lizenz» (© 2026 Alessandro Titolo, alle Rechte vorbehalten).
+
+### Entfernt
+
+- `README.md`: Abschnitt «Stand» mit «Geprüft» und «Noch offen», weil das Projekt abgeschlossen ist. Der Stand und die Prüfergebnisse stehen weiterhin in den CHANGELOG-Einträgen.
 
 ### Geändert
 
