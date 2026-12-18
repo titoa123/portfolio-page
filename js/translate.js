@@ -96,8 +96,3 @@ export function translatePage(dictionary, root = document.documentElement) {
   }
   return [...new Set(missing)];
 }
-
-// Für die Prüfung: alle Schlüssel (deutsche Originaltexte) der Seite in Dokumentreihenfolge.
-export function pageKeys(root = document.documentElement) {
-  return collect(root).map(({ node, slot, value }) => ({ key: normalise(value), slot, tag: (node.parentElement ?? node).tagName }));
-}
