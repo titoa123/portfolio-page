@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-18 – Prototyp: Zoom nur mit Maus, auf Touch-Geräten 1](#2026-12-18--prototyp-zoom-nur-mit-maus-auf-touch-geräten-1)
 - [2026-12-18 – Sprachwähler per Tipp bedienbar, Prototyp einheitlich](#2026-12-18--sprachwähler-per-tipp-bedienbar-prototyp-einheitlich)
 - [2026-12-18 – Mobile Ansicht: Prototyp, Sprachwähler, Formulierung](#2026-12-18--mobile-ansicht-prototyp-sprachwähler-formulierung)
 - [2026-12-18 – Vollständiger Name auf der Website](#2026-12-18--vollständiger-name-auf-der-website)
@@ -96,6 +97,21 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-18 – Prototyp: Zoom nur mit Maus, auf Touch-Geräten 1
+
+### Korrigiert
+- **ParkPrime-Prototyp:** Der einheitliche Zoom 1,28 aus dem vorherigen Eintrag schnitt auf einem echten Handy Inhalt ab. Figma lässt am Computer einen Rand um den Prototyp, auf Touch-Geräten offenbar nicht; die Breite des Fensters entscheidet das nicht (Ursache aus der Rückmeldung vom Gerät abgeleitet, in der Prüfumgebung nicht nachprüfbar). Jetzt gilt Zoom 1 (nichts beschnitten) und nur bei Maus (`pointer: fine` und `hover: hover`) Zoom 1,28. Breite (18 rem) und Seitenverhältnis bleiben auf allen Geräten und in beiden Ausrichtungen gleich. Der Figma-Frame misst 390 × 844 px (aus der Figma-Datei gelesen), der Rahmen hat 9:19.
+- Einbettungsparameter unverändert: `scaling=contain` (Frame wird ganz eingepasst), `hide-ui=1` (keine Figma-Leiste), `bg-color=100e0c` (Randfarbe wie die Seite, ein sichtbarer Rand bleibt dunkel).
+
+### Geändert
+- `css/styles.css`.
+
+### Getestet
+- Chromium: Rahmen 288 × 608 px bei 320 bis 1440 px, Hoch- und Querformat, DE/EN, kein Überlauf. Zoom 1 mit Touch-Emulation, 1,28 mit Maus bestätigt (iframe-Grösse).
+
+### Offen
+- Echter Figma-Inhalt in der Prüfumgebung nicht ladbar; Wirkung auf dem iPhone muss am Gerät bestätigt werden.
 
 ## 2026-12-18 – Sprachwähler per Tipp bedienbar, Prototyp einheitlich
 
