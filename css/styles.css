@@ -397,7 +397,7 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 .band { padding-block: var(--space-xl); }
 .band:nth-of-type(even) { background: var(--color-bg-alt); }
 .chapter { display: grid; gap: 1rem 3rem; align-items: start; }
-.chapter-number { margin: 0; font: 300 clamp(3.5rem, 7vw, 6rem)/1 var(--font-body); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--color-accent); opacity: .4; }
+.chapter-number { margin: 0; font: 300 clamp(3.5rem, 7vw, 6rem)/1 var(--font-body); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--color-accent); opacity: .6; }
 .chapter h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.25rem); }
 .chapter-body p { color: var(--color-muted); }
 .chapter-body img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
