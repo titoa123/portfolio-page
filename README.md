@@ -1,4 +1,4 @@
-# Portfolio – Alessandro
+# Portfolio – Alessandro Titolo
 
 Persönliches Portfolio für das Modul Web Engineering an der BFH, umgesetzt mit HTML, CSS und JavaScript ohne Framework und ohne Build-Schritt.
 

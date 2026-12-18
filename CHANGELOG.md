@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-18 – Vollständiger Name auf der Website](#2026-12-18--vollständiger-name-auf-der-website)
 - [2026-12-18 – Repo aufgeräumt: Ordner en/ entfernt, README gekürzt](#2026-12-18--repo-aufgeräumt-ordner-en-entfernt-readme-gekürzt)
 - [Überarbeitung Ü35 – Englisch über eine Sprachdatei statt eigener Seiten](#überarbeitung-ü35--englisch-über-eine-sprachdatei-statt-eigener-seiten)
 - [2026-12-18 – Ladeanzeige des Prototyps bleibt länger sichtbar](#2026-12-18--ladeanzeige-des-prototyps-bleibt-länger-sichtbar)
@@ -93,6 +94,16 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-18 – Vollständiger Name auf der Website
+
+### Geändert
+- Statt nur des Vornamens steht überall der vollständige Name: Seitentitel, Meta- und Open-Graph-Angaben, Logo in der Kopfzeile, Überschrift der Startseite, Fusszeile, Alternativtext des Porträts, 404-Seite und README-Titel.
+- `data/i18n/en.json`: Schlüssel und englische Werte gleichzeitig angepasst, damit keine Übersetzung verloren geht.
+
+### Getestet
+- Chromium, 320/768/1024/1440 px, Deutsch und `?lang=en`: kein horizontaler Überlauf, keine fehlenden Übersetzungen (`?i18n=check`), Titel im Tab korrekt. Der Name bricht bei 320 px in der Startseitenüberschrift auf zwei Zeilen, die Kopfzeile bleibt einzeilig.
+- Firefox und WebKit in dieser Umgebung nicht verfügbar, nicht geprüft.
 
 ## 2026-12-18 – Repo aufgeräumt: Ordner en/ entfernt, README gekürzt
 
