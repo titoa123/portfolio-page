@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-18 – README: APIs und Lizenz, Porträt-Rand schmaler](#2026-12-18--readme-apis-und-lizenz-porträt-rand-schmaler)
 - [2026-12-17 – Ungenutzte CSS-Regeln entfernt](#2026-12-17--ungenutzte-css-regeln-entfernt)
 - [2026-12-17 – Kontaktbereich: Adresse als Link im Teaser-Stil](#2026-12-17--kontaktbereich-adresse-als-link-im-teaser-stil)
 - [2026-12-17 – GitHub-Anbindung: Uhrzeit bei «Letzte Änderung»](#2026-12-17--github-anbindung-uhrzeit-bei-letzte-änderung)
@@ -88,6 +89,20 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-18 – README: APIs und Lizenz, Porträt-Rand schmaler
+
+### Neu
+
+- `README.md`: Abschnitt «Externe Dienste (APIs)» (GitHub REST API, eingebetteter Figma-Prototyp, ohne API-Key, keine Schlüssel im Code) und Abschnitt «Lizenz» (© 2026 Alessandro, alle Rechte vorbehalten).
+
+### Geändert
+
+- `css/styles.css`: Die Maske des Porträts blendet nur noch an einem schmaleren Rand aus (seitlich 8 statt 18 %, oben 4 statt 8 %, unten ab 86 statt 70 %). Das Gesicht und das Hemd bleiben dadurch besser sichtbar, der dunkle Übergang zum Seitenhintergrund bleibt erhalten.
+
+### Getestet
+
+Chromium, Breiten 320, 768, 1024 und 1440 px: kein horizontaler Überlauf, Porträt in 320 und 1440 px per Screenshot geprüft. Firefox und WebKit nicht erneut ausgeführt.
 
 ## 2026-12-17 – Ungenutzte CSS-Regeln entfernt
 

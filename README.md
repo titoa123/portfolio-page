@@ -43,6 +43,15 @@ Jede Seite gibt es auch auf Englisch im Ordner `en/` (`en/index.html`, `en/my-pa
 
 Der Abschnitt «Quellcode auf GitHub» ruft `api.github.com` erst ab, wenn er sichtbar wird. Der Abruf läuft ohne Cookies, Zugangsdaten und Referrer und liefert immer den aktuellen Stand. Er wird erneuert, wenn man nach über einer Minute zum Tab zurückkehrt. Im Hintergrund wird nichts abgefragt. Eingebunden ist nur das öffentliche Repository dieser Website.
 
+### Externe Dienste (APIs)
+
+| Dienst | Verwendung |
+|---|---|
+| [GitHub REST API](https://docs.github.com/en/rest) | Angaben zum öffentlichen Repository dieser Website (Sprachanteile, letzte Änderung) im Abschnitt «Quellcode auf GitHub» |
+| [Figma](https://www.figma.com/) (eingebetteter Prototyp) | Klickbarer ParkPrime-Prototyp auf der Projektseite |
+
+Die GitHub-API wird ohne API-Key genutzt. Es liegen keine Schlüssel, Tokens oder Passwörter im Code.
+
 ### Projektdaten pflegen
 
 Die Projekte stehen zweimal pro Sprache: in `data/projects.json` bzw. `data/projects.en.json` (Quelle für die Darstellung mit JavaScript) und als statisches HTML in `projekte.html` und `index.html` bzw. `en/projects.html` und `en/index.html` (Rückfall ohne JavaScript). Bei Änderungen an einem Projekt müssen alle vier Stellen angepasst werden.
@@ -93,3 +102,7 @@ Chromium, Firefox und WebKit unter Linux (Breiten von 320 bis 1920 px, mit und o
 - Die manuelle Screenreader-Prüfung in Schritt 4.2 steht aus.
 - Der Test auf echter Touch-Hardware und in echtem Safari (WebKit unter Linux ist geprüft) steht aus.
 - Startbildschirm und Schärfe des Figma-Prototyps im echten Browser.
+
+## Lizenz
+
+© 2026 Alessandro. Alle Rechte vorbehalten.
