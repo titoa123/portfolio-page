@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#100e0c">
   <link rel="canonical" href="https://titoa123.github.io/portfolio-page/projekte.html">
   <link rel="alternate" hreflang="de-CH" href="https://titoa123.github.io/portfolio-page/projekte.html">
-  <link rel="alternate" hreflang="en" href="https://titoa123.github.io/portfolio-page/en/projects.html">
+  <link rel="alternate" hreflang="en" href="https://titoa123.github.io/portfolio-page/projekte.html?lang=en">
   <link rel="alternate" hreflang="x-default" href="https://titoa123.github.io/portfolio-page/projekte.html">
   <link rel="icon" href="assets/seiten/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
@@ -17,6 +17,7 @@
   <meta property="og:title" content="Projekte – Alessandro">
   <meta property="og:description" content="Sieben Projekte von Alessandro: Studienprojekte im Team und eigene technische Projekte.">
   <meta property="og:url" content="https://titoa123.github.io/portfolio-page/projekte.html">
+  <script src="js/early-lang.js"></script>
   <link rel="stylesheet" href="css/styles.css">
   <script type="module" src="js/main.js"></script>
 </head>
@@ -35,12 +36,7 @@
             <li><a href="hobbys.html">Hobbys</a></li>
           </ul>
         </nav>
-        <div class="lang-switch" data-lang-switch>
-          <ul class="lang-list" aria-label="Sprache wählen">
-            <li><a href="projekte.html" lang="de" hreflang="de-CH" aria-current="true">DE<span class="visually-hidden"> – Deutsch</span></a></li>
-            <li><a href="en/projects.html" lang="en" hreflang="en">EN<span class="visually-hidden"> – English</span></a></li>
-          </ul>
-        </div>
+        <div class="lang-switch" data-lang-switch data-i18n-skip></div>
       </div>
     </div>
   </header>
@@ -100,7 +96,7 @@
             <div class="prototype-frame">
               <div class="prototype-screen"><iframe src="https://embed.figma.com/proto/uaQTeNmRjH52J5WrLJ1Tjk?node-id=6-3&amp;starting-point-node-id=6%3A3&amp;embed-host=share&amp;scaling=contain&amp;hide-ui=1&amp;bg-color=100e0c" title="Klickbarer Figma-Prototyp von ParkPrime (MVP)" loading="lazy" allowfullscreen></iframe></div>
             </div>
-            <figcaption>Den Prototyp kann man hier direkt durchklicken oder <a href="https://www.figma.com/design/uaQTeNmRjH52J5WrLJ1Tjk" target="_blank" rel="noopener noreferrer">in Figma öffnen</a>.</figcaption>
+            <figcaption data-i18n-html>Den Prototyp kann man hier direkt durchklicken oder <a href="https://www.figma.com/design/uaQTeNmRjH52J5WrLJ1Tjk" target="_blank" rel="noopener noreferrer">in Figma öffnen</a>.</figcaption>
           </figure>
           <details class="project-more">
       <summary>Projektdetails</summary>
@@ -206,7 +202,7 @@
             </div>
           </li>
         </ul>
-        <p class="repo-status" role="status" data-github-status></p>
+        <p class="repo-status" role="status" data-github-status data-i18n-skip></p>
         <p class="repo-privacy">Datenschutz: Sobald dieser Abschnitt sichtbar wird, fragt dein Browser die Sprachanteile bei der öffentlichen Schnittstelle von GitHub (api.github.com) ab. GitHub sieht dabei deine IP-Adresse. Es werden keine Cookies, Zugangsdaten oder Angaben zu dieser Seite gesendet. Es wird bei jedem Aufruf der aktuelle Stand abgefragt und erneut, wenn du nach mindestens einer Minute zu diesem Tab zurückkehrst. Im Hintergrund wird nichts abgefragt.</p>
       </div>
     </section>

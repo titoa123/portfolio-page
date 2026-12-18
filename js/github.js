@@ -8,7 +8,7 @@
 // GitHub-Schnittstelle, ohne Zugangsdaten, ohne Cookies und ohne Referrer.
 // Antwortet GitHub nicht (Fehler, Ratenlimit, offline), bleibt die bisherige Anzeige stehen.
 import { el } from './dom.js';
-import { t } from './i18n.js';
+import { lang, locale, onLanguageChange, tr } from './i18n.js';
 
 const apiBase = 'https://api.github.com/repos/';
 const refreshAfterSeconds = 60;
@@ -45,20 +45,21 @@ function languageShares(languages) {
     .sort((a, b) => b.share - a.share);
 }
 
-const percentFormat = new Intl.NumberFormat(t.locale, { maximumFractionDigits: 1 });
+// Zahlen- und Datumsformat richten sich nach der gewählten Sprache und werden bei jedem Aufbau neu erzeugt.
 // Datum und Uhrzeit immer in Schweizer Zeit, damit alle Besuchenden dieselbe Angabe sehen
 // (die Seite richtet sich an ein Schweizer Publikum). Beide Teile einzeln formatiert,
 // weil dateStyle + timeStyle je nach Sprache «um» oder «at» als Bindewort einfügen.
-const dateFormat = new Intl.DateTimeFormat(t.locale, { dateStyle: 'long', timeZone: 'Europe/Zurich' });
-const timeFormat = new Intl.DateTimeFormat(t.locale, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Zurich' });
-
 function formatDateTime(isoString) {
   const date = new Date(isoString);
-  return `${dateFormat.format(date)}, ${timeFormat.format(date)}`;
+  const dateText = new Intl.DateTimeFormat(locale(), { dateStyle: 'long', timeZone: 'Europe/Zurich' }).format(date);
+  const timeText = new Intl.DateTimeFormat(locale(), { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Zurich' }).format(date);
+  return `${dateText}, ${timeText}`;
 }
 
 function renderLanguages(languages) {
   const shares = languageShares(languages);
+  const percentFormat = new Intl.NumberFormat(locale(), { maximumFractionDigits: 1 });
+  const percentSign = lang === 'en' ? '%' : ' %';
   const bar = el('div', { class: 'language-bar', 'aria-hidden': 'true' });
 
   shares.forEach(({ share }, index) => {
@@ -70,17 +71,20 @@ function renderLanguages(languages) {
   const list = el('ul', { class: 'language-list' }, ...shares.map(({ name, share }, index) =>
     el('li', {},
       el('span', { class: 'language-key language-' + Math.min(index, 3), 'aria-hidden': 'true' }),
-      `${name} ${percentFormat.format(share)}${t.percent}`)));
+      `${name} ${percentFormat.format(share)}${percentSign}`)));
 
   return [bar, list];
 }
 
-async function showRepository(item) {
+// Die erzeugten Texte tragen data-i18n-skip: Sie werden bei einem Sprachwechsel neu aufgebaut
+// (siehe unten) und nicht von js/translate.js angefasst.
+function showRepository(item, data) {
   const target = item.querySelector('[data-languages]');
-  const data = await loadRepository(item.dataset.repo);
+  const meta = el('p', { class: 'repo-meta' },
+    `${tr('Letzte Änderung')}: ${formatDateTime(data.pushedAt)}. ${tr('Anteile nach Codemenge, laut GitHub.')}`);
 
-  target.replaceChildren(...renderLanguages(data.languages),
-    el('p', { class: 'repo-meta' }, t.lastChange + formatDateTime(data.pushedAt) + t.shareNote));
+  target.replaceChildren(...renderLanguages(data.languages), meta);
+  target.querySelectorAll(':scope > *').forEach((node) => node.setAttribute('data-i18n-skip', ''));
 }
 
 export function initGithub() {
@@ -91,8 +95,16 @@ export function initGithub() {
   }
 
   const status = section.querySelector('[data-github-status]');
+  const loaded = new Map();
+  let failed = false;
   let lastLoad = 0;
   let loading = false;
+
+  // Erzeugte Texte in der gewählten Sprache anzeigen (beim Laden und beim Sprachwechsel).
+  const render = () => {
+    loaded.forEach((data, item) => showRepository(item, data));
+    status.textContent = failed ? tr('Die Aufteilung der Sprachen kann gerade nicht von GitHub geladen werden. Angezeigt wird der letzte bekannte Stand.') : '';
+  };
 
   const load = async () => {
     if (loading) {
@@ -101,15 +113,20 @@ export function initGithub() {
     loading = true;
 
     try {
-      await Promise.all([...section.querySelectorAll('[data-repo]')].map(showRepository));
-      status.textContent = '';
+      await Promise.all([...section.querySelectorAll('[data-repo]')].map(async (item) => {
+        loaded.set(item, await loadRepository(item.dataset.repo));
+      }));
+      failed = false;
     } catch {
-      status.textContent = t.githubError;
+      failed = true;
     } finally {
+      render();
       lastLoad = Date.now();
       loading = false;
     }
   };
+
+  onLanguageChange(render);
 
   const refreshIfDue = () => {
     if (lastLoad && !document.hidden && Date.now() - lastLoad > refreshAfterSeconds * 1000) {

@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#100e0c">
   <link rel="canonical" href="https://titoa123.github.io/portfolio-page/">
   <link rel="alternate" hreflang="de-CH" href="https://titoa123.github.io/portfolio-page/">
-  <link rel="alternate" hreflang="en" href="https://titoa123.github.io/portfolio-page/en/index.html">
+  <link rel="alternate" hreflang="en" href="https://titoa123.github.io/portfolio-page/?lang=en">
   <link rel="alternate" hreflang="x-default" href="https://titoa123.github.io/portfolio-page/">
   <link rel="icon" href="assets/seiten/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
@@ -17,6 +17,7 @@
   <meta property="og:title" content="Alessandro – Portfolio">
   <meta property="og:description" content="Portfolio von Alessandro: Projekte, Skills und persönlicher Werdegang.">
   <meta property="og:url" content="https://titoa123.github.io/portfolio-page/">
+  <script src="js/early-lang.js"></script>
   <link rel="stylesheet" href="css/styles.css">
   <script type="module" src="js/main.js"></script>
 </head>
@@ -35,12 +36,7 @@
             <li><a href="hobbys.html">Hobbys</a></li>
           </ul>
         </nav>
-        <div class="lang-switch" data-lang-switch>
-          <ul class="lang-list" aria-label="Sprache wählen">
-            <li><a href="index.html" lang="de" hreflang="de-CH" aria-current="true">DE<span class="visually-hidden"> – Deutsch</span></a></li>
-            <li><a href="en/index.html" lang="en" hreflang="en">EN<span class="visually-hidden"> – English</span></a></li>
-          </ul>
-        </div>
+        <div class="lang-switch" data-lang-switch data-i18n-skip></div>
       </div>
     </div>
   </header>
