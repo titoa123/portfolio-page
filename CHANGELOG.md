@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [2026-12-18 – Mobile Ansicht: Prototyp, Sprachwähler, Formulierung](#2026-12-18--mobile-ansicht-prototyp-sprachwähler-formulierung)
 - [2026-12-18 – Vollständiger Name auf der Website](#2026-12-18--vollständiger-name-auf-der-website)
 - [2026-12-18 – Repo aufgeräumt: Ordner en/ entfernt, README gekürzt](#2026-12-18--repo-aufgeräumt-ordner-en-entfernt-readme-gekürzt)
 - [Überarbeitung Ü35 – Englisch über eine Sprachdatei statt eigener Seiten](#überarbeitung-ü35--englisch-über-eine-sprachdatei-statt-eigener-seiten)
@@ -94,6 +95,23 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## 2026-12-18 – Mobile Ansicht: Prototyp, Sprachwähler, Formulierung
+
+### Korrigiert
+- **Sprachwähler:** Auf Smartphones (zum Beispiel 430 px Breite) stand der Knopf neben der Navigation am rechten Rand, das Menü war aber am linken Knopfrand verankert und ragte rund 25 px über den Bildschirm hinaus (Ursache: `left: 0` am Menü). Unter 48 rem richtet sich das Menü jetzt am rechten Rand der Kopfzeile aus und bleibt unabhängig von der Position des Knopfs im Fenster. Ab 48 rem unverändert.
+- **ParkPrime-Prototyp:** Die Einbettung ist bewusst um den Faktor 1,28 grösser als der Rahmen und wird beschnitten, um den Rand von Figma zu verbergen. Auf schmalen Ansichten setzt Figma weniger Rand, dadurch wurde Inhalt abgeschnitten. Unter 48 rem gilt jetzt Faktor 1 (nichts beschnitten). Zusätzlich ist der Rahmen höchstens so hoch wie 85 % der Fensterhöhe, damit er im Querformat vollständig im Fenster Platz hat.
+- **Formulierung:** «Dieses Portfolio wurde mit HTML, CSS und JavaScript ohne Framework umgesetzt.» (Mein Weg), samt Schlüssel und englischer Fassung in `data/i18n/en.json`.
+
+### Geändert
+- `css/styles.css`, `mein-weg.html`, `data/i18n/en.json`.
+
+### Getestet
+- Chromium, Breiten 320, 360, 390, 430, 768 und 1440 px sowie 932 × 430 (Querformat), Deutsch und `?lang=en`: Menü vollständig im Fenster, kein horizontaler Überlauf, keine JavaScript-Fehler, Menü per Tastatur (Enter) bedienbar, `?i18n=check` meldet keinen fehlenden deutschen Text.
+- Prototyp-Rahmen mit Platzhalter geprüft (Grösse, Seitenverhältnis, Beschnitt).
+
+### Offen
+- Der echte Figma-Inhalt war in der Prüfumgebung nicht ladbar. Ob Faktor 1 den Prototyp auf echten Geräten vollständig zeigt, ist nicht bestätigt. Echtes iPhone und Safari sowie Firefox/WebKit für diese Änderung nicht geprüft.
 
 ## 2026-12-18 – Vollständiger Name auf der Website
 
