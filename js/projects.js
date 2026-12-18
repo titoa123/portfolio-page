@@ -32,14 +32,31 @@ function renderPrototype({ embed, title, caption, linkText, linkHref }) {
   const note = el('p', { class: 'prototype-loading', role: 'status' }, t.prototypeLoading);
   const screen = el('div', { class: 'prototype-screen is-loading' }, iframe, note);
 
-  // Bis der Prototyp geladen ist, bleibt der (sonst weisse) iframe unsichtbar und ein Hinweis steht dahinter.
-  // Lädt er nach 15 Sekunden noch nicht, wird er trotzdem gezeigt, der Link darunter führt zu Figma.
+  // Bis der Prototyp wirklich bereit ist, bleibt der (sonst weisse) iframe unsichtbar und ein Hinweis steht dahinter.
+  // Das load-Ereignis allein genügt nicht: Es feuert, sobald Figmas Seitengerüst da ist, der Prototyp rendert erst danach.
+  // Bereit ist er, wenn Figma die Nachricht INITIAL_LOAD oder PRESENTED_NODE_CHANGED sendet (Figma Embed API).
+  // Rückfall: Kommt keine Nachricht, wird er 6 Sekunden nach dem load-Ereignis gezeigt, spätestens nach 20 Sekunden.
+  // Der Hinweis bleibt in jedem Fall mindestens 2 Sekunden sichtbar.
+  const minimumShown = Date.now() + 2000;
+  let finished = false;
   const showPrototype = () => {
+    if (finished) return;
+    finished = true;
+    window.removeEventListener('message', onFigmaMessage);
     screen.classList.remove('is-loading');
     note.remove();
   };
-  iframe.addEventListener('load', showPrototype, { once: true });
-  setTimeout(showPrototype, 15000);
+  const showAfterMinimum = () => setTimeout(showPrototype, Math.max(0, minimumShown - Date.now()));
+  function onFigmaMessage(event) {
+    const fromFigma = event.source === iframe.contentWindow && /^https:\/\/([a-z0-9-]+\.)?figma\.com$/.test(event.origin);
+    const type = event.data && event.data.type;
+    if (fromFigma && (type === 'INITIAL_LOAD' || type === 'PRESENTED_NODE_CHANGED')) {
+      showAfterMinimum();
+    }
+  }
+  window.addEventListener('message', onFigmaMessage);
+  iframe.addEventListener('load', () => setTimeout(showAfterMinimum, 6000), { once: true });
+  setTimeout(showPrototype, 20000);
 
   return el('figure', { class: 'prototype' },
     el('div', { class: 'prototype-frame' }, screen),
