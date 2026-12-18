@@ -590,7 +590,7 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 }
 .alt-language { margin-top: var(--space-xl); }
 
-/* Ladehinweis im Prototyp-Rahmen: Der iframe ist beim Laden weiss, deshalb bleibt er bis zum load-Ereignis unsichtbar */
+/* Ladehinweis im Prototyp-Rahmen: Der iframe ist beim Laden weiss, deshalb bleibt er bis zur Bereitmeldung von Figma unsichtbar */
 .prototype-screen iframe { transition: opacity .3s ease; }
 .prototype-screen.is-loading iframe { opacity: 0; }
 .prototype-loading { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: var(--space-m); font: .95rem/1.5 var(--font-body); color: var(--color-muted); text-align: center; animation: prototype-pulse 1.8s ease-in-out infinite; }
