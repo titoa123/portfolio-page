@@ -7,6 +7,7 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 <details>
 <summary>Übersicht aller Einträge</summary>
 
+- [Überarbeitung Ü35 – Englisch über eine Sprachdatei statt eigener Seiten](#überarbeitung-ü35--englisch-über-eine-sprachdatei-statt-eigener-seiten)
 - [2026-12-18 – Ladeanzeige des Prototyps bleibt länger sichtbar](#2026-12-18--ladeanzeige-des-prototyps-bleibt-länger-sichtbar)
 - [2026-12-18 – Hobbys: Kontrast der Kapitelnummern](#2026-12-18--hobbys-kontrast-der-kapitelnummern)
 - [2026-12-18 – README: APIs und Lizenz, Porträt-Rand schmaler](#2026-12-18--readme-apis-und-lizenz-porträt-rand-schmaler)
@@ -91,6 +92,53 @@ Dieses Dokument hält fest, was an der Website geändert wurde, warum, und wie e
 - [2026-11-20 – Arbeitspaket 1 – Portfolio-Grundgerüst](#2026-11-20--arbeitspaket-1--portfolio-grundgerüst)
 
 </details>
+
+## Überarbeitung Ü35 – Englisch über eine Sprachdatei statt eigener Seiten
+
+### Neu
+
+- `data/i18n/en.json`: Sprachdatei mit dem deutschen Originaltext als Schlüssel und dem englischen Text als Wert (176 Einträge). Sie gilt auch für `alt`, `aria-label`, `title`, Seitentitel, Meta-Beschreibungen und die Texte, die das JavaScript selbst erzeugt.
+- `js/translate.js`: setzt die Einträge der Sprachdatei in die Seite ein und stellt bei Bedarf den deutschen Text wieder her. Fehlt ein Eintrag, bleibt der deutsche Text stehen, ohne Fehlermeldung. Mit `?i18n=check` listet die Konsole die Texte ohne Übersetzung.
+- `js/early-lang.js`: blendet die Seite beim Aufruf einer englischen Adresse kurz aus, bis die Übersetzung eingesetzt ist (kein Aufblitzen des deutschen Textes). Ohne JavaScript greift es nicht.
+- `js/prototype.js`: die Ladeanzeige des ParkPrime-Prototyps, jetzt direkt am vorhandenen HTML (aus `js/projects.js` herausgelöst).
+- `en/index.html`, `en/my-path.html`, `en/projects.html`, `en/hobbies.html` sind nur noch kleine Weiterleitungen auf die Hauptseiten mit `?lang=en` (Anker bleibt erhalten, ohne JavaScript über `meta refresh`).
+
+### Geändert
+
+- Die englischen Seiten unter `en/` mit eigenem HTML entfallen. Es gibt nur noch einen Satz Seiten (Deutsch). Das HTML ist die statische Grundlage und bleibt ohne JavaScript vollständig lesbar.
+- Sprache: Adresse (`?lang=en`) vor gemerkter Wahl (`localStorage`) vor Deutsch. Interne Links tragen `?lang=en` weiter, der Wechsel passiert direkt auf der Seite, Anker und Scrollposition bleiben, `html lang` (`de-CH`/`en-GB`), `og:locale` und die Adresse werden nachgeführt.
+- `js/language-switch.js`: Der Sprachwähler wird mit JavaScript aufgebaut (er braucht JavaScript), Aussehen und Tastaturbedienung (Enter, Pfeiltasten, Escape) wie bisher. Die Einträge sind Links mit `?lang=…` und dem aktuellen Abschnitt.
+- `js/i18n.js`: Sprachwahl, Laden der Sprachdatei, `tr()` für JavaScript-Texte. `js/github.js`: Texte, Datums- und Zahlenformat (Zürcher Zeit) werden bei jedem Sprachwechsel neu aufgebaut. `js/redirect.js`: alte Fragment-Adressen behalten `?lang=`.
+- `index.html`, `mein-weg.html`, `projekte.html`, `hobbys.html`, `404.html`: Sprachwähler als leerer Platzhalter, Verweis auf `js/early-lang.js`, `hreflang="en"` zeigt auf `?lang=en`; vier Absätze mit Links tragen `data-i18n-html`. Die 404-Seite ist deutsch und wird bei Bedarf übersetzt.
+- `css/styles.css`: Platzhalter für den Sprachwähler gegen Layoutverschiebung, Ausblenden bis zur Übersetzung. Die nicht mehr gebrauchte Regel `.alt-language` entfällt.
+- Englische Texte nochmals durchgesehen (Bedeutung gleich der deutschen Fassung, 31 Einträge überarbeitet): «Kundenbetreuung» einheitlich «customer account management»; «Privat» als «Private», «Eigenes Projekt» als «Personal project»; Modulnamen als «WPR1 module»; «steuern» als «directed»; natürlichere Formulierungen bei Hobbys, Projekten und im GitHub-Datenschutzhinweis. Die deutschen Texte sind unverändert.
+
+### Entfernt
+
+- `data/projects.json`, `data/projects.en.json` und `js/projects.js`: Die Projekte standen je Sprache doppelt (JSON und HTML). Es gibt jetzt nur noch das deutsche HTML und die englischen Einträge in `en.json`.
+
+### Warum
+
+Mehrere HTML-Dateien für dieselbe Seite bedeuteten doppelte Pflege und die Gefahr, dass die Sprachen auseinanderlaufen. Mit einer Sprachdatei hat jeder Text genau eine deutsche und eine englische Stelle. Geteilte Links behalten die Sprache über `?lang=en`, alte englische Adressen laufen nicht ins Leere. Die Wartung ist in der README unter «Englische Version» und «Projektdaten pflegen» beschrieben.
+
+### Getestet
+
+Playwright mit Chromium 158, Firefox 155 und WebKit 26.6 (Linux, lokaler Server unter dem Pfad `/portfolio-page/`):
+
+- Alle vier Seiten und die 404-Seite auf Deutsch und Englisch bei 320, 768, 1024 und 1440 px: kein horizontaler Überlauf, `html lang` korrekt, keine Konsolenfehler eigener Ressourcen (Meldungen der eingebetteten Figma-Seite und Blockaden der Prüfumgebung ausgenommen). axe-core (WCAG 2 A/AA, 2.1 A/AA) bei 1440 px: keine Verstösse in allen drei Browsern.
+- Ohne JavaScript: alle Seiten deutsch und lesbar, Text identisch mit dem Stand vor dem Umbau. Mit JavaScript (Deutsch) identisch zu ohne JavaScript, ausser der Ladeanzeige des Prototyps.
+- Englischer Text aller vier Seiten verglichen mit der bisherigen Fassung unter `en/`: Abweichungen nur an den oben genannten sprachlichen Änderungen. Alle sichtbaren Texte, `alt`, `aria-label`, Titel und Meta-Beschreibungen haben einen englischen Eintrag (ausser Namen, Technologien, Zahlen).
+- Direktlink `projekte.html?lang=en#plantbuddy`: englisch, Anker bleibt, Projekt wird angescrollt. Sprachwechsel per Tastatur (Enter, Pfeiltasten, Escape, Fokus zurück auf den Knopf). Gemerkte Wahl wird auf anderen Seiten übernommen. Links der Navigation tragen `?lang=en`, Sprachlinks enthalten den Anker. 122 interne Links und Anker auf beiden Sprachen vorhanden.
+- GitHub-Abschnitt: Datum und Uhrzeit in Zürcher Zeit, englisch (`18 December 2026, 15:33`, `%`) und deutsch (`18. Dezember 2026, 15:33`, ` %`), Neuaufbau beim Sprachwechsel. Echte GitHub-Daten in Chromium und WebKit; in Firefox liess die Prüfumgebung die Verbindung zu `api.github.com` nicht zu, dort mit nachgestellter Antwort geprüft.
+- Weiterleitungen `en/index.html`, `en/my-path.html`, `en/projects.html#skillswap`, `en/hobbies.html#wandern` führen auf die Hauptseite mit `?lang=en` und Anker; ohne JavaScript über `meta refresh`.
+- Sprachdatei nicht ladbar: Seite bleibt deutsch und sichtbar, keine Konsolenfehler. Teilweise Sprachdatei: fehlende Einträge bleiben deutsch, keine Fehler. 404-Seite auf Englisch.
+- Layoutverschiebung beim Laden der Startseite (CLS) 0,0001.
+
+### Offen
+
+- Echtes Safari, Touch-Hardware und Screenreader (auch für den Sprachwechsel mit `lang`-Wechsel) nicht geprüft.
+- Ohne JavaScript gibt es keine englische Fassung (Entscheid: Deutsch als statische Grundlage).
+- Inhaltliche Durchsicht der englischen Texte durch den Projektinhaber.
 
 ## 2026-12-18 – Ladeanzeige des Prototyps bleibt länger sichtbar
 

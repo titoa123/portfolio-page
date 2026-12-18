@@ -588,7 +588,10 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 @media (min-width: 48rem) {
   .lang-switch.is-enhanced .lang-list { left: auto; right: 0; }
 }
-.alt-language { margin-top: var(--space-xl); }
+/* Beim Aufruf einer englischen Adresse bleibt die Seite kurz unsichtbar, bis die Übersetzung eingesetzt ist (siehe js/early-lang.js) */
+html.i18n-pending body { visibility: hidden; }
+/* Platz für den mit JavaScript aufgebauten Sprachwähler, damit beim Laden nichts verspringt */
+html.js .lang-switch:empty { min-width: 5rem; min-height: 2.75rem; }
 
 /* Ladehinweis im Prototyp-Rahmen: Der iframe ist beim Laden weiss, deshalb bleibt er bis zur Bereitmeldung von Figma unsichtbar */
 .prototype-screen iframe { transition: opacity .3s ease; }
